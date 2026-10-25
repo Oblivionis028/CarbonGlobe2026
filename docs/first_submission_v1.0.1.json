@@ -22,7 +22,12 @@
   "technical_checks_passed": true,
   "input_policy": "as provided; only final height and agb output negatives replaced with zero",
   "initial_state_semantics_confirmed": false,
-  "manual_submission_pending": true,
+  "manual_submission_pending": false,
   "uploaded_by_agent": false,
-  "artifact_storage": "artifacts/releases/V1.0.1_LightGBM_nonnegative_20261025 (ignored by Git)"
+  "artifact_storage": "artifacts/releases/V1.0.1_LightGBM_nonnegative_20261025 (ignored by Git)",
+  "submission_result_recorded_at": "2026-10-25T23:25:59+08:00",
+  "public_score_display": "0.275",
+  "rank": null,
+  "submission_status": "Complete",
+  "result_record": "docs/first_submission_result_2026-10-25.md"
 }

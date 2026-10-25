@@ -13,6 +13,33 @@ from pathlib import Path
 import shutil
 import zipfile
 
+def apply_submission_result(text, record):
+    """Keep report status current without changing any historical experiment."""
+    if not record or record.get('platform_status') != 'Complete':
+        return text
+    score = record['public_score_display']
+    text = text.replace('所有分数均来自历史数据上的本地评价，不是Kaggle排行榜分数。',
+                        '除单独列出的Kaggle公开榜结果外，其余分数均来自历史数据上的本地评价。')
+    text = text.replace('**按上一轮明确安排的任务，本地准备工作和三项补充实验已完成。首次提交及其成绩记录还没有在本地留下结果，数据解释问题也仍未解决。**',
+                        f'**本地准备工作、三项补充实验和首次探索性提交均已完成。首次公开榜分数为{score}，排名尚未取得，测试初始状态的解释仍待确认。**')
+    text = text.replace('| 首次Kaggle提交与分数、排名记录 | 本地记录尚未填写；如已手动提交，应补录 |',
+                        f'| 首次Kaggle提交与分数、排名记录 | 已提交成功，公开榜{score}；截图未显示排名，待补录 |')
+    text = text.replace('可以开始V2的小规模模型设计。建议先取得并记录一次探索性提交结果，再决定后续完整训练的重点。',
+                        '已获得首次公开榜反馈，可以开始V2的小规模对照。下一步应先检查历史验证与未来测试之间的差异，再确定完整训练的重点。')
+    heading = '### 4.1 首次公开榜结果'
+    if heading not in text:
+        section = f'''{heading}
+
+用户提供的Kaggle截图显示，本次提交状态为Complete，文件名为`{record['submission_filename']}`，公开榜分数显示为**{score}**。截图没有显示排名和绝对提交时间，因此这两项不作推断；结果记录时间为{record['recorded_at']}。
+
+本地验证MSE为0.036097，另一个历史测试子集上该模型的MSE为0.036881，均明显低于本次公开榜显示值。这些数值来自不同的数据和预测环境，不能直接据此判断误差差距的唯一原因，但它们提示，现有历史验证不足以代表未来测试表现。V2应先检查输入处理假设和历史与未来环境差异，再比较不同预测方式。
+
+平台接受并完成评分，说明本次文件通过了提交处理流程。这不等于输入含义和未来预测能力均已得到确认。当前仍不能据此评价在参赛队伍中的排名，也不应只凭一次分数认定某个模型结构无效。
+
+'''
+        text = text.replace('## 5. V2之前是否已全部完成',section+'## 5. V2之前是否已全部完成')
+    return text
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--project', required=True, type=Path)
@@ -266,9 +293,8 @@ def main():
     deep_mse = np.mean(point['DeepED'],axis=0)
     receipt = read(out/'本地版本保存记录.json')
     release = root/'artifacts/releases/V1.0.1_LightGBM_nonnegative_20261025'
-    status_text = (release/'manual_submission_result.md').read_text(encoding='utf-8')
-    if '状态：待用户提交' not in status_text:
-        raise ValueError('Submission result record changed; inspect it before describing status')
+    result_path = root/'artifacts/submission_results/V1.0.1_LightGBM_nonnegative_20261025.json'
+    submission_result = read(result_path) if result_path.exists() else None
     def fig_ref(number):
         return f'__FIGURE_{number}__'
     report = [
@@ -335,7 +361,7 @@ def main():
         f'首次提交版本对应本地Git记录：`{receipt["local_git_commit"][:7]}`，标签为`{receipt["local_tag"]}`。尚未推送GitHub。此次修订没有更改提交文件、模型权重或原始数据。', '',
         '图表提供中文和英文版本，包括600 dpi PNG、矢量PDF及可编辑SVG。按IEEE常见栏宽准备双栏图（182 mm）与单栏图（88.9 mm），统一字体、线型和符号；图内不放结论式大标题，解释写在图注中。矢量格式、图宽和字体处理参考[IEEE图表指南](https://proceedingsoftheieee.ieee.org/resources/guidelines-for-figures-and-tables/)。最终投稿仍应按目标期刊模板调整。', '',
     ]
-    text = '\n'.join(report)
+    text = apply_submission_result('\n'.join(report), submission_result)
     output_text = text
     project_text = text
     for number, stem in [(2,chart_names[0]),(1,chart_names[1]),(3,chart_names[2])]:
