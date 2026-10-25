@@ -1,0 +1,28 @@
+{
+  "release_id": "V1.0.1_LightGBM_nonnegative_20261025",
+  "frozen_at": "2026-10-25T22:16:07+08:00",
+  "submission_filename": "CarbonGlobe_V1.0.1_LightGBM_nonnegative.csv",
+  "submission_sha256": "1f071c79e92d5799f2787ee6b0a36579b35e504323564b53086f3ae30eb4a647",
+  "rows": 185130,
+  "columns": [
+    "id",
+    "height",
+    "agb"
+  ],
+  "model_hashes": {
+    "height.txt": "394915ecc174728d823bacea58bc82d08f7a8602f7da9de8a6bb554845ca8d7f",
+    "agb.txt": "59e4242bb2cadc037aee505ee890197a6c8d9c503b4142f81066e1dfee35bafc"
+  },
+  "source_run": "20261025_185113_677145_v1_lightgbm",
+  "validation_score_nonnegative": 0.03609678684675911,
+  "negative_outputs_replaced_with_zero": [
+    27938,
+    34
+  ],
+  "technical_checks_passed": true,
+  "input_policy": "as provided; only final height and agb output negatives replaced with zero",
+  "initial_state_semantics_confirmed": false,
+  "manual_submission_pending": true,
+  "uploaded_by_agent": false,
+  "artifact_storage": "artifacts/releases/V1.0.1_LightGBM_nonnegative_20261025 (ignored by Git)"
+}

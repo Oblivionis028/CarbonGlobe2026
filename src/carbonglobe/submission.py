@@ -44,6 +44,28 @@ def validate_file(path, sample, expected_rows=None):
     return result
 
 
+def review_forecast_distribution(prediction, historical_reference):
+    """Review heuristics across domains, not accuracy estimates or physical limits."""
+    prediction = np.asarray(prediction, dtype=np.float64)
+    reference = np.asarray(historical_reference, dtype=np.float64)
+    reference_mean = reference.mean(0)
+    ratio = prediction.mean(0) / np.maximum(reference_mean, 1e-12)
+    threshold = 0.01
+    reference_near_zero = ((reference >= 0) & (reference < threshold)).mean(0)
+    forecast_near_zero = ((prediction >= 0) & (prediction < threshold)).mean(0)
+    reasons = []
+    if np.any((ratio < 0.25) | (ratio > 4)):
+        reasons.append("Forecast target mean differs by more than a factor of four from historical validation; review distribution collapse or inflation.")
+    if np.any(forecast_near_zero > reference_near_zero + 0.20):
+        reasons.append("Nonnegative near-zero forecasts exceed the historical validation rate by more than 20 percentage points; review output collapse.")
+    return {"historical_validation_target_mean": reference_mean.tolist(),
+            "forecast_mean_to_historical_mean_ratio": ratio.tolist(),
+            "near_zero_threshold_scaled": threshold,
+            "historical_nonnegative_near_zero_fraction": reference_near_zero.tolist(),
+            "forecast_nonnegative_near_zero_fraction": forecast_near_zero.tolist(),
+            "interpretation": "Historical and future distributions can differ. These are review flags, not official rules or proof of forecast error."}, reasons
+
+
 def diagnose_draft(config, run, path):
     """Inspect covariate shift and extrapolation; never change predicted values."""
     path, run = Path(path).resolve(), Path(run).resolve()
@@ -64,7 +86,7 @@ def diagnose_draft(config, run, path):
         for start in range(0, len(selected), 16):
             ids = selected[start:start + 16]
             features = combine_features(climate_summary(x[ids]), np.array(initial[ids], dtype=np.float32))
-            z = np.abs(transform(features, predictor.mean, predictor.std))
+            z = np.abs(transform(predictor.feature_values(features), predictor.mean, predictor.std))
             maximum = np.maximum(maximum, z.max(0))
             beyond8 += int((z > 8).sum())
             total += z.size
@@ -79,11 +101,15 @@ def diagnose_draft(config, run, path):
         reader = csv.DictReader(f)
         prediction = np.array([[float(r["height"]), float(r["agb"])] for r in reader])
     outside = ((prediction < low) | (prediction > high)).mean(0)
+    val = load_split(predictor.meta["cache"], "val")
+    output_review, output_reasons = review_forecast_distribution(prediction, val["target"])
     diagnostic = {"checked_at": now(), "feature_shift": per_scenario,
                   "training_final_target_range_scaled": {"min": low.tolist(), "max": high.tolist()},
                   "prediction_fraction_outside_train_target_range": outside.tolist(),
+                  "output_distribution_review": output_review,
                   "interpretation": "Historical ranges are diagnostics, not proven future physical bounds. Predictions were not clipped; feature-shift statistics use unclipped features."}
     reasons = list(report["unresolved_reasons"])
+    reasons.extend(output_reasons)
     if max(v["max_abs_feature_z"] for v in per_scenario.values()) > 20:
         reasons.append("Future summary features exceed 20 training standard deviations; review covariate shift before submission.")
     if np.max(outside) > 0.05:
@@ -91,20 +117,28 @@ def diagnose_draft(config, run, path):
     if any(report["negative_count"]):
         reasons.append("Negative height/agb predictions require a documented interpretation or validated postprocessing; no output clipping was applied.")
     report["model_feature_clip_z"] = predictor.clip
-    report["initial_state_policy"] = "Raw initial states read as provided, with no inverse normalization; standardized model features may be clipped as recorded separately."
+    report["test_initial_state_used"] = predictor.uses_initial_state
+    report["initial_state_policy"] = ("Raw initial states read as provided, with no inverse normalization; standardized model features may be clipped as recorded separately."
+                                      if predictor.uses_initial_state else "Not used by this model: all seven initial-state input columns and the residual base are zeroed.")
     report["unresolved_reasons"] = list(dict.fromkeys(reasons))
     report["ready_for_submission"] = not report["unresolved_reasons"]
     report["distribution_diagnostics"] = diagnostic
     write_json(path.with_suffix(".json"), report)
     markdown = path.with_suffix(".md")
     text = markdown.read_text(encoding="utf-8").split("\n## 分布与外推检查\n")[0]
+    for state in ["True", "False"]:
+        for label in ["技术检查允许提交", "综合检查通过"]:
+            text = text.replace(f"{label}：{state}。", f"综合检查通过：{report['ready_for_submission']}。")
     text += "\n## 分布与外推检查\n\n"
     text += "历史范围只是诊断，不是已证实的未来物理边界；未修改任何预测。\n\n"
     text += f"模型标准化输入限幅：{predictor.clip}；下表检查的是限幅前输入。初始状态原始数组及输出预测未被裁剪。\n\n"
+    text += f"模型使用测试初始状态：{predictor.uses_initial_state}。\n\n"
     text += "| 情景 | 抽样站点 | 最大绝对标准分数 | 特征元素绝对标准分数>8比例 |\n|---|---:|---:|---:|\n"
     for scenario, values in per_scenario.items():
         text += f"| {scenario} | {values['sample_sites']} | {values['max_abs_feature_z']:.2f} | {values['element_fraction_abs_z_gt8']:.2%} |\n"
     text += f"\n预测超出历史训练终点范围的比例：height={outside[0]:.2%}，agb={outside[1]:.2%}。\n\n"
+    text += f"未来预测均值 / 历史验证目标均值：{output_review['forecast_mean_to_historical_mean_ratio']}。\n\n"
+    text += f"非负近零预测比例（提交尺度小于 0.01）：{output_review['forecast_nonnegative_near_zero_fraction']}；历史验证对应比例：{output_review['historical_nonnegative_near_zero_fraction']}。\n\n"
     text += f"综合检查允许提交：{report['ready_for_submission']}。\n\n"
     text += "\n".join("- " + reason for reason in report["unresolved_reasons"]) + "\n"
     markdown.write_text(text, encoding="utf-8")
@@ -159,7 +193,7 @@ def predict_draft(config, run):
     result = validate_file(temporary, root / "sample_submission.csv", expected_rows=185130)
     temporary.replace(target)
     reasons = []
-    if not config["test_initial_state_semantics_confirmed"]:
+    if predictor.uses_initial_state and not config["test_initial_state_semantics_confirmed"]:
         reasons.append("Test initial-state negative values / preparation semantics remain unconfirmed; values were used as provided.")
     if metrics["improvement_vs_persistence"] <= 0:
         reasons.append("Model did not beat local persistence reference.")
@@ -170,6 +204,7 @@ def predict_draft(config, run):
                    "pipeline_output_scale": SCALE.tolist(), "pipeline_already_scaled": True,
                    "initial_state_policy": "Raw initial states read as provided, with no inverse normalization; standardized model features may be clipped as recorded separately.",
                    "model_feature_clip_z": predictor.clip,
+                   "test_initial_state_used": predictor.uses_initial_state,
                    "ready_for_submission": not reasons, "unresolved_reasons": reasons,
                    "uploaded": False, "submission_authorization_required": True})
     write_json(target.with_suffix(".json"), result)

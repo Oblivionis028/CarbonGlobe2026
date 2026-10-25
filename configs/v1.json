@@ -1,0 +1,21 @@
+{
+  "data_dir": "data/carbonglobe",
+  "test_dir": "data/competition/public",
+  "artifact_dir": "artifacts",
+  "seed": 20261025,
+  "site_chunk": 32,
+  "device": "cuda",
+  "cpu_threads": 4,
+  "test_initial_state_policy": "as_provided",
+  "test_initial_state_semantics_confirmed": false,
+  "lightgbm_rounds": 1200,
+  "lightgbm_patience": 80,
+  "deeped_hidden": 256,
+  "deeped_trajectory_batch": 32,
+  "deeped_epochs": 60,
+  "deeped_patience": 5,
+  "deeped_lr": 0.0001,
+  "deeped_amp": true,
+  "deeped_height_rule": true,
+  "deeped_cumulative_weight": 0.6
+}

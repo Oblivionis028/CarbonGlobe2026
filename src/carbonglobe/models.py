@@ -10,11 +10,39 @@ from .core import FEATURE_VERSION, N_FEATURES, SCALE, log, metric, new_run, now,
 from .data import load_split, prepare
 
 
-def normalizer(x):
+def normalizer(x, climate_std=None):
     mean = np.mean(x, axis=0, dtype=np.float64).astype(np.float32)
     std = np.std(x, axis=0, dtype=np.float64).astype(np.float32)
     std[std < 1e-8] = 1.0
+    if climate_std is not None:
+        climate_std = np.asarray(climate_std, dtype=np.float32)
+        if climate_std.shape != (136,) or not np.isfinite(climate_std).all() or np.any(climate_std <= 0):
+            raise ValueError("Expected 136 positive finite training driver scales")
+        std[:408] = np.tile(climate_std, 3)
     return mean, std
+
+
+def training_monthly_driver_std(config):
+    """Pool monthly variation on official training sites; never fit on future/validation sites."""
+    root = Path(config["data_dir"])
+    ids = np.loadtxt(root / "train.csv", dtype=np.int64, ndmin=1)
+    x = np.load(root / "data_global/glob_X_fea.npy", mmap_mode="r", allow_pickle=False)
+    count, mean, m2 = 0, np.zeros(136, np.float64), np.zeros(136, np.float64)
+    for start in range(0, len(ids), int(config["site_chunk"])):
+        batch = np.asarray(x[ids[start:start + int(config["site_chunk"])]], dtype=np.float64).reshape(-1, 136)
+        if not np.isfinite(batch).all():
+            raise ValueError("Nonfinite training drivers")
+        n = len(batch)
+        current_mean = batch.mean(0)
+        current_m2 = np.square(batch - current_mean).sum(0)
+        delta = current_mean - mean
+        total = count + n
+        m2 += current_m2 + delta * delta * (count * n / total)
+        mean += delta * (n / total)
+        count = total
+    std = np.sqrt(m2 / count).astype(np.float32)
+    std[std < 1e-8] = 1.0
+    return std
 
 
 def transform(x, mean, std, clip=None):
@@ -26,7 +54,7 @@ def transform(x, mean, std, clip=None):
     return values
 
 
-def make_mlp(hidden):
+def make_mlp(hidden, nonnegative_output=False):
     import torch
     dimensions = [N_FEATURES, *hidden, 2]
     layers = []
@@ -34,6 +62,8 @@ def make_mlp(hidden):
         layers.append(torch.nn.Linear(dimensions[i], dimensions[i + 1]))
         if i < len(dimensions) - 2:
             layers.append(torch.nn.SiLU())
+    if nonnegative_output:
+        layers.append(torch.nn.Softplus())
     return torch.nn.Sequential(*layers)
 
 
@@ -54,21 +84,32 @@ class Predictor:
             self.mean, self.std = z["mean"], z["std"]
         self.kind = self.meta["kind"]
         self.clip = self.meta.get("feature_clip")
+        self.uses_initial_state = self.meta.get("use_initial_state", True)
         if self.kind == "ridge":
             with np.load(self.run / "model.npz", allow_pickle=False) as z:
                 self.coef, self.intercept = z["coef"], z["intercept"]
         elif self.kind == "mlp":
             import torch
             self.device = torch.device(device)
-            self.model = make_mlp(self.meta["hidden_dims"]).to(self.device)
+            self.model = make_mlp(self.meta["hidden_dims"], self.meta.get("nonnegative_output", False)).to(self.device)
             self.model.load_state_dict(torch.load(self.run / "model.pt", map_location=self.device, weights_only=True))
             self.model.eval()
         else:
             raise ValueError("Unknown model kind")
 
+    def feature_values(self, features):
+        if self.uses_initial_state:
+            return features
+        values = np.array(features, dtype=np.float32, copy=True)
+        values[:, 408:415] = 0
+        return values
+
     def predict(self, features, base, batch_size=1024):
         if features.shape != (len(base), N_FEATURES) or base.shape[1:] != (2,):
             raise ValueError("Prediction row alignment mismatch")
+        features = self.feature_values(features)
+        if not self.uses_initial_state:
+            base = np.zeros_like(base)
         result = np.empty((len(features), 2), dtype=np.float32)
         if self.kind == "ridge":
             for start in range(0, len(features), batch_size):
@@ -92,20 +133,38 @@ def train(config, kind):
     started = time.perf_counter()
     cache = prepare(config)
     train_data, val = load_split(cache, "train"), load_split(cache, "val")
+    reference_base = np.array(val["base"], copy=True)
+    use_initial = config.get("use_initial_state", True)
+    nonnegative = config.get("nonnegative_output", False)
+    if nonnegative and (use_initial or kind != "mlp"):
+        raise ValueError("Nonnegative direct outputs require an MLP with use_initial_state=false")
+    if not use_initial:
+        for values in [train_data, val]:
+            values["features"] = np.array(values["features"], copy=True)
+            values["features"][:, 408:415] = 0
+            values["base"] = np.zeros_like(values["base"])
     run = new_run(config, kind)
-    mean, std = normalizer(train_data["features"])
+    normalization_method = config.get("normalization_method", "summary_std")
+    if normalization_method not in {"summary_std", "monthly_driver_std"}:
+        raise ValueError("Unknown normalization_method")
+    climate_std = training_monthly_driver_std(config) if normalization_method == "monthly_driver_std" else None
+    mean, std = normalizer(train_data["features"], climate_std)
     np.savez(run / "normalization.npz", mean=mean, std=std)
     cache_meta = read_json(cache / "metadata.json")
     metadata = {"kind": kind, "feature_version": FEATURE_VERSION, "scale": SCALE.tolist(),
                 "cache": str(cache), "fingerprint": cache_meta["fingerprint"], "created_at": now(),
                 "train_sites": cache_meta["train_sites"], "val_sites": cache_meta["val_sites"],
                 "seed": config["seed"], "normalization_fit": "training rows only",
+                "normalization_method": normalization_method,
+                "use_initial_state": use_initial, "nonnegative_output": nonnegative,
                 "normalization_sha256": sha256(run / "normalization.npz"),
                 "feature_clip": config.get("feature_clip"),
                 "hidden_dims": config["hidden_dims"] if kind == "mlp" else None}
     write_json(run / "model.json", metadata)
-    reference = metric(val["base"], val["target"], val["age"])
+    reference = metric(reference_base, val["target"], val["age"])
     log(run, f"训练 {len(train_data['features'])} 行；验证 {len(val['features'])} 行；站点不重叠。")
+    log(run, f"输入归一化方式：{normalization_method}。")
+    log(run, f"使用初始生态状态：{use_initial}；直接输出非负约束：{nonnegative}。")
     log(run, f"初始状态保持不变的本地验证分数：{reference['score']:.9f}。")
     if kind == "ridge":
         best = train_ridge(config, run, train_data, val, mean, std)
@@ -175,7 +234,7 @@ def train_mlp(config, run, data, val, mean, std):
         torch.cuda.reset_peak_memory_stats()
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
-    model = make_mlp(config["hidden_dims"]).to(device)
+    model = make_mlp(config["hidden_dims"], config.get("nonnegative_output", False)).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=config["learning_rate"], weight_decay=config["weight_decay"])
     x = torch.from_numpy(transform(data["features"], mean, std, config.get("feature_clip")))
     residual = torch.from_numpy(np.asarray(data["target"] - data["base"], dtype=np.float32))

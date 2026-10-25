@@ -3,7 +3,11 @@ name = "carbonglobe2026-baseline"
 version = "0.1.0"
 description = "Reproducible local baselines for the CarbonGlobe 2026 challenge"
 requires-python = ">=3.12,<3.13"
-dependencies = ["numpy==2.5.4", "torch==2.11.0+cu128"]
+dependencies = [
+    "lightgbm==4.7.0",
+    "numpy==2.5.4",
+    "torch==2.11.0+cu128",
+]
 
 [tool.uv]
 environments = ["sys_platform == 'win32'"]
