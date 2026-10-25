@@ -1,8 +1,44 @@
-# CarbonGlobe 2026 首次提交流程
+# CarbonGlobe 2026
+
+当前项目版本：**V1.1.0**。已完成首次探索性提交和三项补充实验，正在准备V2的小规模对照。首次提交模型的版本仍为V1.0.1，模型及提交CSV保存在本地。
+
+## 当前结果
+
+| 评价 | LightGBM V1.0.1 |
+|---|---:|
+| 历史验证集 MSE | 0.036096787 |
+| 历史测试子集 MSE（1,000站点） | 0.036880599 |
+| Kaggle公开榜 | **0.275**（截图显示精度） |
+
+公开榜成绩已由用户手动提交取得。截图没有显示排名，排名暂未记录。历史数据上的误差明显低于公开榜分数，未来输入差异和初始状态处理仍是下一阶段需要检查的问题。
+
+补充实验已完成：LightGBM三个随机种子的结果较接近；在相同输入、初始化和训练预算下，七指标训练相对两目标训练，在历史验证集和历史测试子集上的平均误差分别降低约1.96%和2.84%；按指标、林龄和预测年限的误差分析已整理。七指标模型的未来抽样预测仍存在异常，目前继续保留LightGBM作为提交基线。
+
+- [V1阶段实验报告与论文图表](docs/v1_closeout_and_small_experiments_2026-10-25.md)
+- [首次Kaggle提交结果](docs/first_submission_result_2026-10-25.md)
+- [完整规模DeepED实验记录](docs/v1_experiment_2026-10-25.md)
+- [CG与K包调查报告](docs/cg_k_audit_2026-10-25.md)
+- [版本发布](https://github.com/Oblivionis028/CarbonGlobe2026/releases)
+
+## V1训练与补充实验
+
+在按下方说明配置环境和数据后，可运行：
+
+```powershell
+.\.venv\Scripts\python.exe -B scripts/run_v1.py lightgbm
+.\.venv\Scripts\python.exe -B scripts/run_v1.py deeped
+```
+
+配置位于`configs/v1.json`。DeepED保留256单元、七指标分支的完整结构，约1,210万参数，最多60轮，并按完整40年验证结果提前停止。本机记录为30轮停止、最佳第25轮。它是PyTorch改写实验，不能视为官方TensorFlow代码的严格复现。
+
+`scripts/run_closeout.py`和`configs/v1_closeout.json`保存了首次提交处理与补充实验入口；它们依赖已归档的本地运行目录和模型，用于复现本项目的已有记录。新训练的模型会得到新的运行目录，不会自动替换首次提交版本。作图脚本为`scripts/render_v1_publication_report.py`，另需NumPy 2.5.4、Matplotlib 3.11.2；它只读取已有预测，不重新训练。
+
+## 保留的V0.1流程
+
 
 这是一个本地训练、验证和候选生成项目。原始数据只读，数据、模型权重和预测文件不纳入 Git。程序没有上传或 Kaggle 正式提交命令。
 
-## 当前路线
+### V0.1基础路线
 
 固定官方站点划分 → 分块提取气候均值、趋势及季节变化 → Ridge 对照 → 小型 PyTorch 残差 MLP → 重载验证 → 双情景草稿预测 → 提交前检查。
 
@@ -49,7 +85,7 @@ data/competition/public/
 }
 ```
 
-所有训练参数在 configs/baseline.json 中。原始数据目录中不能放衍生输出。
+V0.1训练参数位于configs/baseline.json，V1参数位于configs/v1.json。原始数据目录中不能放衍生输出。
 
 ## 从训练到候选
 
@@ -88,7 +124,7 @@ $runDir = 'artifacts/runs/实际运行目录'
 
 每个候选旁边都有 JSON 与 Markdown 检查记录。默认 `test_initial_state_semantics_confirmed=false`，因此即使格式通过，记录也会显示未完全具备正式提交条件。这个标记不是数值修正开关，只有取得明确的数据处理依据后才应调整并重新生成候选。
 
-另需确认使用完整官方训练/验证划分、超过本地初始状态保持不变参照、模型重载一致。技术检查通过不代表已经获得上传授权。当前用户要求暂不正式提交，本项目没有自动提交动作。
+另需确认使用完整官方训练/验证划分、超过本地初始状态保持不变参照、模型重载一致。技术检查通过不等于预测已可靠。首次探索性提交已由用户手动完成，本项目代码不自动执行Kaggle提交。
 
 ## 输出和日志
 

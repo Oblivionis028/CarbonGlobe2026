@@ -120,6 +120,6 @@ CSV校验值（SHA-256）：`1f071c79e92d5799f2787ee6b0a36579b35e504323564b53086
 
 补充实验目录：`D:\KAGGLE\CarbonGlobe2026\artifacts\runs\20261025_221936_409045_v1_small_experiments`。详细设置、原始结果和训练代码均已保存。三个补充实验程序合计约1.5分钟，不包括代码准备、文件检查和报告修订；23项自动检查通过。
 
-首次提交版本对应本地Git记录：`7b5f54b`，标签为`v1.0.1-first-submission`。尚未推送GitHub。此次修订没有更改提交文件、模型权重或原始数据。
+首次提交版本对应本地Git记录：`7b5f54b`，标签为`v1.0.1-first-submission`。后续发布记录见仓库Releases。此次图表修订没有更改提交文件、模型权重或原始数据。
 
 图表提供中文和英文版本，包括600 dpi PNG、矢量PDF及可编辑SVG。按IEEE常见栏宽准备双栏图（182 mm）与单栏图（88.9 mm），统一字体、线型和符号；图内不放结论式大标题，解释写在图注中。矢量格式、图宽和字体处理参考[IEEE图表指南](https://proceedingsoftheieee.ieee.org/resources/guidelines-for-figures-and-tables/)。最终投稿仍应按目标期刊模板调整。
