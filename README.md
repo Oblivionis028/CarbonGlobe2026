@@ -4,6 +4,8 @@
 
 版本沿革见[CHANGELOG](CHANGELOG.md)，旧模型清单见[对照记录](docs/baseline_registry_2026-10-26.md)，当前假设与V2设置见[分析报告](docs/public_score_gap_and_v2_plan_2026-10-26.md)。
 
+已准备五份探索性提交候选及完整检查记录，尚未上传；文件含三个基础模型和两种固定权重混合，详见[五次提交计划](docs/five_submission_plan_2026-10-26.md)。
+
 ## 当前结果
 
 | 评价 | LightGBM V1.0.1 |
