@@ -1,0 +1,17 @@
+{
+  "family": "V1",
+  "data_dir": "data/carbonglobe",
+  "test_dir": "data/competition/public",
+  "artifact_dir": "artifacts",
+  "seed": 20261025,
+  "site_chunk": 32,
+  "device": "cpu",
+  "cpu_threads": 4,
+  "test_initial_state_policy": "as_provided",
+  "test_initial_state_semantics_confirmed": false,
+  "historical_check_run": "20261025_221936_409045_v1_small_experiments",
+  "lightgbm_read_rows": 4096,
+  "lightgbm_rounds": 1200,
+  "lightgbm_patience": 80,
+  "checkpoint_interval_seconds": 120
+}
