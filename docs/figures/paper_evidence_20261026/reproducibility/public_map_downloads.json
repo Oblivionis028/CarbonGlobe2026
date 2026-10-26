@@ -1,0 +1,32 @@
+{
+  "GFAD_V1-1.zip": {
+    "url": "https://hs.pangaea.de/model/Poulter-etal_2018/GFAD_V1-1.zip",
+    "bytes": 31751254,
+    "sha256": "634e45205a09911245e2e3fc94fa4d9e6a7c900929280ad2adeaf4ad7f16a3c7",
+    "retrieved_or_verified_utc": "2026-10-26T15:45:54.722975+00:00",
+    "upload": false,
+    "members": [
+      "GFAD_V1-1/",
+      "GFAD_V1-1/GFAD_V1-1.nc",
+      "GFAD_V1-1/GFAD_V1-1_lowerbound.nc",
+      "GFAD_V1-1/GFAD_V1-1_upperbound.nc"
+    ]
+  },
+  "wc2.1_10m_elev.zip": {
+    "url": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_elev.zip",
+    "bytes": 1332437,
+    "sha256": "6a9f4e9a37f289d594ed1567b63be344a4dacf247f0b69756e81df031087e3bd",
+    "retrieved_or_verified_utc": "2026-10-26T15:45:55.580962+00:00",
+    "upload": false,
+    "members": [
+      "wc2.1_10m_elev.tif"
+    ]
+  },
+  "ne_110m_land.geojson": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+    "bytes": 138160,
+    "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+    "retrieved_or_verified_utc": "2026-10-26T15:45:55.586966+00:00",
+    "upload": false
+  }
+}

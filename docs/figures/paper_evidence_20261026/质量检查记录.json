@@ -1,0 +1,265 @@
+{
+  "checked_at": "2026-10-26T23:50:35+08:00",
+  "figures": [
+    {
+      "slug": "Fig01_model_performance",
+      "png_pixels": [
+        4251,
+        2976
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig02_reference_prediction_density",
+      "png_pixels": [
+        4251,
+        2763
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig03_error_by_initial_age",
+      "png_pixels": [
+        4251,
+        2905
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig04_error_growth_over_40_years",
+      "png_pixels": [
+        4251,
+        1842
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig05_representative_trajectories",
+      "png_pixels": [
+        4251,
+        2763
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig06_shap_importance_and_beeswarm",
+      "png_pixels": [
+        4251,
+        3874
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig07_shap_dependence",
+      "png_pixels": [
+        4251,
+        2929
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig08_historical_future_shift",
+      "png_pixels": [
+        4251,
+        2811
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig09_future_zero_prediction_fraction",
+      "png_pixels": [
+        4251,
+        1913
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig10_elevation_by_forest_type",
+      "png_pixels": [
+        4251,
+        3330
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig11_error_by_mapped_forest_type",
+      "png_pixels": [
+        4251,
+        2598
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig12_v2_grouped_sensitivity",
+      "png_pixels": [
+        4251,
+        3850
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig13_cross_fitted_stacking_design",
+      "png_pixels": [
+        4251,
+        2811
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig14_grouped_shapley_all_candidates",
+      "png_pixels": [
+        4251,
+        3283
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    },
+    {
+      "slug": "Fig15_v2_fusion_shapley_distributions",
+      "png_pixels": [
+        4251,
+        3141
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pdf_width_mm": 180,
+      "vector_pdf": true,
+      "embedded_truetype_fonts": true,
+      "editable_svg_text": true,
+      "visual_review": "PDF rendered with Poppler; corresponding plots inspected"
+    }
+  ],
+  "pdf_atlas_pages": 15,
+  "all_vector_pdf": true,
+  "all_svg_text_editable": true,
+  "body_font_pt": "8-9",
+  "png_dpi": 600,
+  "visual_review": "All plots inspected; final PDF rendering verified with Poppler.",
+  "model_hashes_unchanged": true,
+  "frozen_candidate_archive_files_verified": 74,
+  "site_disjoint_meta_folds": true,
+  "shap_additivity_verified": true,
+  "grouped_shapley_additivity_max": 8.881784197001252e-16,
+  "fusion_shapley_linearity_verified": true,
+  "original_data_modified": false,
+  "uploaded": false,
+  "limitations": [
+    "Historical-check sites were inspected before this analysis.",
+    "Reference-site choice changes attribution magnitudes.",
+    "Only 209 historical-check sites have eligible external forest-type context.",
+    "Future units and encoding remain unconfirmed."
+  ]
+}

@@ -1,0 +1,137 @@
+﻿column,name,label,unit,slot,group
+0,ta_m,Air temperature,K,,Air temperature
+1,pr,Precipitation,mm/month,,Precipitation
+2,tsl1,Soil temperature 0.0988 m,K,,Soil temperature 0.0988 m
+3,tsl2,Soil temperature 0.1952 m,K,,Soil temperature 0.1952 m
+4,tsl3,Soil temperature 0.3859 m,K,,Soil temperature 0.3859 m
+5,tsl4,Soil temperature 0.7626 m,K,,Soil temperature 0.7626 m
+6,tsl5,Soil temperature 1.5071 m,K,,Soil temperature 1.5071 m
+7,tsl6,Soil temperature 10 m,K,,Soil temperature 10 m
+8,co2,CO2 slot 01,ppm,1,CO2
+9,co2,CO2 slot 02,ppm,2,CO2
+10,co2,CO2 slot 03,ppm,3,CO2
+11,co2,CO2 slot 04,ppm,4,CO2
+12,co2,CO2 slot 05,ppm,5,CO2
+13,co2,CO2 slot 06,ppm,6,CO2
+14,co2,CO2 slot 07,ppm,7,CO2
+15,co2,CO2 slot 08,ppm,8,CO2
+16,co2,CO2 slot 09,ppm,9,CO2
+17,co2,CO2 slot 10,ppm,10,CO2
+18,co2,CO2 slot 11,ppm,11,CO2
+19,co2,CO2 slot 12,ppm,12,CO2
+20,co2,CO2 slot 13,ppm,13,CO2
+21,co2,CO2 slot 14,ppm,14,CO2
+22,co2,CO2 slot 15,ppm,15,CO2
+23,co2,CO2 slot 16,ppm,16,CO2
+24,co2,CO2 slot 17,ppm,17,CO2
+25,co2,CO2 slot 18,ppm,18,CO2
+26,co2,CO2 slot 19,ppm,19,CO2
+27,co2,CO2 slot 20,ppm,20,CO2
+28,co2,CO2 slot 21,ppm,21,CO2
+29,co2,CO2 slot 22,ppm,22,CO2
+30,co2,CO2 slot 23,ppm,23,CO2
+31,co2,CO2 slot 24,ppm,24,CO2
+32,dst,Disturbance rate,1,,Disturbance rate
+33,hus,Specific humidity slot 01,1,1,Specific humidity
+34,ta_h,Air temperature slot 01,K,1,Hourly air temperature
+35,rsds,Solar radiation slot 01,W/m2,1,Solar radiation
+36,sfcWind,Wind speed slot 01,m/s,1,Wind speed
+37,hus,Specific humidity slot 02,1,2,Specific humidity
+38,ta_h,Air temperature slot 02,K,2,Hourly air temperature
+39,rsds,Solar radiation slot 02,W/m2,2,Solar radiation
+40,sfcWind,Wind speed slot 02,m/s,2,Wind speed
+41,hus,Specific humidity slot 03,1,3,Specific humidity
+42,ta_h,Air temperature slot 03,K,3,Hourly air temperature
+43,rsds,Solar radiation slot 03,W/m2,3,Solar radiation
+44,sfcWind,Wind speed slot 03,m/s,3,Wind speed
+45,hus,Specific humidity slot 04,1,4,Specific humidity
+46,ta_h,Air temperature slot 04,K,4,Hourly air temperature
+47,rsds,Solar radiation slot 04,W/m2,4,Solar radiation
+48,sfcWind,Wind speed slot 04,m/s,4,Wind speed
+49,hus,Specific humidity slot 05,1,5,Specific humidity
+50,ta_h,Air temperature slot 05,K,5,Hourly air temperature
+51,rsds,Solar radiation slot 05,W/m2,5,Solar radiation
+52,sfcWind,Wind speed slot 05,m/s,5,Wind speed
+53,hus,Specific humidity slot 06,1,6,Specific humidity
+54,ta_h,Air temperature slot 06,K,6,Hourly air temperature
+55,rsds,Solar radiation slot 06,W/m2,6,Solar radiation
+56,sfcWind,Wind speed slot 06,m/s,6,Wind speed
+57,hus,Specific humidity slot 07,1,7,Specific humidity
+58,ta_h,Air temperature slot 07,K,7,Hourly air temperature
+59,rsds,Solar radiation slot 07,W/m2,7,Solar radiation
+60,sfcWind,Wind speed slot 07,m/s,7,Wind speed
+61,hus,Specific humidity slot 08,1,8,Specific humidity
+62,ta_h,Air temperature slot 08,K,8,Hourly air temperature
+63,rsds,Solar radiation slot 08,W/m2,8,Solar radiation
+64,sfcWind,Wind speed slot 08,m/s,8,Wind speed
+65,hus,Specific humidity slot 09,1,9,Specific humidity
+66,ta_h,Air temperature slot 09,K,9,Hourly air temperature
+67,rsds,Solar radiation slot 09,W/m2,9,Solar radiation
+68,sfcWind,Wind speed slot 09,m/s,9,Wind speed
+69,hus,Specific humidity slot 10,1,10,Specific humidity
+70,ta_h,Air temperature slot 10,K,10,Hourly air temperature
+71,rsds,Solar radiation slot 10,W/m2,10,Solar radiation
+72,sfcWind,Wind speed slot 10,m/s,10,Wind speed
+73,hus,Specific humidity slot 11,1,11,Specific humidity
+74,ta_h,Air temperature slot 11,K,11,Hourly air temperature
+75,rsds,Solar radiation slot 11,W/m2,11,Solar radiation
+76,sfcWind,Wind speed slot 11,m/s,11,Wind speed
+77,hus,Specific humidity slot 12,1,12,Specific humidity
+78,ta_h,Air temperature slot 12,K,12,Hourly air temperature
+79,rsds,Solar radiation slot 12,W/m2,12,Solar radiation
+80,sfcWind,Wind speed slot 12,m/s,12,Wind speed
+81,hus,Specific humidity slot 13,1,13,Specific humidity
+82,ta_h,Air temperature slot 13,K,13,Hourly air temperature
+83,rsds,Solar radiation slot 13,W/m2,13,Solar radiation
+84,sfcWind,Wind speed slot 13,m/s,13,Wind speed
+85,hus,Specific humidity slot 14,1,14,Specific humidity
+86,ta_h,Air temperature slot 14,K,14,Hourly air temperature
+87,rsds,Solar radiation slot 14,W/m2,14,Solar radiation
+88,sfcWind,Wind speed slot 14,m/s,14,Wind speed
+89,hus,Specific humidity slot 15,1,15,Specific humidity
+90,ta_h,Air temperature slot 15,K,15,Hourly air temperature
+91,rsds,Solar radiation slot 15,W/m2,15,Solar radiation
+92,sfcWind,Wind speed slot 15,m/s,15,Wind speed
+93,hus,Specific humidity slot 16,1,16,Specific humidity
+94,ta_h,Air temperature slot 16,K,16,Hourly air temperature
+95,rsds,Solar radiation slot 16,W/m2,16,Solar radiation
+96,sfcWind,Wind speed slot 16,m/s,16,Wind speed
+97,hus,Specific humidity slot 17,1,17,Specific humidity
+98,ta_h,Air temperature slot 17,K,17,Hourly air temperature
+99,rsds,Solar radiation slot 17,W/m2,17,Solar radiation
+100,sfcWind,Wind speed slot 17,m/s,17,Wind speed
+101,hus,Specific humidity slot 18,1,18,Specific humidity
+102,ta_h,Air temperature slot 18,K,18,Hourly air temperature
+103,rsds,Solar radiation slot 18,W/m2,18,Solar radiation
+104,sfcWind,Wind speed slot 18,m/s,18,Wind speed
+105,hus,Specific humidity slot 19,1,19,Specific humidity
+106,ta_h,Air temperature slot 19,K,19,Hourly air temperature
+107,rsds,Solar radiation slot 19,W/m2,19,Solar radiation
+108,sfcWind,Wind speed slot 19,m/s,19,Wind speed
+109,hus,Specific humidity slot 20,1,20,Specific humidity
+110,ta_h,Air temperature slot 20,K,20,Hourly air temperature
+111,rsds,Solar radiation slot 20,W/m2,20,Solar radiation
+112,sfcWind,Wind speed slot 20,m/s,20,Wind speed
+113,hus,Specific humidity slot 21,1,21,Specific humidity
+114,ta_h,Air temperature slot 21,K,21,Hourly air temperature
+115,rsds,Solar radiation slot 21,W/m2,21,Solar radiation
+116,sfcWind,Wind speed slot 21,m/s,21,Wind speed
+117,hus,Specific humidity slot 22,1,22,Specific humidity
+118,ta_h,Air temperature slot 22,K,22,Hourly air temperature
+119,rsds,Solar radiation slot 22,W/m2,22,Solar radiation
+120,sfcWind,Wind speed slot 22,m/s,22,Wind speed
+121,hus,Specific humidity slot 23,1,23,Specific humidity
+122,ta_h,Air temperature slot 23,K,23,Hourly air temperature
+123,rsds,Solar radiation slot 23,W/m2,23,Solar radiation
+124,sfcWind,Wind speed slot 23,m/s,23,Wind speed
+125,hus,Specific humidity slot 24,1,24,Specific humidity
+126,ta_h,Air temperature slot 24,K,24,Hourly air temperature
+127,rsds,Solar radiation slot 24,W/m2,24,Solar radiation
+128,sfcWind,Wind speed slot 24,m/s,24,Wind speed
+129,k_sat,Hydraulic conductivity,mm/yr,,Hydraulic conductivity
+130,s_theta,Saturated water content,m3/m3,,Saturated water content
+131,r_theta,Residual water content,m3/m3,,Residual water content
+132,L,Soil parameter L,1,,Soil parameter L
+133,n,Soil parameter n,1,,Soil parameter n
+134,m,Soil parameter m,1,,Soil parameter m
+135,sd,Soil depth,mm,,Soil depth

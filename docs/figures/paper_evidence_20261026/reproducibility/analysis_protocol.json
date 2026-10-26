@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-10-26T23:03:53+08:00",
+  "status": "complete",
+  "seed": 20261026,
+  "stacking": "Fixed bases fitted on 52814 sites; five site-group folds of the disjoint 1000-site historical check set train/evaluate only the 6-input, 2-output Ridge meta-regressor.",
+  "stacking_alpha": 1.0,
+  "folds": 5,
+  "base_refit": false,
+  "final_output_floor": 0.0,
+  "assessment_limit": "Historical-check data were inspected in earlier work; this is a cross-fitted secondary analysis, not a new blind test or a future accuracy estimate.",
+  "uncertainty": "2000 site-cluster bootstrap samples, retaining all 15 ages per site; conditional on frozen predictions, not training-run uncertainty.",
+  "shap": "LightGBM native pred_contrib, unclipped outputs; 96 randomly selected historical-check sites, all 15 ages. Group hourly slots within the same summary using signed sums.",
+  "shap_seed": 20261027,
+  "source_model_sha256": {
+    "artifacts\\runs\\20261026_101258_559556_v1_cg_52814\\height.txt": "c36ba99d389554f69124ec2b152406b290cce3023b927085064fd9fb56ed8d8d",
+    "artifacts\\runs\\20261026_101258_559556_v1_cg_52814\\agb.txt": "47381daca213d3d450f540df18032f8544ef63c58e30bbff220ced6362c7dc39",
+    "artifacts\\runs\\20261026_101258_559556_v2_cg_52814\\best_direct.pt": "3fb1e84176294ee68e0f39cc9bafe38296b67f79ca4a9d7ce52ea85f954b785f",
+    "artifacts\\runs\\20261026_101258_559556_v2_cg_52814\\best_recursive.pt": "8cd65ffcc334d3942754092d0090cc00b53aeb7a91ec1f14a14f4e2c038e9eac",
+    "artifacts\\runs\\20261026_101258_559556_v2_cg_52814\\normalization.npz": "9298f3ac73f6c4a4eec6a65ded5e470d2f29a0025d9d3e547edfa8434dbdb32c"
+  },
+  "raw_data_read_only": true,
+  "finished_at": "2026-10-26T23:04:08+08:00",
+  "seconds": 14.969580700038932
+}

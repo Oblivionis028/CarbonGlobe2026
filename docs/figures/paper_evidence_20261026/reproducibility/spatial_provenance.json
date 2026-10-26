@@ -1,0 +1,120 @@
+{
+  "pft_labels": [
+    "Evergreen needleleaf",
+    "Deciduous needleleaf",
+    "Deciduous broadleaf",
+    "Evergreen broadleaf"
+  ],
+  "pft_abbreviations": [
+    "ENF",
+    "DNF",
+    "DBF",
+    "EBF"
+  ],
+  "original_simulator_pft_unknown": true,
+  "auxiliary_covariates_used_in_model_training": false,
+  "grid_alignment": "0.5-degree WGS84; row 0 latitude 89.75; column 0 longitude -179.75. CG nonzero mask in C order; all three split codes agree with official ids.",
+  "pft_method": "Sum 15 GFAD age-class fractions per PFT; use largest fraction where total mapped forest >=0.10 and dominant share >=0.60.",
+  "pft_order_basis": "NetCDF global attribute enumeration and five independent geographic distribution checks; model-internal vegetation type is not provided.",
+  "elevation_method": "Area-weighted mean of valid 3x3 WorldClim 10-arc-minute elevation cells; no-data excluded, sub-sea-level land retained.",
+  "context_year": "GFAD represents 2000-2010; a contextual map, not a simulated forest-type label or future observation.",
+  "gfad_url": "https://doi.pangaea.de/10.1594/PANGAEA.897392",
+  "gfad_download": "https://hs.pangaea.de/model/Poulter-etal_2018/GFAD_V1-1.zip",
+  "worldclim_url": "https://www.worldclim.org/data/worldclim21.html",
+  "worldclim_download": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_elev.zip",
+  "grid_source": "https://github.com/zhwang0/carbon-globe-website/blob/c2fb5b1fde4c0828ee962c3022ef3f7dff9c8051/js/explorer.js",
+  "pft_sanity_checks": {
+    "Amazon": {
+      "fractions": [
+        0.003958589863032103,
+        0.0,
+        0.00812514778226614,
+        0.9833325743675232
+      ],
+      "dominant_pft": 4,
+      "expected": 4
+    },
+    "Congo": {
+      "fractions": [
+        0.0061810556799173355,
+        0.0,
+        0.010348048061132431,
+        0.9775675535202027
+      ],
+      "dominant_pft": 4,
+      "expected": 4
+    },
+    "Siberian_larch": {
+      "fractions": [
+        6.919514999026433e-05,
+        0.9989601969718933,
+        0.0001381173060508445,
+        0.0001381173060508445
+      ],
+      "dominant_pft": 2,
+      "expected": 2
+    },
+    "Canada": {
+      "fractions": [
+        0.9017186760902404,
+        0.017935346812009815,
+        0.01723569072782993,
+        0.009042374789714815
+      ],
+      "dominant_pft": 1,
+      "expected": 1
+    },
+    "Eastern_US": {
+      "fractions": [
+        0.055542314425110824,
+        0.019682399928569794,
+        0.6724475026130675,
+        0.055958788841962814
+      ],
+      "dominant_pft": 3,
+      "expected": 3
+    }
+  },
+  "files": {
+    "GFAD_V1-1.zip": {
+      "bytes": 31751254,
+      "sha256": "634e45205a09911245e2e3fc94fa4d9e6a7c900929280ad2adeaf4ad7f16a3c7"
+    },
+    "GFAD_V1-1.nc": {
+      "bytes": 126500420,
+      "sha256": "247520d5b04ae56c627a619427911b8e192831a37baca354c287effa9921a330"
+    },
+    "wc2.1_10m_elev.zip": {
+      "bytes": 1332437,
+      "sha256": "6a9f4e9a37f289d594ed1567b63be344a4dacf247f0b69756e81df031087e3bd"
+    },
+    "wc2.1_10m_elev.tif": {
+      "bytes": 1340441,
+      "sha256": "b89becfdece8b61f4c28ea779e4a979d6729672dd99e870c8732026d5a9823aa"
+    }
+  },
+  "all_cg_sites": 54152,
+  "eligible_sites": 11869,
+  "counts": {
+    "ENF": {
+      "train": 4413,
+      "val": 23,
+      "holdout": 93
+    },
+    "DNF": {
+      "train": 1404,
+      "val": 7,
+      "holdout": 17
+    },
+    "DBF": {
+      "train": 1085,
+      "val": 8,
+      "holdout": 20
+    },
+    "EBF": {
+      "train": 4694,
+      "val": 26,
+      "holdout": 79
+    }
+  }
+}

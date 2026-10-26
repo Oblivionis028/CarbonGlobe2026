@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "Fig01_model_performance",
+    "width_mm": 180,
+    "height_mm": 126.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig02_reference_prediction_density",
+    "width_mm": 180,
+    "height_mm": 117.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig03_error_by_initial_age",
+    "width_mm": 180,
+    "height_mm": 123.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig04_error_growth_over_40_years",
+    "width_mm": 180,
+    "height_mm": 78.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig05_representative_trajectories",
+    "width_mm": 180,
+    "height_mm": 117.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig06_shap_importance_and_beeswarm",
+    "width_mm": 180,
+    "height_mm": 164.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig07_shap_dependence",
+    "width_mm": 180,
+    "height_mm": 124.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig08_historical_future_shift",
+    "width_mm": 180,
+    "height_mm": 119.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig09_future_zero_prediction_fraction",
+    "width_mm": 180,
+    "height_mm": 81.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig10_elevation_by_forest_type",
+    "width_mm": 180,
+    "height_mm": 141.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig11_error_by_mapped_forest_type",
+    "width_mm": 180,
+    "height_mm": 110.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig12_v2_grouped_sensitivity",
+    "width_mm": 180,
+    "height_mm": 163.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig13_cross_fitted_stacking_design",
+    "width_mm": 180,
+    "height_mm": 119.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig14_grouped_shapley_all_candidates",
+    "width_mm": 180,
+    "height_mm": 139.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  },
+  {
+    "slug": "Fig15_v2_fusion_shapley_distributions",
+    "width_mm": 180,
+    "height_mm": 133.0,
+    "font_min_pt": 8,
+    "png_dpi": 600,
+    "crop_check": "passed"
+  }
+]

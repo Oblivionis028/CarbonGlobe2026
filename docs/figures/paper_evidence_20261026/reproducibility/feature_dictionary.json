@@ -1,0 +1,2083 @@
+{
+  "source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0b82662b6c32e887bb252a74d8cb2d5e-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "page": 24,
+  "mapping_status": "Paper variable definitions plus local numerical/order consistency checks; not an author-supplied serialized-column manifest.",
+  "hourly_slot_note": "Four weather variables are interleaved by slot; absolute UTC/local-hour origin has not been established.",
+  "columns": [
+    {
+      "column": 0,
+      "name": "ta_m",
+      "label": "Air temperature",
+      "unit": "K",
+      "slot": null,
+      "group": "Air temperature"
+    },
+    {
+      "column": 1,
+      "name": "pr",
+      "label": "Precipitation",
+      "unit": "mm/month",
+      "slot": null,
+      "group": "Precipitation"
+    },
+    {
+      "column": 2,
+      "name": "tsl1",
+      "label": "Soil temperature 0.0988 m",
+      "unit": "K",
+      "slot": null,
+      "group": "Soil temperature 0.0988 m"
+    },
+    {
+      "column": 3,
+      "name": "tsl2",
+      "label": "Soil temperature 0.1952 m",
+      "unit": "K",
+      "slot": null,
+      "group": "Soil temperature 0.1952 m"
+    },
+    {
+      "column": 4,
+      "name": "tsl3",
+      "label": "Soil temperature 0.3859 m",
+      "unit": "K",
+      "slot": null,
+      "group": "Soil temperature 0.3859 m"
+    },
+    {
+      "column": 5,
+      "name": "tsl4",
+      "label": "Soil temperature 0.7626 m",
+      "unit": "K",
+      "slot": null,
+      "group": "Soil temperature 0.7626 m"
+    },
+    {
+      "column": 6,
+      "name": "tsl5",
+      "label": "Soil temperature 1.5071 m",
+      "unit": "K",
+      "slot": null,
+      "group": "Soil temperature 1.5071 m"
+    },
+    {
+      "column": 7,
+      "name": "tsl6",
+      "label": "Soil temperature 10 m",
+      "unit": "K",
+      "slot": null,
+      "group": "Soil temperature 10 m"
+    },
+    {
+      "column": 8,
+      "name": "co2",
+      "label": "CO2 slot 01",
+      "unit": "ppm",
+      "slot": 1,
+      "group": "CO2"
+    },
+    {
+      "column": 9,
+      "name": "co2",
+      "label": "CO2 slot 02",
+      "unit": "ppm",
+      "slot": 2,
+      "group": "CO2"
+    },
+    {
+      "column": 10,
+      "name": "co2",
+      "label": "CO2 slot 03",
+      "unit": "ppm",
+      "slot": 3,
+      "group": "CO2"
+    },
+    {
+      "column": 11,
+      "name": "co2",
+      "label": "CO2 slot 04",
+      "unit": "ppm",
+      "slot": 4,
+      "group": "CO2"
+    },
+    {
+      "column": 12,
+      "name": "co2",
+      "label": "CO2 slot 05",
+      "unit": "ppm",
+      "slot": 5,
+      "group": "CO2"
+    },
+    {
+      "column": 13,
+      "name": "co2",
+      "label": "CO2 slot 06",
+      "unit": "ppm",
+      "slot": 6,
+      "group": "CO2"
+    },
+    {
+      "column": 14,
+      "name": "co2",
+      "label": "CO2 slot 07",
+      "unit": "ppm",
+      "slot": 7,
+      "group": "CO2"
+    },
+    {
+      "column": 15,
+      "name": "co2",
+      "label": "CO2 slot 08",
+      "unit": "ppm",
+      "slot": 8,
+      "group": "CO2"
+    },
+    {
+      "column": 16,
+      "name": "co2",
+      "label": "CO2 slot 09",
+      "unit": "ppm",
+      "slot": 9,
+      "group": "CO2"
+    },
+    {
+      "column": 17,
+      "name": "co2",
+      "label": "CO2 slot 10",
+      "unit": "ppm",
+      "slot": 10,
+      "group": "CO2"
+    },
+    {
+      "column": 18,
+      "name": "co2",
+      "label": "CO2 slot 11",
+      "unit": "ppm",
+      "slot": 11,
+      "group": "CO2"
+    },
+    {
+      "column": 19,
+      "name": "co2",
+      "label": "CO2 slot 12",
+      "unit": "ppm",
+      "slot": 12,
+      "group": "CO2"
+    },
+    {
+      "column": 20,
+      "name": "co2",
+      "label": "CO2 slot 13",
+      "unit": "ppm",
+      "slot": 13,
+      "group": "CO2"
+    },
+    {
+      "column": 21,
+      "name": "co2",
+      "label": "CO2 slot 14",
+      "unit": "ppm",
+      "slot": 14,
+      "group": "CO2"
+    },
+    {
+      "column": 22,
+      "name": "co2",
+      "label": "CO2 slot 15",
+      "unit": "ppm",
+      "slot": 15,
+      "group": "CO2"
+    },
+    {
+      "column": 23,
+      "name": "co2",
+      "label": "CO2 slot 16",
+      "unit": "ppm",
+      "slot": 16,
+      "group": "CO2"
+    },
+    {
+      "column": 24,
+      "name": "co2",
+      "label": "CO2 slot 17",
+      "unit": "ppm",
+      "slot": 17,
+      "group": "CO2"
+    },
+    {
+      "column": 25,
+      "name": "co2",
+      "label": "CO2 slot 18",
+      "unit": "ppm",
+      "slot": 18,
+      "group": "CO2"
+    },
+    {
+      "column": 26,
+      "name": "co2",
+      "label": "CO2 slot 19",
+      "unit": "ppm",
+      "slot": 19,
+      "group": "CO2"
+    },
+    {
+      "column": 27,
+      "name": "co2",
+      "label": "CO2 slot 20",
+      "unit": "ppm",
+      "slot": 20,
+      "group": "CO2"
+    },
+    {
+      "column": 28,
+      "name": "co2",
+      "label": "CO2 slot 21",
+      "unit": "ppm",
+      "slot": 21,
+      "group": "CO2"
+    },
+    {
+      "column": 29,
+      "name": "co2",
+      "label": "CO2 slot 22",
+      "unit": "ppm",
+      "slot": 22,
+      "group": "CO2"
+    },
+    {
+      "column": 30,
+      "name": "co2",
+      "label": "CO2 slot 23",
+      "unit": "ppm",
+      "slot": 23,
+      "group": "CO2"
+    },
+    {
+      "column": 31,
+      "name": "co2",
+      "label": "CO2 slot 24",
+      "unit": "ppm",
+      "slot": 24,
+      "group": "CO2"
+    },
+    {
+      "column": 32,
+      "name": "dst",
+      "label": "Disturbance rate",
+      "unit": "1",
+      "slot": null,
+      "group": "Disturbance rate"
+    },
+    {
+      "column": 33,
+      "name": "hus",
+      "label": "Specific humidity slot 01",
+      "unit": "1",
+      "slot": 1,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 34,
+      "name": "ta_h",
+      "label": "Air temperature slot 01",
+      "unit": "K",
+      "slot": 1,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 35,
+      "name": "rsds",
+      "label": "Solar radiation slot 01",
+      "unit": "W/m2",
+      "slot": 1,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 36,
+      "name": "sfcWind",
+      "label": "Wind speed slot 01",
+      "unit": "m/s",
+      "slot": 1,
+      "group": "Wind speed"
+    },
+    {
+      "column": 37,
+      "name": "hus",
+      "label": "Specific humidity slot 02",
+      "unit": "1",
+      "slot": 2,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 38,
+      "name": "ta_h",
+      "label": "Air temperature slot 02",
+      "unit": "K",
+      "slot": 2,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 39,
+      "name": "rsds",
+      "label": "Solar radiation slot 02",
+      "unit": "W/m2",
+      "slot": 2,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 40,
+      "name": "sfcWind",
+      "label": "Wind speed slot 02",
+      "unit": "m/s",
+      "slot": 2,
+      "group": "Wind speed"
+    },
+    {
+      "column": 41,
+      "name": "hus",
+      "label": "Specific humidity slot 03",
+      "unit": "1",
+      "slot": 3,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 42,
+      "name": "ta_h",
+      "label": "Air temperature slot 03",
+      "unit": "K",
+      "slot": 3,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 43,
+      "name": "rsds",
+      "label": "Solar radiation slot 03",
+      "unit": "W/m2",
+      "slot": 3,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 44,
+      "name": "sfcWind",
+      "label": "Wind speed slot 03",
+      "unit": "m/s",
+      "slot": 3,
+      "group": "Wind speed"
+    },
+    {
+      "column": 45,
+      "name": "hus",
+      "label": "Specific humidity slot 04",
+      "unit": "1",
+      "slot": 4,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 46,
+      "name": "ta_h",
+      "label": "Air temperature slot 04",
+      "unit": "K",
+      "slot": 4,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 47,
+      "name": "rsds",
+      "label": "Solar radiation slot 04",
+      "unit": "W/m2",
+      "slot": 4,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 48,
+      "name": "sfcWind",
+      "label": "Wind speed slot 04",
+      "unit": "m/s",
+      "slot": 4,
+      "group": "Wind speed"
+    },
+    {
+      "column": 49,
+      "name": "hus",
+      "label": "Specific humidity slot 05",
+      "unit": "1",
+      "slot": 5,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 50,
+      "name": "ta_h",
+      "label": "Air temperature slot 05",
+      "unit": "K",
+      "slot": 5,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 51,
+      "name": "rsds",
+      "label": "Solar radiation slot 05",
+      "unit": "W/m2",
+      "slot": 5,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 52,
+      "name": "sfcWind",
+      "label": "Wind speed slot 05",
+      "unit": "m/s",
+      "slot": 5,
+      "group": "Wind speed"
+    },
+    {
+      "column": 53,
+      "name": "hus",
+      "label": "Specific humidity slot 06",
+      "unit": "1",
+      "slot": 6,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 54,
+      "name": "ta_h",
+      "label": "Air temperature slot 06",
+      "unit": "K",
+      "slot": 6,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 55,
+      "name": "rsds",
+      "label": "Solar radiation slot 06",
+      "unit": "W/m2",
+      "slot": 6,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 56,
+      "name": "sfcWind",
+      "label": "Wind speed slot 06",
+      "unit": "m/s",
+      "slot": 6,
+      "group": "Wind speed"
+    },
+    {
+      "column": 57,
+      "name": "hus",
+      "label": "Specific humidity slot 07",
+      "unit": "1",
+      "slot": 7,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 58,
+      "name": "ta_h",
+      "label": "Air temperature slot 07",
+      "unit": "K",
+      "slot": 7,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 59,
+      "name": "rsds",
+      "label": "Solar radiation slot 07",
+      "unit": "W/m2",
+      "slot": 7,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 60,
+      "name": "sfcWind",
+      "label": "Wind speed slot 07",
+      "unit": "m/s",
+      "slot": 7,
+      "group": "Wind speed"
+    },
+    {
+      "column": 61,
+      "name": "hus",
+      "label": "Specific humidity slot 08",
+      "unit": "1",
+      "slot": 8,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 62,
+      "name": "ta_h",
+      "label": "Air temperature slot 08",
+      "unit": "K",
+      "slot": 8,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 63,
+      "name": "rsds",
+      "label": "Solar radiation slot 08",
+      "unit": "W/m2",
+      "slot": 8,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 64,
+      "name": "sfcWind",
+      "label": "Wind speed slot 08",
+      "unit": "m/s",
+      "slot": 8,
+      "group": "Wind speed"
+    },
+    {
+      "column": 65,
+      "name": "hus",
+      "label": "Specific humidity slot 09",
+      "unit": "1",
+      "slot": 9,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 66,
+      "name": "ta_h",
+      "label": "Air temperature slot 09",
+      "unit": "K",
+      "slot": 9,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 67,
+      "name": "rsds",
+      "label": "Solar radiation slot 09",
+      "unit": "W/m2",
+      "slot": 9,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 68,
+      "name": "sfcWind",
+      "label": "Wind speed slot 09",
+      "unit": "m/s",
+      "slot": 9,
+      "group": "Wind speed"
+    },
+    {
+      "column": 69,
+      "name": "hus",
+      "label": "Specific humidity slot 10",
+      "unit": "1",
+      "slot": 10,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 70,
+      "name": "ta_h",
+      "label": "Air temperature slot 10",
+      "unit": "K",
+      "slot": 10,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 71,
+      "name": "rsds",
+      "label": "Solar radiation slot 10",
+      "unit": "W/m2",
+      "slot": 10,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 72,
+      "name": "sfcWind",
+      "label": "Wind speed slot 10",
+      "unit": "m/s",
+      "slot": 10,
+      "group": "Wind speed"
+    },
+    {
+      "column": 73,
+      "name": "hus",
+      "label": "Specific humidity slot 11",
+      "unit": "1",
+      "slot": 11,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 74,
+      "name": "ta_h",
+      "label": "Air temperature slot 11",
+      "unit": "K",
+      "slot": 11,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 75,
+      "name": "rsds",
+      "label": "Solar radiation slot 11",
+      "unit": "W/m2",
+      "slot": 11,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 76,
+      "name": "sfcWind",
+      "label": "Wind speed slot 11",
+      "unit": "m/s",
+      "slot": 11,
+      "group": "Wind speed"
+    },
+    {
+      "column": 77,
+      "name": "hus",
+      "label": "Specific humidity slot 12",
+      "unit": "1",
+      "slot": 12,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 78,
+      "name": "ta_h",
+      "label": "Air temperature slot 12",
+      "unit": "K",
+      "slot": 12,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 79,
+      "name": "rsds",
+      "label": "Solar radiation slot 12",
+      "unit": "W/m2",
+      "slot": 12,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 80,
+      "name": "sfcWind",
+      "label": "Wind speed slot 12",
+      "unit": "m/s",
+      "slot": 12,
+      "group": "Wind speed"
+    },
+    {
+      "column": 81,
+      "name": "hus",
+      "label": "Specific humidity slot 13",
+      "unit": "1",
+      "slot": 13,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 82,
+      "name": "ta_h",
+      "label": "Air temperature slot 13",
+      "unit": "K",
+      "slot": 13,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 83,
+      "name": "rsds",
+      "label": "Solar radiation slot 13",
+      "unit": "W/m2",
+      "slot": 13,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 84,
+      "name": "sfcWind",
+      "label": "Wind speed slot 13",
+      "unit": "m/s",
+      "slot": 13,
+      "group": "Wind speed"
+    },
+    {
+      "column": 85,
+      "name": "hus",
+      "label": "Specific humidity slot 14",
+      "unit": "1",
+      "slot": 14,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 86,
+      "name": "ta_h",
+      "label": "Air temperature slot 14",
+      "unit": "K",
+      "slot": 14,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 87,
+      "name": "rsds",
+      "label": "Solar radiation slot 14",
+      "unit": "W/m2",
+      "slot": 14,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 88,
+      "name": "sfcWind",
+      "label": "Wind speed slot 14",
+      "unit": "m/s",
+      "slot": 14,
+      "group": "Wind speed"
+    },
+    {
+      "column": 89,
+      "name": "hus",
+      "label": "Specific humidity slot 15",
+      "unit": "1",
+      "slot": 15,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 90,
+      "name": "ta_h",
+      "label": "Air temperature slot 15",
+      "unit": "K",
+      "slot": 15,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 91,
+      "name": "rsds",
+      "label": "Solar radiation slot 15",
+      "unit": "W/m2",
+      "slot": 15,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 92,
+      "name": "sfcWind",
+      "label": "Wind speed slot 15",
+      "unit": "m/s",
+      "slot": 15,
+      "group": "Wind speed"
+    },
+    {
+      "column": 93,
+      "name": "hus",
+      "label": "Specific humidity slot 16",
+      "unit": "1",
+      "slot": 16,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 94,
+      "name": "ta_h",
+      "label": "Air temperature slot 16",
+      "unit": "K",
+      "slot": 16,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 95,
+      "name": "rsds",
+      "label": "Solar radiation slot 16",
+      "unit": "W/m2",
+      "slot": 16,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 96,
+      "name": "sfcWind",
+      "label": "Wind speed slot 16",
+      "unit": "m/s",
+      "slot": 16,
+      "group": "Wind speed"
+    },
+    {
+      "column": 97,
+      "name": "hus",
+      "label": "Specific humidity slot 17",
+      "unit": "1",
+      "slot": 17,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 98,
+      "name": "ta_h",
+      "label": "Air temperature slot 17",
+      "unit": "K",
+      "slot": 17,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 99,
+      "name": "rsds",
+      "label": "Solar radiation slot 17",
+      "unit": "W/m2",
+      "slot": 17,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 100,
+      "name": "sfcWind",
+      "label": "Wind speed slot 17",
+      "unit": "m/s",
+      "slot": 17,
+      "group": "Wind speed"
+    },
+    {
+      "column": 101,
+      "name": "hus",
+      "label": "Specific humidity slot 18",
+      "unit": "1",
+      "slot": 18,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 102,
+      "name": "ta_h",
+      "label": "Air temperature slot 18",
+      "unit": "K",
+      "slot": 18,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 103,
+      "name": "rsds",
+      "label": "Solar radiation slot 18",
+      "unit": "W/m2",
+      "slot": 18,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 104,
+      "name": "sfcWind",
+      "label": "Wind speed slot 18",
+      "unit": "m/s",
+      "slot": 18,
+      "group": "Wind speed"
+    },
+    {
+      "column": 105,
+      "name": "hus",
+      "label": "Specific humidity slot 19",
+      "unit": "1",
+      "slot": 19,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 106,
+      "name": "ta_h",
+      "label": "Air temperature slot 19",
+      "unit": "K",
+      "slot": 19,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 107,
+      "name": "rsds",
+      "label": "Solar radiation slot 19",
+      "unit": "W/m2",
+      "slot": 19,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 108,
+      "name": "sfcWind",
+      "label": "Wind speed slot 19",
+      "unit": "m/s",
+      "slot": 19,
+      "group": "Wind speed"
+    },
+    {
+      "column": 109,
+      "name": "hus",
+      "label": "Specific humidity slot 20",
+      "unit": "1",
+      "slot": 20,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 110,
+      "name": "ta_h",
+      "label": "Air temperature slot 20",
+      "unit": "K",
+      "slot": 20,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 111,
+      "name": "rsds",
+      "label": "Solar radiation slot 20",
+      "unit": "W/m2",
+      "slot": 20,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 112,
+      "name": "sfcWind",
+      "label": "Wind speed slot 20",
+      "unit": "m/s",
+      "slot": 20,
+      "group": "Wind speed"
+    },
+    {
+      "column": 113,
+      "name": "hus",
+      "label": "Specific humidity slot 21",
+      "unit": "1",
+      "slot": 21,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 114,
+      "name": "ta_h",
+      "label": "Air temperature slot 21",
+      "unit": "K",
+      "slot": 21,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 115,
+      "name": "rsds",
+      "label": "Solar radiation slot 21",
+      "unit": "W/m2",
+      "slot": 21,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 116,
+      "name": "sfcWind",
+      "label": "Wind speed slot 21",
+      "unit": "m/s",
+      "slot": 21,
+      "group": "Wind speed"
+    },
+    {
+      "column": 117,
+      "name": "hus",
+      "label": "Specific humidity slot 22",
+      "unit": "1",
+      "slot": 22,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 118,
+      "name": "ta_h",
+      "label": "Air temperature slot 22",
+      "unit": "K",
+      "slot": 22,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 119,
+      "name": "rsds",
+      "label": "Solar radiation slot 22",
+      "unit": "W/m2",
+      "slot": 22,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 120,
+      "name": "sfcWind",
+      "label": "Wind speed slot 22",
+      "unit": "m/s",
+      "slot": 22,
+      "group": "Wind speed"
+    },
+    {
+      "column": 121,
+      "name": "hus",
+      "label": "Specific humidity slot 23",
+      "unit": "1",
+      "slot": 23,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 122,
+      "name": "ta_h",
+      "label": "Air temperature slot 23",
+      "unit": "K",
+      "slot": 23,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 123,
+      "name": "rsds",
+      "label": "Solar radiation slot 23",
+      "unit": "W/m2",
+      "slot": 23,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 124,
+      "name": "sfcWind",
+      "label": "Wind speed slot 23",
+      "unit": "m/s",
+      "slot": 23,
+      "group": "Wind speed"
+    },
+    {
+      "column": 125,
+      "name": "hus",
+      "label": "Specific humidity slot 24",
+      "unit": "1",
+      "slot": 24,
+      "group": "Specific humidity"
+    },
+    {
+      "column": 126,
+      "name": "ta_h",
+      "label": "Air temperature slot 24",
+      "unit": "K",
+      "slot": 24,
+      "group": "Hourly air temperature"
+    },
+    {
+      "column": 127,
+      "name": "rsds",
+      "label": "Solar radiation slot 24",
+      "unit": "W/m2",
+      "slot": 24,
+      "group": "Solar radiation"
+    },
+    {
+      "column": 128,
+      "name": "sfcWind",
+      "label": "Wind speed slot 24",
+      "unit": "m/s",
+      "slot": 24,
+      "group": "Wind speed"
+    },
+    {
+      "column": 129,
+      "name": "k_sat",
+      "label": "Hydraulic conductivity",
+      "unit": "mm/yr",
+      "slot": null,
+      "group": "Hydraulic conductivity"
+    },
+    {
+      "column": 130,
+      "name": "s_theta",
+      "label": "Saturated water content",
+      "unit": "m3/m3",
+      "slot": null,
+      "group": "Saturated water content"
+    },
+    {
+      "column": 131,
+      "name": "r_theta",
+      "label": "Residual water content",
+      "unit": "m3/m3",
+      "slot": null,
+      "group": "Residual water content"
+    },
+    {
+      "column": 132,
+      "name": "L",
+      "label": "Soil parameter L",
+      "unit": "1",
+      "slot": null,
+      "group": "Soil parameter L"
+    },
+    {
+      "column": 133,
+      "name": "n",
+      "label": "Soil parameter n",
+      "unit": "1",
+      "slot": null,
+      "group": "Soil parameter n"
+    },
+    {
+      "column": 134,
+      "name": "m",
+      "label": "Soil parameter m",
+      "unit": "1",
+      "slot": null,
+      "group": "Soil parameter m"
+    },
+    {
+      "column": 135,
+      "name": "sd",
+      "label": "Soil depth",
+      "unit": "mm",
+      "slot": null,
+      "group": "Soil depth"
+    }
+  ],
+  "summary_groups": [
+    {
+      "label": "Air temperature (mean)",
+      "variable": "ta_m",
+      "summary": "mean",
+      "columns": [
+        0
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Precipitation (mean)",
+      "variable": "pr",
+      "summary": "mean",
+      "columns": [
+        1
+      ],
+      "unit": "mm/month"
+    },
+    {
+      "label": "Soil temperature 0.0988 m (mean)",
+      "variable": "tsl1",
+      "summary": "mean",
+      "columns": [
+        2
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.1952 m (mean)",
+      "variable": "tsl2",
+      "summary": "mean",
+      "columns": [
+        3
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.3859 m (mean)",
+      "variable": "tsl3",
+      "summary": "mean",
+      "columns": [
+        4
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.7626 m (mean)",
+      "variable": "tsl4",
+      "summary": "mean",
+      "columns": [
+        5
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 1.5071 m (mean)",
+      "variable": "tsl5",
+      "summary": "mean",
+      "columns": [
+        6
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 10 m (mean)",
+      "variable": "tsl6",
+      "summary": "mean",
+      "columns": [
+        7
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "CO2 (mean)",
+      "variable": "co2",
+      "summary": "mean",
+      "columns": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "unit": "ppm"
+    },
+    {
+      "label": "Disturbance rate (mean)",
+      "variable": "dst",
+      "summary": "mean",
+      "columns": [
+        32
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Specific humidity (mean)",
+      "variable": "hus",
+      "summary": "mean",
+      "columns": [
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61,
+        65,
+        69,
+        73,
+        77,
+        81,
+        85,
+        89,
+        93,
+        97,
+        101,
+        105,
+        109,
+        113,
+        117,
+        121,
+        125
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Hourly air temperature (mean)",
+      "variable": "ta_h",
+      "summary": "mean",
+      "columns": [
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114,
+        118,
+        122,
+        126
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Solar radiation (mean)",
+      "variable": "rsds",
+      "summary": "mean",
+      "columns": [
+        35,
+        39,
+        43,
+        47,
+        51,
+        55,
+        59,
+        63,
+        67,
+        71,
+        75,
+        79,
+        83,
+        87,
+        91,
+        95,
+        99,
+        103,
+        107,
+        111,
+        115,
+        119,
+        123,
+        127
+      ],
+      "unit": "W/m2"
+    },
+    {
+      "label": "Wind speed (mean)",
+      "variable": "sfcWind",
+      "summary": "mean",
+      "columns": [
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128
+      ],
+      "unit": "m/s"
+    },
+    {
+      "label": "Hydraulic conductivity (mean)",
+      "variable": "k_sat",
+      "summary": "mean",
+      "columns": [
+        129
+      ],
+      "unit": "mm/yr"
+    },
+    {
+      "label": "Saturated water content (mean)",
+      "variable": "s_theta",
+      "summary": "mean",
+      "columns": [
+        130
+      ],
+      "unit": "m3/m3"
+    },
+    {
+      "label": "Residual water content (mean)",
+      "variable": "r_theta",
+      "summary": "mean",
+      "columns": [
+        131
+      ],
+      "unit": "m3/m3"
+    },
+    {
+      "label": "Soil parameter L (mean)",
+      "variable": "L",
+      "summary": "mean",
+      "columns": [
+        132
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil parameter n (mean)",
+      "variable": "n",
+      "summary": "mean",
+      "columns": [
+        133
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil parameter m (mean)",
+      "variable": "m",
+      "summary": "mean",
+      "columns": [
+        134
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil depth (mean)",
+      "variable": "sd",
+      "summary": "mean",
+      "columns": [
+        135
+      ],
+      "unit": "mm"
+    },
+    {
+      "label": "Air temperature (trend)",
+      "variable": "ta_m",
+      "summary": "trend",
+      "columns": [
+        136
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Precipitation (trend)",
+      "variable": "pr",
+      "summary": "trend",
+      "columns": [
+        137
+      ],
+      "unit": "mm/month"
+    },
+    {
+      "label": "Soil temperature 0.0988 m (trend)",
+      "variable": "tsl1",
+      "summary": "trend",
+      "columns": [
+        138
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.1952 m (trend)",
+      "variable": "tsl2",
+      "summary": "trend",
+      "columns": [
+        139
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.3859 m (trend)",
+      "variable": "tsl3",
+      "summary": "trend",
+      "columns": [
+        140
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.7626 m (trend)",
+      "variable": "tsl4",
+      "summary": "trend",
+      "columns": [
+        141
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 1.5071 m (trend)",
+      "variable": "tsl5",
+      "summary": "trend",
+      "columns": [
+        142
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 10 m (trend)",
+      "variable": "tsl6",
+      "summary": "trend",
+      "columns": [
+        143
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "CO2 (trend)",
+      "variable": "co2",
+      "summary": "trend",
+      "columns": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "unit": "ppm"
+    },
+    {
+      "label": "Disturbance rate (trend)",
+      "variable": "dst",
+      "summary": "trend",
+      "columns": [
+        168
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Specific humidity (trend)",
+      "variable": "hus",
+      "summary": "trend",
+      "columns": [
+        169,
+        173,
+        177,
+        181,
+        185,
+        189,
+        193,
+        197,
+        201,
+        205,
+        209,
+        213,
+        217,
+        221,
+        225,
+        229,
+        233,
+        237,
+        241,
+        245,
+        249,
+        253,
+        257,
+        261
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Hourly air temperature (trend)",
+      "variable": "ta_h",
+      "summary": "trend",
+      "columns": [
+        170,
+        174,
+        178,
+        182,
+        186,
+        190,
+        194,
+        198,
+        202,
+        206,
+        210,
+        214,
+        218,
+        222,
+        226,
+        230,
+        234,
+        238,
+        242,
+        246,
+        250,
+        254,
+        258,
+        262
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Solar radiation (trend)",
+      "variable": "rsds",
+      "summary": "trend",
+      "columns": [
+        171,
+        175,
+        179,
+        183,
+        187,
+        191,
+        195,
+        199,
+        203,
+        207,
+        211,
+        215,
+        219,
+        223,
+        227,
+        231,
+        235,
+        239,
+        243,
+        247,
+        251,
+        255,
+        259,
+        263
+      ],
+      "unit": "W/m2"
+    },
+    {
+      "label": "Wind speed (trend)",
+      "variable": "sfcWind",
+      "summary": "trend",
+      "columns": [
+        172,
+        176,
+        180,
+        184,
+        188,
+        192,
+        196,
+        200,
+        204,
+        208,
+        212,
+        216,
+        220,
+        224,
+        228,
+        232,
+        236,
+        240,
+        244,
+        248,
+        252,
+        256,
+        260,
+        264
+      ],
+      "unit": "m/s"
+    },
+    {
+      "label": "Hydraulic conductivity (trend)",
+      "variable": "k_sat",
+      "summary": "trend",
+      "columns": [
+        265
+      ],
+      "unit": "mm/yr"
+    },
+    {
+      "label": "Saturated water content (trend)",
+      "variable": "s_theta",
+      "summary": "trend",
+      "columns": [
+        266
+      ],
+      "unit": "m3/m3"
+    },
+    {
+      "label": "Residual water content (trend)",
+      "variable": "r_theta",
+      "summary": "trend",
+      "columns": [
+        267
+      ],
+      "unit": "m3/m3"
+    },
+    {
+      "label": "Soil parameter L (trend)",
+      "variable": "L",
+      "summary": "trend",
+      "columns": [
+        268
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil parameter n (trend)",
+      "variable": "n",
+      "summary": "trend",
+      "columns": [
+        269
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil parameter m (trend)",
+      "variable": "m",
+      "summary": "trend",
+      "columns": [
+        270
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil depth (trend)",
+      "variable": "sd",
+      "summary": "trend",
+      "columns": [
+        271
+      ],
+      "unit": "mm"
+    },
+    {
+      "label": "Air temperature (seasonality)",
+      "variable": "ta_m",
+      "summary": "seasonality",
+      "columns": [
+        272
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Precipitation (seasonality)",
+      "variable": "pr",
+      "summary": "seasonality",
+      "columns": [
+        273
+      ],
+      "unit": "mm/month"
+    },
+    {
+      "label": "Soil temperature 0.0988 m (seasonality)",
+      "variable": "tsl1",
+      "summary": "seasonality",
+      "columns": [
+        274
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.1952 m (seasonality)",
+      "variable": "tsl2",
+      "summary": "seasonality",
+      "columns": [
+        275
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.3859 m (seasonality)",
+      "variable": "tsl3",
+      "summary": "seasonality",
+      "columns": [
+        276
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 0.7626 m (seasonality)",
+      "variable": "tsl4",
+      "summary": "seasonality",
+      "columns": [
+        277
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 1.5071 m (seasonality)",
+      "variable": "tsl5",
+      "summary": "seasonality",
+      "columns": [
+        278
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Soil temperature 10 m (seasonality)",
+      "variable": "tsl6",
+      "summary": "seasonality",
+      "columns": [
+        279
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "CO2 (seasonality)",
+      "variable": "co2",
+      "summary": "seasonality",
+      "columns": [
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "unit": "ppm"
+    },
+    {
+      "label": "Disturbance rate (seasonality)",
+      "variable": "dst",
+      "summary": "seasonality",
+      "columns": [
+        304
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Specific humidity (seasonality)",
+      "variable": "hus",
+      "summary": "seasonality",
+      "columns": [
+        305,
+        309,
+        313,
+        317,
+        321,
+        325,
+        329,
+        333,
+        337,
+        341,
+        345,
+        349,
+        353,
+        357,
+        361,
+        365,
+        369,
+        373,
+        377,
+        381,
+        385,
+        389,
+        393,
+        397
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Hourly air temperature (seasonality)",
+      "variable": "ta_h",
+      "summary": "seasonality",
+      "columns": [
+        306,
+        310,
+        314,
+        318,
+        322,
+        326,
+        330,
+        334,
+        338,
+        342,
+        346,
+        350,
+        354,
+        358,
+        362,
+        366,
+        370,
+        374,
+        378,
+        382,
+        386,
+        390,
+        394,
+        398
+      ],
+      "unit": "K"
+    },
+    {
+      "label": "Solar radiation (seasonality)",
+      "variable": "rsds",
+      "summary": "seasonality",
+      "columns": [
+        307,
+        311,
+        315,
+        319,
+        323,
+        327,
+        331,
+        335,
+        339,
+        343,
+        347,
+        351,
+        355,
+        359,
+        363,
+        367,
+        371,
+        375,
+        379,
+        383,
+        387,
+        391,
+        395,
+        399
+      ],
+      "unit": "W/m2"
+    },
+    {
+      "label": "Wind speed (seasonality)",
+      "variable": "sfcWind",
+      "summary": "seasonality",
+      "columns": [
+        308,
+        312,
+        316,
+        320,
+        324,
+        328,
+        332,
+        336,
+        340,
+        344,
+        348,
+        352,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        400
+      ],
+      "unit": "m/s"
+    },
+    {
+      "label": "Hydraulic conductivity (seasonality)",
+      "variable": "k_sat",
+      "summary": "seasonality",
+      "columns": [
+        401
+      ],
+      "unit": "mm/yr"
+    },
+    {
+      "label": "Saturated water content (seasonality)",
+      "variable": "s_theta",
+      "summary": "seasonality",
+      "columns": [
+        402
+      ],
+      "unit": "m3/m3"
+    },
+    {
+      "label": "Residual water content (seasonality)",
+      "variable": "r_theta",
+      "summary": "seasonality",
+      "columns": [
+        403
+      ],
+      "unit": "m3/m3"
+    },
+    {
+      "label": "Soil parameter L (seasonality)",
+      "variable": "L",
+      "summary": "seasonality",
+      "columns": [
+        404
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil parameter n (seasonality)",
+      "variable": "n",
+      "summary": "seasonality",
+      "columns": [
+        405
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil parameter m (seasonality)",
+      "variable": "m",
+      "summary": "seasonality",
+      "columns": [
+        406
+      ],
+      "unit": "1"
+    },
+    {
+      "label": "Soil depth (seasonality)",
+      "variable": "sd",
+      "summary": "seasonality",
+      "columns": [
+        407
+      ],
+      "unit": "mm"
+    },
+    {
+      "label": "Initial height",
+      "variable": "height",
+      "summary": "initial",
+      "columns": [
+        408
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Initial AGB",
+      "variable": "agb",
+      "summary": "initial",
+      "columns": [
+        409
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Initial soil carbon",
+      "variable": "sc",
+      "summary": "initial",
+      "columns": [
+        410
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Initial LAI",
+      "variable": "lai",
+      "summary": "initial",
+      "columns": [
+        411
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Initial GPP",
+      "variable": "gpp",
+      "summary": "initial",
+      "columns": [
+        412
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Initial NPP",
+      "variable": "npp",
+      "summary": "initial",
+      "columns": [
+        413
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Initial Rh",
+      "variable": "rh",
+      "summary": "initial",
+      "columns": [
+        414
+      ],
+      "unit": "raw state"
+    },
+    {
+      "label": "Log initial age",
+      "variable": "logage",
+      "summary": "age",
+      "columns": [
+        415
+      ],
+      "unit": "log(1+yr)"
+    }
+  ],
+  "column_indexing": "zero_based"
+}
