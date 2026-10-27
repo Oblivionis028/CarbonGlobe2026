@@ -68,7 +68,7 @@ def write_json(path, value):
         temporary.unlink(missing_ok=True)
 
 
-def install(root):
+def install(root, suite=None):
     import sys
     sys.path.insert(0, str(Path(root) / "src"))
     import carbonglobe.core as core
@@ -100,4 +100,28 @@ def install(root):
                 time.sleep(.2)
 
     v2.atomic_save = checkpoint
+    if suite is not None:
+        suite = Path(suite)
+        flag = suite / "runtime_speedup.json"
+        if flag.exists():
+            import hashlib
+            from sync_optimization import build_worker
+            specification = read_json(flag)
+            generator = Path(__file__).resolve().parent / "sync_optimization.py"
+            if not specification.get("validated_exact_updates") or hashlib.sha256(generator.read_bytes()).hexdigest() != specification["generator_sha256"]:
+                raise RuntimeError("Speed optimization has not passed its exact-update checks")
+            compiled_worker, digest = build_worker(v2, suite / "source_snapshot/runtime_speedup_20261027/generated_worker.py")
+            if digest != specification["generated_worker_sha256"]:
+                raise RuntimeError("Generated performance worker differs from validated source")
+
+            def accelerated_worker(cfg, active_suite, job):
+                run = Path(active_suite) / "runs" / job["name"]
+                run.mkdir(parents=True, exist_ok=True)
+                write_json(run / "performance_protocol.json", {**specification,
+                    "method": "Same forward/backward/clip/AdamW, one combined finite-check synchronization, float64 GPU loss counters synchronized at checkpoint and epoch boundaries.",
+                    "training_sites": 52814, "batch_size": cfg["batch_size"], "sample_order_unchanged": True,
+                    "loss_and_optimizer_unchanged": True, "checkpoint_identity_unchanged": True})
+                return compiled_worker(cfg, active_suite, job)
+
+            v2.worker = accelerated_worker
     return v2

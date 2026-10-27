@@ -176,7 +176,7 @@ def main():
     if args.stage == "supervise":
         supervise(suite, output)
     else:
-        v2 = install(ROOT)
+        v2 = install(ROOT, suite)
         job = next((j for j in read_json(suite / "plan.json")["jobs"] if j["name"] == args.job), None)
         if job is None:
             raise ValueError("Unknown job")
