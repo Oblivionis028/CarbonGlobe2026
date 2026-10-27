@@ -1,5 +1,7 @@
 # CarbonGlobe 2026
 
+**15林龄全量对照已启动（2026-10-28）**：LightGBM与GRU各比较有／无同站点初态信息，全部52,814训练站点；见[启动与执行安排](docs/profile_full_launch_2026-10-28.md)。这是进入Transformer之前的补充实验，正式提交仍由用户手动完成。
+
 用户已完成R1/R2提交，官方确认公开榜分别为0.131/0.128；**当前最佳为R2：七项初态还原后的C2，0.128**，见[实际结果](docs/c2_initial_inverse_submission_results_2026-10-27.md)。**下一步提醒：全量检验加入同站点15个林龄初态信息的模型**，见[待办](docs/next_full_profile_experiment.md)。
 
 V2全量收尾实验已于**2026-10-27 19:24完成**：52,814训练站点，12个模型全部完成重载检查并本地归档；见[完成复核与主要结论](docs/v2_closeout_review_2026-10-27.md)和[完整实验报告](docs/v2_closeout_results_2026-10-27.md)。本轮未自动提交Kaggle，V3尚未启动。
