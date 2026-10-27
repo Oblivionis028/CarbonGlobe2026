@@ -41,3 +41,8 @@
 原始数据及旧封存模型不作修改，不上传数据，不自动提交Kaggle。
 
 依据：[PyTorch性能指南中的CPU与GPU同步说明](https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide.html#avoid-unnecessary-cpu-gpu-synchronization)，以及本次机器上的直接数值与速度核验。使用本地PyTorch 2.11.0+cu128，没有升级运行环境。
+
+
+## 17:55后续更新
+
+已进一步接入年度部分的手工CUDA图执行方案，保留原混合精度设置并另做严格数值核验。实际整轮用时改善和显存情况见[v2_annual_cuda_graph_speedup_2026-10-27.md](v2_annual_cuda_graph_speedup_2026-10-27.md)。本文件前面的同步优化记录保留为历史过程。

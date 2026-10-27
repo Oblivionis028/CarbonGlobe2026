@@ -107,18 +107,28 @@ def install(root, suite=None):
             import hashlib
             from sync_optimization import build_worker
             specification = read_json(flag)
+            if hashlib.sha256((suite/'config.json').read_bytes()).hexdigest()!=specification['original_config_sha256']:
+                raise RuntimeError('Experiment configuration differs from the validated performance runtime')
             generator = Path(__file__).resolve().parent / "sync_optimization.py"
             if not specification.get("validated_exact_updates") or hashlib.sha256(generator.read_bytes()).hexdigest() != specification["generator_sha256"]:
                 raise RuntimeError("Speed optimization has not passed its exact-update checks")
             compiled_worker, digest = build_worker(v2, suite / "source_snapshot/runtime_speedup_20261027/generated_worker.py")
             if digest != specification["generated_worker_sha256"]:
                 raise RuntimeError("Generated performance worker differs from validated source")
+            if specification.get('annual_cuda_graph'):
+                from annual_graph_optimization import build_graph_worker
+                annual_module=Path(__file__).resolve().parent/'annual_graph_optimization.py'
+                if hashlib.sha256(annual_module.read_bytes()).hexdigest()!=specification['annual_module_sha256']:
+                    raise RuntimeError('Annual graph module differs from validated runtime')
+                compiled_worker,annual_digest=build_graph_worker(v2,suite/'source_snapshot/runtime_annual_graph_20261027/generated_annual_worker.py')
+                if annual_digest!=specification['annual_worker_sha256']:
+                    raise RuntimeError('Annual graph worker differs from validated source')
 
             def accelerated_worker(cfg, active_suite, job):
                 run = Path(active_suite) / "runs" / job["name"]
                 run.mkdir(parents=True, exist_ok=True)
                 write_json(run / "performance_protocol.json", {**specification,
-                    "method": "Same forward/backward/clip/AdamW, one combined finite-check synchronization, float64 GPU loss counters synchronized at checkpoint and epoch boundaries.",
+                    "method": ("Monthly GRU remains eager; annual forward/backward captured as a CUDA graph; same global gradient clipping and AdamW; live data copied each batch and partial batch uses eager fallback." if specification.get('annual_cuda_graph') else "Same forward/backward/clip/AdamW, one combined finite-check synchronization, float64 GPU loss counters synchronized at checkpoint and epoch boundaries."),
                     "training_sites": 52814, "batch_size": cfg["batch_size"], "sample_order_unchanged": True,
                     "loss_and_optimizer_unchanged": True, "checkpoint_identity_unchanged": True})
                 return compiled_worker(cfg, active_suite, job)
