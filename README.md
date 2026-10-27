@@ -1,5 +1,7 @@
 # CarbonGlobe 2026
 
+封存C2的初态还原对照已完成，R1（还原两项）和R2（还原七项）完整预测与文件核验通过，待用户手动提交；见[结果与最后两次提交计划](docs/c2_initial_inverse_ablation_2026-10-27.md)。**下一步提醒：取得R1/R2分数后，全量检验加入同站点15个林龄初态信息的模型**，见[待办](docs/next_full_profile_experiment.md)。
+
 V2全量收尾实验已于**2026-10-27 19:24完成**：52,814训练站点，12个模型全部完成重载检查并本地归档；见[完成复核与主要结论](docs/v2_closeout_review_2026-10-27.md)和[完整实验报告](docs/v2_closeout_results_2026-10-27.md)。本轮未自动提交Kaggle，V3尚未启动。
 
 论文分析图组与补充实验见[15幅图、图注与质量记录](docs/paper_evidence_2026-10-26.md)。
