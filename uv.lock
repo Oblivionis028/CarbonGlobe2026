@@ -10,7 +10,7 @@ supported-markers = [
 
 [[package]]
 name = "carbonglobe2026-baseline"
-version = "1.1.0"
+version = "2.0.0"
 source = { virtual = "." }
 dependencies = [
     { name = "lightgbm" },
