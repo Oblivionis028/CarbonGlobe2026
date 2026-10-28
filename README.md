@@ -1,6 +1,6 @@
 # CarbonGlobe 2026
 
-**补充诊断进行中：旧GRU初态对照、Transformer跨时期训练、分项分析及生物学规则核查。** 见[执行安排与进度入口](docs/followup_launch_2026-10-28.md)及[汇总报告](docs/followup_diagnostics_2026-10-28.md)。
+**四项补充诊断已完成。** 旧S2/C3原样预测完整复现，两份还原候选核验通过；Transformer前20年全站点训练与后20年检查完成。 见[执行安排与进度入口](docs/followup_launch_2026-10-28.md)及[汇总报告](docs/followup_diagnostics_2026-10-28.md)。
 
 **V3首轮两组全量模型已于2026-10-28 15:57完成。** 58轮提前停止，3份完整候选及封存复核通过；单独Transformer尚未超过旧GRU，固定融合虽改善本地误差，公开榜为0.096，未胜过原0.088；见[实际评分与调整](docs/v3_first_submission_result_2026-10-28.md)。详见[完成结果](docs/v3_first_full_results_2026-10-28.md)。
 
