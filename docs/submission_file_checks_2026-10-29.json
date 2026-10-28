@@ -1,0 +1,85 @@
+{
+  "prepared_at": "2026-10-28T19:42:34+08:00",
+  "planned_manual_submission_date": "2026-10-29",
+  "best_public_mse": 0.088,
+  "scope": "Three frozen 40-year model candidates; no retraining, no uploads, no automated submissions",
+  "sample_submission": "D:\\KAGGLE\\CarbonGlobe2026\\data\\competition\\public\\sample_submission.csv",
+  "sample_sha256": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436",
+  "candidates": [
+    {
+      "order": 1,
+      "key": "TF40",
+      "description": "40年Transformer单模型，含15林龄初态信息",
+      "filename": "CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv",
+      "source": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_132647_v3_first_full_pair_archive\\candidates\\CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv",
+      "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_132647_v3_first_full_pair_archive",
+      "source_checks": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_132647_v3_first_full_pair_archive\\candidates\\TF_profile_n1_checks.json",
+      "checks": {
+        "rows": 185130,
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "sample_id_order_exact": true,
+        "finite": true,
+        "nonnegative": true,
+        "sha256": "879289412cade47dc7216259f0080560d06ff33f6963a5286296005783087f9d"
+      },
+      "submission_note": "TF40_profile_n1_R2initial_frozen20261028",
+      "public_score": null,
+      "submitted": false,
+      "delivery_path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\2026-10-29_提交包_TF_U1_U2\\CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv"
+    },
+    {
+      "order": 2,
+      "key": "U1",
+      "description": "原S2逐年反馈GRU，仅统一R2初态处理",
+      "filename": "CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv",
+      "source": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv",
+      "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive",
+      "source_checks": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\U1_S2_inverse7_checks.json",
+      "checks": {
+        "rows": 185130,
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "sample_id_order_exact": true,
+        "finite": true,
+        "nonnegative": true,
+        "sha256": "11d595aea90739e73756a36272930f74e288613e8def27e97aed32bcd8b915a8"
+      },
+      "submission_note": "U1_S2_inverse7_frozen20261028",
+      "public_score": null,
+      "submitted": false,
+      "delivery_path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\2026-10-29_提交包_TF_U1_U2\\CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv"
+    },
+    {
+      "order": 3,
+      "key": "U2",
+      "description": "原C3三个GRU平均，仅统一R2初态处理",
+      "filename": "CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv",
+      "source": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv",
+      "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive",
+      "source_checks": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\U2_C3_inverse7_n3_checks.json",
+      "checks": {
+        "rows": 185130,
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "sample_id_order_exact": true,
+        "finite": true,
+        "nonnegative": true,
+        "sha256": "73bbc7a4f5e9d22f7eb86ba31c4e580b21fa3287a574f6fec63aec43fc8087b7"
+      },
+      "submission_note": "U2_C3_inverse7_n3_frozen20261028",
+      "public_score": null,
+      "submitted": false,
+      "delivery_path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\2026-10-29_提交包_TF_U1_U2\\CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv"
+    }
+  ]
+}
