@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import os
 from pathlib import Path
 import shutil
 import time
@@ -15,6 +16,7 @@ from .fullcg_data import open_stream, site_blocks
 from .profile_data import ARMS, prepare as prepare_profile, read_json, write_json, source_preserved, status
 from .profile_gru import make_block, evaluate, future_predict, save_pt
 from .transformer import build_model
+from .transformer_stream import training_blocks
 from .v2 import matched_loss
 
 
@@ -28,8 +30,9 @@ def prepare(cfg, suite):
     prepare_profile(cfg, suite)
     project = Path(cfg['project'])
     sources = [*sorted((project / 'src/carbonglobe').glob('*.py')),
-               project / 'scripts/run_transformer.py', project / 'configs/v3_transformer.json',
-               project / 'tests/test_transformer.py',
+               project / 'scripts/run_transformer.py', project / 'scripts/supervise_transformer.py',
+               project / 'configs/v3_transformer.json',
+               project / 'tests/test_transformer.py', project / 'tests/test_transformer_stream.py',
                *sorted((project / 'scripts/resilient_v2').glob('*.py'))]
     lock = {}
     for source in sources:
@@ -52,7 +55,7 @@ def prepare(cfg, suite):
               'first_run': 'one full-site matched pair, seed 20261026, at most 60 epochs',
               'repeats_and_early20': 'separate explicit jobs after first full result',
               'input_and_loss': 'same raw inputs, train-only statistics, target scaling, loss and output floor as profile GRU',
-              'architecture_comparison': 'whole hierarchical encoder changes; not an isolated annual-attention ablation',
+              'architecture_comparison': 'whole encoder and batch size differ from frozen GRU; compare complete recipes, not an architecture-only causal effect',
               'test_transform_officially_confirmed': False,
               'uploaded_by_agent': False}
     write_json(suite / 'v3_prepared.json', record)
@@ -152,11 +155,13 @@ def run_pair(cfg, suite, seed=None, window='history40'):
         'created_at': now(), **identity, 'train_sites': 52814, 'trajectories_per_epoch': 792210,
         'parameters_per_arm': sum(p.numel() for p in original.parameters()), 'years': years,
         'paired_initial_weights_equal': True, 'same_minibatch_order': True,
+        'worker_pid': os.getpid(), 'batch_size': cfg['batch_size'],
+        'cpu_prefetch': cfg.get('cpu_prefetch', False), 'training_site_block': cfg['training_site_block'],
         'selection': '338-site endpoint MSE with final negative predictions floored at zero',
         'loss': '0.5 endpoint MSE + 0.5 all-year MSE, raw signed outputs during training',
         'automatic_repeats': False, 'future_labels_as_input': False})
     write_json(Path(cfg['output']) / '任务状态.json', {'updated_at': now(), 'full_training_started': True,
-               'name': name, 'stage': 'running', 'suite': str(suite)})
+               'name': name, 'stage': 'running', 'suite': str(suite), 'worker_pid': os.getpid()})
     torch.cuda.reset_peak_memory_stats()
 
     def checkpoint(epoch, block, offset, count, accum):
@@ -179,10 +184,8 @@ def run_pair(cfg, suite, seed=None, window='history40'):
             accum = {a: torch.tensor(sums[a], dtype=torch.float64, device='cuda') for a in ARMS}
             for m in models.values():
                 m.train()
-            for bi, positions in enumerate(site_blocks(52814, cfg['training_site_block'], seed, epoch)):
-                if resume and bi < first_block:
-                    continue
-                block = make_block(train, positions, stats, 0, years)
+            for bi, positions, block in training_blocks(train, stats, cfg, seed, epoch, years,
+                                                        first_block if resume else 0):
                 order = np.random.default_rng(np.random.SeedSequence([seed, epoch, bi])).permutation(len(positions) * 15)
                 begin = first_offset if resume and bi == first_block else 0
                 for offset in range(begin, len(order), cfg['batch_size']):

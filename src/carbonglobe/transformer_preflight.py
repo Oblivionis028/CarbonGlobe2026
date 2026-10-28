@@ -28,7 +28,7 @@ def preflight(cfg, suite):
         raise ValueError('Preflight must not modify an already-started training suite')
     capture = io.StringIO()
     tests = unittest.TestSuite()
-    for pattern in ['test_transformer.py', 'test_profile_features.py', 'test_fullcg.py']:
+    for pattern in ['test_transformer.py', 'test_transformer_stream.py', 'test_profile_features.py', 'test_fullcg.py']:
         tests.addTests(unittest.defaultTestLoader.discover(str(Path(cfg['project']) / 'tests'), pattern=pattern))
     result = unittest.TextTestRunner(stream=capture, verbosity=2).run(tests)
     (suite / 'unit_checks.txt').write_text(capture.getvalue(), encoding='utf-8')
@@ -49,7 +49,8 @@ def preflight(cfg, suite):
     np.testing.assert_array_equal(np.sort(scheduled_ids), np.arange(52814))
     batch_sizes = [min(cfg['batch_size'], n * 15 - j)
                    for n in map(len, scheduled) for j in range(0, n * 15, cfg['batch_size'])]
-    if sum(batch_sizes) != 792210 or batch_sizes[-1] != 146:
+    expected_tail = (len(scheduled[-1]) * 15 - 1) % cfg['batch_size'] + 1
+    if sum(batch_sizes) != 792210 or batch_sizes[-1] != expected_tail:
         raise ValueError('Full-epoch coverage/tail differs from the declared schedule')
 
     # Changing supervision after the initial year must not alter any model input.
@@ -65,6 +66,14 @@ def preflight(cfg, suite):
         raise ValueError('Supervision perturbation was ineffective')
     del a, b, changed
 
+    if cfg.get('cpu_prefetch', False):
+        from .transformer_stream import cpu_block, to_cuda
+        reference = make_block(train, np.arange(3), stats, 0, 40)
+        staged = to_cuda(cpu_block(train, np.arange(3), stats, 40, cfg.get('pin_memory', True)), True)
+        for key in reference:
+            torch.testing.assert_close(reference[key], staged[key], rtol=0, atol=0)
+        del reference, staged
+
     base = build_model(cfg).cuda()
     torch.nn.init.normal_(base.head[-1].weight, std=.01)
     models = {'control': base, 'profile': copy.deepcopy(base)}
@@ -72,9 +81,9 @@ def preflight(cfg, suite):
         torch.testing.assert_close(x, y, atol=0, rtol=0)
     optimizers = {a: torch.optim.AdamW(m.parameters(), lr=cfg['learning_rate'], weight_decay=cfg['weight_decay'])
                   for a, m in models.items()}
-    block = make_block(train, np.arange(18), stats, 0, 40)
+    block = make_block(train, np.arange(max(18, math.ceil(cfg['batch_size'] / 15))), stats, 0, 40)
     torch.cuda.reset_peak_memory_stats()
-    for n in [cfg['batch_size'], 146, cfg['batch_size']]:
+    for n in [cfg['batch_size'], expected_tail, cfg['batch_size']]:
         rows = torch.arange(n, device='cuda')
         for arm in ARMS:
             update(models[arm], optimizers[arm], (block['climate'][rows // 15], block[arm][rows],
@@ -172,7 +181,8 @@ def preflight(cfg, suite):
         'unit_tests_passed': result.testsRun, 'parameters_per_arm': sum(p.numel() for p in base.parameters()),
         'gpu': torch.cuda.get_device_name(), 'torch': torch.__version__, 'cuda': torch.version.cuda,
         'dtype': 'BF16 autocast, FP32 weights/loss/optimizer',
-        'real_batches_checked': [256, 146, 256], 'optimizer_resume_next_update_exact': True,
+        'real_batches_checked': [cfg['batch_size'], expected_tail, cfg['batch_size']], 'optimizer_resume_next_update_exact': True,
+        'prefetch_inputs_match_original_exactly': cfg.get('cpu_prefetch', False),
         'future_labels_do_not_change_inputs': True, 'site_splits_disjoint': True,
         'all_52814_sites_scheduled_once': True, 'trajectories_per_epoch': sum(batch_sizes),
         'paired_batches_per_epoch': len(batch_sizes), 'years_checked': [20, 40],
