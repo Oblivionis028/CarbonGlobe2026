@@ -1,10 +1,10 @@
-# 2026年10月29日提交计划
+# 2026年10月29日提交计划与实际结果
 
-已按用户确认的顺序准备三份封存文件。由用户手动提交，先完成这三次对照，再决定新的训练任务。公开榜工作基准为0.088。
+三份封存文件均已由用户手动提交并完成评分。官方于2026-10-29 11:13核对：TF40为0.124、U1为0.156、U2为0.131。公开榜工作基准仍为0.088。
 
 | 顺序 | 文件 | 要回答的问题 |
 |---|---|---|
-| 1 | [TF40：40年Transformer单模型，含15林龄初态信息](<D:/Codex program/2026-10-24/ieee-big-data-cup-2026-carbonglobe-2/outputs/2026-10-29_提交包_TF_U1_U2/CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv>) | 查看Transformer自身的未来表现，并与今日0.096融合对照 |
+| 1 | [TF40：40年Transformer单模型，含15林龄初态信息](<D:/Codex program/2026-10-24/ieee-big-data-cup-2026-carbonglobe-2/outputs/2026-10-29_提交包_TF_U1_U2/CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv>) | 查看Transformer自身的未来表现，并与此前0.096融合对照 |
 | 2 | [U1：原S2逐年反馈GRU，仅统一R2初态处理](<D:/Codex program/2026-10-24/ieee-big-data-cup-2026-carbonglobe-2/outputs/2026-10-29_提交包_TF_U1_U2/CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv>) | 对照原S2的0.186，检验统一初态处理的影响 |
 | 3 | [U2：原C3三个GRU平均，仅统一R2初态处理](<D:/Codex program/2026-10-24/ieee-big-data-cup-2026-carbonglobe-2/outputs/2026-10-29_提交包_TF_U1_U2/CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv>) | 对照原C3的0.175，检验统一初态处理的影响 |
 
@@ -13,15 +13,15 @@
 1. 按TF40、U1、U2顺序上传，每份评分完成后记录文件名、说明和公开分数。
 2. TF40选用带15林龄初态信息的40年单模型；本文件夹没有20年诊断模型，也没有今日的0.096融合CSV。
 3. 三份文件都已经采用提交要求的尺度，不再除以归一化系数；不再修改预测或融合比例。
-4. 文件格式检查通过不代表预测准确。三份候选目前均没有公开榜成绩。
+4. 文件格式检查通过不代表预测准确。三份候选均已评分，具体结果见下表。
 
 ## 结果记录
 
 | 顺序 | 标识 | 建议填写的提交说明 | 公开MSE | 结果状态 |
 |---|---|---|---:|---|
-| 1 | TF40 | TF40_profile_n1_R2initial_frozen20261028 | 待填写 | 尚未提交 |
-| 2 | U1 | U1_S2_inverse7_frozen20261028 | 待填写 | 尚未提交 |
-| 3 | U2 | U2_C3_inverse7_n3_frozen20261028 | 待填写 | 尚未提交 |
+| 1 | TF40 | TF40_profile_n1_R2initial_frozen20261028 | 0.124 | COMPLETE |
+| 2 | U1 | U1_S2_inverse7_frozen20261028 | 0.156 | COMPLETE |
+| 3 | U2 | U2_C3_inverse7_n3_frozen20261028 | 0.131 | COMPLETE |
 
 ## 结果出来后如何决定
 
@@ -36,3 +36,7 @@
 三份CSV均为185,130行，列名、ID及顺序与样例一致，预测均为有限非负数；来源和复制后SHA-256一致。详细记录见同目录的文件检查与来源.json。
 
 本次只复制已有候选，未修改原始数据、封存模型或原提交文件；未重新训练，未上传数据，未自动提交Kaggle。
+
+## 本轮评分后的决定
+
+三份都未超过0.088。建议保留剩余两次额度，优先设计全站点GRU训练起点变化对照；尚未启动新的训练。详见[结果与下一步](three_submission_results_2026-10-29.md)。

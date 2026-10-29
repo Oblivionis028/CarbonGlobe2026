@@ -1,0 +1,187 @@
+{
+  "recorded_at": "2026-10-29T11:14:09+08:00",
+  "official_checked_at": "2026-10-29T11:13:06+08:00",
+  "all_three_complete": true,
+  "public_scores": {
+    "TF40": 0.124,
+    "U1": 0.156,
+    "U2": 0.131,
+    "best": 0.088,
+    "blend": 0.096,
+    "S2": 0.186,
+    "C3": 0.175,
+    "GRU3": 0.117,
+    "LGB3": 0.106
+  },
+  "relative_changes_from_displayed_scores": {
+    "U1_vs_S2_percent": 16.129032258064512,
+    "U2_vs_C3_percent": 25.14285714285713,
+    "TF40_increase_vs_best_percent": 40.90909090909092
+  },
+  "official_submissions": {
+    "TF40": {
+      "filename": "CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.124",
+      "submission_reference": 57756847,
+      "date_api": "2026-10-29 03:08:20.033000"
+    },
+    "U1": {
+      "filename": "CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.156",
+      "submission_reference": 57756843,
+      "date_api": "2026-10-29 03:08:08.847000"
+    },
+    "U2": {
+      "filename": "CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.131",
+      "submission_reference": 57756839,
+      "date_api": "2026-10-29 03:07:57.243000"
+    },
+    "best": {
+      "filename": "CarbonGlobe_profile_family_mean_n3_CG52814_R2initial_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.088",
+      "submission_reference": 57723320,
+      "date_api": "2026-10-28 04:10:54.063000"
+    },
+    "blend": {
+      "filename": "CarbonGlobe_TF_profile_n1_best0088_equal_CG52814_R2initial_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.096",
+      "submission_reference": 57732815,
+      "date_api": "2026-10-28 09:53:26.533000"
+    },
+    "S2": {
+      "filename": "CarbonGlobe_S2_V2_recursive_CG52814_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.186",
+      "submission_reference": 57664200,
+      "date_api": "2026-10-26 11:15:25.950000"
+    },
+    "C3": {
+      "filename": "CarbonGlobe_C3_V2_noanchor3_CG52814_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.175",
+      "submission_reference": 57703095,
+      "date_api": "2026-10-27 13:53:06.077000"
+    },
+    "GRU3": {
+      "filename": "CarbonGlobe_GRU_profile_n3_CG52814_R2initial_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.117",
+      "submission_reference": 57723309,
+      "date_api": "2026-10-28 04:10:32.493000"
+    },
+    "LGB3": {
+      "filename": "CarbonGlobe_LGB_profile_n3_CG52814_R2initial_nonnegative.csv",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.106",
+      "submission_reference": 57723312,
+      "date_api": "2026-10-28 04:10:42.050000"
+    }
+  },
+  "allowance": {
+    "num_today": 3,
+    "num_total": 19,
+    "num_allowed_now": 2,
+    "limited_by_total": false
+  },
+  "best_public_mse_unchanged": 0.088,
+  "candidate_checks": [
+    {
+      "order": 1,
+      "key": "TF40",
+      "description": "40年Transformer单模型，含15林龄初态信息",
+      "filename": "CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv",
+      "source": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_132647_v3_first_full_pair_archive\\candidates\\CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv",
+      "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_132647_v3_first_full_pair_archive",
+      "source_checks": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_132647_v3_first_full_pair_archive\\candidates\\TF_profile_n1_checks.json",
+      "checks": {
+        "rows": 185130,
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "sample_id_order_exact": true,
+        "finite": true,
+        "nonnegative": true,
+        "sha256": "879289412cade47dc7216259f0080560d06ff33f6963a5286296005783087f9d"
+      },
+      "submission_note": "TF40_profile_n1_R2initial_frozen20261028",
+      "public_score": null,
+      "submitted": false,
+      "delivery_path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\2026-10-29_提交包_TF_U1_U2\\CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv"
+    },
+    {
+      "order": 2,
+      "key": "U1",
+      "description": "原S2逐年反馈GRU，仅统一R2初态处理",
+      "filename": "CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv",
+      "source": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv",
+      "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive",
+      "source_checks": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\U1_S2_inverse7_checks.json",
+      "checks": {
+        "rows": 185130,
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "sample_id_order_exact": true,
+        "finite": true,
+        "nonnegative": true,
+        "sha256": "11d595aea90739e73756a36272930f74e288613e8def27e97aed32bcd8b915a8"
+      },
+      "submission_note": "U1_S2_inverse7_frozen20261028",
+      "public_score": null,
+      "submitted": false,
+      "delivery_path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\2026-10-29_提交包_TF_U1_U2\\CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv"
+    },
+    {
+      "order": 3,
+      "key": "U2",
+      "description": "原C3三个GRU平均，仅统一R2初态处理",
+      "filename": "CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv",
+      "source": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv",
+      "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive",
+      "source_checks": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_183711_followup_diagnostics_archive\\outputs\\明日候选\\U2_C3_inverse7_n3_checks.json",
+      "checks": {
+        "rows": 185130,
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "sample_id_order_exact": true,
+        "finite": true,
+        "nonnegative": true,
+        "sha256": "73bbc7a4f5e9d22f7eb86ba31c4e580b21fa3287a574f6fec63aec43fc8087b7"
+      },
+      "submission_note": "U2_C3_inverse7_n3_frozen20261028",
+      "public_score": null,
+      "submitted": false,
+      "delivery_path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\2026-10-29_提交包_TF_U1_U2\\CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv"
+    }
+  ],
+  "mixture_diagnostic": {
+    "condition": "Same public subset and mean squared error; frozen blend is 0.5 best + 0.5 TF40",
+    "csv_rows_checked": 185130,
+    "csv_max_absolute_linearity_difference": 0.0,
+    "nominal_public_error_cross_second_moment": 0.08600000000000001,
+    "nominal_prediction_difference_MSE_on_public_subset": 0.03999999999999998,
+    "nominal_TF_weight_minimizing_public_displayed_MSE": 0.049999999999999725,
+    "nominal_MSE_gain": 9.999999999999884e-05,
+    "limitations": "Derived from rounded aggregate scores; not centered error correlation, not a validated weight or private-score estimate",
+    "new_blend_generated": false,
+    "public_scores_used_for_training": false
+  },
+  "next_priority": "Propose full-site GRU training with varied historical starting years; preserve full40 main task and frozen LightGBM; no new training launched",
+  "new_training_started": false,
+  "uploaded_by_agent": false,
+  "archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\TF_U1_U2_public_results_20261029",
+  "source_git_before_results": "a7a4a98811f6a9f1a1ce441b334fd721f86806dd"
+}
