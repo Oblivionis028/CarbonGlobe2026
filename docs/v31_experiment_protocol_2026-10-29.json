@@ -1,0 +1,124 @@
+{
+  "protocol": "V3.1_fixed_origin_vs_varied_origin_v1",
+  "status": "design_only_not_implemented",
+  "formal_training_started": false,
+  "automatic_submission": false,
+  "hypothesis": "Adding matched short-window training at varied historical origins may improve transfer across periods and ecological starting states; not an established cause of leaderboard error",
+  "data": {
+    "train_sites": 52814,
+    "ages": 15,
+    "validation_sites": 338,
+    "historical_check_sites": 1000,
+    "main_trajectories_each_epoch_each_arm": 792210,
+    "auxiliary_trajectories_each_epoch_each_arm": 792210,
+    "all_ages_profile_in_both_arms": true,
+    "original_data_read_only": true
+  },
+  "arms": [
+    "fixed_start",
+    "varied_start"
+  ],
+  "runs": [
+    {
+      "order": 1,
+      "fit_years": 20,
+      "main_start": 0,
+      "main_years": 20,
+      "auxiliary_years": 10,
+      "fixed_auxiliary_start": 0,
+      "varied_auxiliary_start_inclusive": [
+        1,
+        10
+      ],
+      "late_evaluation_start": 20,
+      "late_evaluation_years": 20,
+      "checkpoint_selection_uses_late_window": false,
+      "normalization_fit_scope": "training sites, first20 only"
+    },
+    {
+      "order": 2,
+      "fit_years": 40,
+      "main_start": 0,
+      "main_years": 40,
+      "auxiliary_years": 20,
+      "fixed_auxiliary_start": 0,
+      "varied_auxiliary_start_inclusive": [
+        1,
+        20
+      ],
+      "condition": "early20 continuation gate passed",
+      "normalization_fit_scope": "training sites, full40 only"
+    }
+  ],
+  "training": {
+    "seed": 20261026,
+    "paired_initial_weights_identical": true,
+    "monthly_hidden": 128,
+    "annual_hidden": 256,
+    "batch_size": 256,
+    "site_block": 512,
+    "maximum_epochs": 60,
+    "patience_both_arms": 8,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "lr_decay": 0.97,
+    "gradient_clip_norm": 1.0,
+    "main_loss_weight": 0.75,
+    "auxiliary_loss_weight": 0.25,
+    "endpoint_weight_within_each_task": 0.5,
+    "annual_mean_weight_within_each_task": 0.5,
+    "optimizer_updates_per_batch_each_arm": 1,
+    "one_auxiliary_origin_per_site_block": true,
+    "origin_rng_inputs": [
+      "seed",
+      "epoch",
+      "block"
+    ],
+    "both_arms_same_data_order_and_update_count": true,
+    "checkpoint_selection": "338-site fitted-window endpoint MSE"
+  },
+  "continuation_gate": {
+    "evaluation_split": "late validation on 338 sites, after fit completed",
+    "minimum_relative_total_mse_reduction": 0.03,
+    "maximum_relative_target_mse_increase_each": 0.05,
+    "maximum_relative_early_validation_mse_increase": 0.02,
+    "operational_thresholds_not_significance_test": true
+  },
+  "candidate_design": {
+    "LightGBM_family_weight": 0.5,
+    "GRU_family_weight": 0.5,
+    "seeds_per_family": [
+      20261026,
+      20261027,
+      20261028
+    ],
+    "changed_member": "GRU seed20261026 only",
+    "candidate_A_replacement": "new fixed_start full40 model",
+    "candidate_B_replacement": "new varied_start full40 model",
+    "other_five_members_frozen": true,
+    "final_floor_before_averaging": true,
+    "prediction_scaled_once": true,
+    "model_count_and_family_weights_matched": true
+  },
+  "checks_pending": [
+    "window year age and profile alignment",
+    "main branch does not consume auxiliary known later states",
+    "given-window future target perturbation leaves inputs unchanged",
+    "later20 forcing and labels do not affect first20 pipeline",
+    "full-site epoch coverage",
+    "next-update resume consistency",
+    "candidate sample ID and scaling checks"
+  ],
+  "check_completed": "Original six-member 0.088 CSV exactly reconstructed; details in baseline reconstruction record",
+  "later_branches": [
+    "nonnegative-output training as a separate biology-informed trial",
+    "TCN annual module trial with matched inputs and training",
+    "separate Transformer or multivariable-state-learning trial"
+  ],
+  "time_estimate_hours_base_four_models": [
+    6,
+    9
+  ],
+  "first_implementation_planning_hours": 10,
+  "extra_random_seeds_in_time_estimate": false
+}

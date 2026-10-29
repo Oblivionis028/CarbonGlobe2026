@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-10-29T11:48:13+08:00",
+  "source_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\ProfileFamilyMean_n3_public0088_20261028",
+  "baseline_public_mse": 0.088,
+  "rows_reconstructed": 185130,
+  "columns": [
+    "height",
+    "agb"
+  ],
+  "csv_values_exactly_reproduced": true,
+  "maximum_absolute_difference": 0.0,
+  "components": [
+    {
+      "file": "lgb_seed20261026/profile_future_raw_scaled.npy",
+      "sha256": "1cd002ccc97c793aa23b515f2f977e45a8e9cac81617946bce854becd475eb21"
+    },
+    {
+      "file": "lgb_seed20261027/profile_future_raw_scaled.npy",
+      "sha256": "9d4e89578e63c23aef673c9776638cc159619d3c22bb75bddbdceb66ec3ea3bd"
+    },
+    {
+      "file": "lgb_seed20261028/profile_future_raw_scaled.npy",
+      "sha256": "8c3eb003b453d8e340fc202fd8e78fef2c1339f598fb2d6a20ae6d0650a1bfab"
+    },
+    {
+      "file": "gru_history40_seed20261026/profile_future_raw_scaled.npy",
+      "sha256": "bec7b87d79454cdf7a2b172bbb2519f39a0641f7a68d35caaa5cea64dcf80939"
+    },
+    {
+      "file": "gru_history40_seed20261027/profile_future_raw_scaled.npy",
+      "sha256": "c7557ace8d50b7a1d2680ee216e0a750c03787f8dcf7efdbeb6217acc32e6a05"
+    },
+    {
+      "file": "gru_history40_seed20261028/profile_future_raw_scaled.npy",
+      "sha256": "774b208b0dbb90d1499de73c4002156ad3e20a9f8bc48902aa4a1fb29f5dcd68"
+    }
+  ],
+  "replacement_design": "Keep LGB26/27/28 and GRU27/28 fixed; replace only GRU26 with paired fixed-start or varied-start result; retain 0.5 family weights and three members per family",
+  "new_model_trained": false,
+  "new_submission_csv_generated": false,
+  "uploaded": false
+}
