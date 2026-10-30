@@ -1,0 +1,95 @@
+{
+  "recorded_at": "2026-10-29T19:28:09+08:00",
+  "original_public_score": 0.088,
+  "candidates": {
+    "fixed": {
+      "submission_description": "V31_A_fixed_replace1",
+      "reported_public_score": 0.088,
+      "score_source": "user_text_feedback",
+      "official_API_reverified": false,
+      "unrounded_score_available": false,
+      "actual_uploaded_file_independently_verified": false,
+      "local_filename": "CarbonGlobe_V31_A_fixed_replace1_CG52814_R2initial_nonnegative.csv",
+      "local_sha256": "6dda73070be51ae47f3d87cb6371e4b08df43307a54163369ab7385c7ae4f607",
+      "rows": 185130,
+      "local_columns_ID_order_finite_nonnegative_verified": true
+    },
+    "varied": {
+      "submission_description": "V31_B_varied_replace1",
+      "reported_public_score": 0.088,
+      "score_source": "user_text_feedback",
+      "official_API_reverified": false,
+      "unrounded_score_available": false,
+      "actual_uploaded_file_independently_verified": false,
+      "local_filename": "CarbonGlobe_V31_B_varied_replace1_CG52814_R2initial_nonnegative.csv",
+      "local_sha256": "e50a4019d3029883565d987027a35005c28665fc6a3ab23b41ad4a3ca0704e9a",
+      "rows": 185130,
+      "local_columns_ID_order_finite_nonnegative_verified": true
+    }
+  },
+  "interpretation": "All three scores tie at reported precision; neither replacement demonstrates a public-score gain.",
+  "exact_equality_of_unrounded_scores_established": false,
+  "new_member_final_weight_each_candidate": 0.16666666666666666,
+  "other_five_members_and_family_weights_identical": true,
+  "local_CSV_numeric_difference_checks": {
+    "baseline_to_fixed": {
+      "numerically_identical": false,
+      "changed_rows": 183535,
+      "mean_absolute_prediction_change_physical_height_agb": [
+        0.08499266483847136,
+        0.027145107829415253
+      ],
+      "maximum_absolute_prediction_change_physical_height_agb": [
+        3.756192957577109,
+        0.8245995507812495
+      ],
+      "RMS_prediction_change_scaled_height_agb": [
+        0.017011183480412573,
+        0.01620878852344124
+      ],
+      "not_a_measure_of_prediction_accuracy": true
+    },
+    "baseline_to_varied": {
+      "numerically_identical": false,
+      "changed_rows": 182992,
+      "mean_absolute_prediction_change_physical_height_agb": [
+        0.09555389560422986,
+        0.02981540189135322
+      ],
+      "maximum_absolute_prediction_change_physical_height_agb": [
+        4.533703336588544,
+        0.7162741406249999
+      ],
+      "RMS_prediction_change_scaled_height_agb": [
+        0.019907013556559792,
+        0.01792733902686672
+      ],
+      "not_a_measure_of_prediction_accuracy": true
+    },
+    "fixed_to_varied": {
+      "numerically_identical": false,
+      "changed_rows": 183476,
+      "mean_absolute_prediction_change_physical_height_agb": [
+        0.0931822465991747,
+        0.030388408945047938
+      ],
+      "maximum_absolute_prediction_change_physical_height_agb": [
+        3.939031990559897,
+        0.7508166821289073
+      ],
+      "RMS_prediction_change_scaled_height_agb": [
+        0.01907906321499492,
+        0.018273904343949574
+      ],
+      "not_a_measure_of_prediction_accuracy": true
+    }
+  },
+  "historical_late20_relative_improvement": 0.5712584682060498,
+  "historical_improvement_establishes_future_improvement": false,
+  "original_best_remains_working_reference": true,
+  "training_archive_manifest_sha256": "a04df1440f47341124991b26c7e0258aee39bd0a633ffb1b45950740dbce5027",
+  "new_training_started": false,
+  "ablation_figures_created": false,
+  "agent_uploaded_files": false,
+  "frozen_model_or_original_data_modified": false
+}

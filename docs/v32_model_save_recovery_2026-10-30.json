@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-10-30T01:28:09+08:00",
+  "old_suite": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\V32_全量训练_20261030_011838",
+  "new_suite": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\V32_全量训练_20261030_012700",
+  "cause": "LightGBM native narrow file API could not write Unicode Windows path",
+  "first_fit_completed_training_but_could_not_save": true,
+  "first_attempt_seconds_to_failure": 278,
+  "incomplete_automatic_retry_stopped_before_second_failure": true,
+  "original_training_models_preserved": true,
+  "old_original_data_unchanged": true,
+  "fix": "model_to_string and Python UTF-8 write; Booster(model_str=Python UTF-8 read)",
+  "real_height_and_agb_1500tree_roundtrip_exact": true,
+  "formal_data_and_hyperparameters_changed": false,
+  "new_snapshot_used_instead_of_mutating_running_code": true
+}

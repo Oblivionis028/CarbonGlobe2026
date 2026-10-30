@@ -1,0 +1,71 @@
+{
+  "created_at": "2026-10-30T10:49:46+08:00",
+  "authorized_all_stages": true,
+  "old_V32_gate_and_results_preserved": true,
+  "first_hybrid": [
+    "F2_height",
+    "F0_agb"
+  ],
+  "new_comparison": "F4=416base+30profile+28known-initialage-reference=474",
+  "tree_feature_selection": "per-target lowest validation MSE among F0,F1,F2,F4; exact ties F0,F4,F2,F1",
+  "site_counts": {
+    "train": 52814,
+    "validation": 338,
+    "previously_inspected_historical": 1000
+  },
+  "all_ages_of_a_site_stay_in_same_split": true,
+  "initial_reference_uses_future_labels": false,
+  "resource_gate": {
+    "validation_total_at_least2pct_better": true,
+    "each_target_validation_max2pct_worse": true,
+    "historical_total_max2pct_worse": true
+  },
+  "repeats": "seed27and28 only for changed targets, unchanged F0 weights reused",
+  "extra_seed_support": "validation total improves, each validationtarget and historicaltotal max2pct worse",
+  "neural_required_independent_of_tree_gate": true,
+  "neural_input_if_tree_gate_fails": [
+    "F0",
+    "F0"
+  ],
+  "neural_architecture_and_training": {
+    "seed": 20261026,
+    "d_model": 128,
+    "heads": 4,
+    "layers_each_target": 2,
+    "feedforward": 256,
+    "dropout": 0.05,
+    "batch_sites": 256,
+    "evaluation_batch_sites": 128,
+    "epochs": 100,
+    "patience": 12,
+    "min_delta": 1e-06,
+    "learning_rate": 0.0005,
+    "min_learning_rate": 3e-05,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "torch_threads": 2,
+    "checkpoint_seconds": 120,
+    "climate_summary_features": 408,
+    "tokens": 15,
+    "forecast_years": 40,
+    "label": "scaled terminal40 height and AGB; residual about own initial",
+    "context_modes": "per-target F0/F1/F2/F4 chosen only by predeclared tree selection",
+    "input_stats_fit": "52814training sites only; no validation or future statistics",
+    "formal_rows_each_epoch": 792210,
+    "objective": "equal scaled endpoint MSE",
+    "selection": "338site validation endpoint MSE after target floor atzero",
+    "retention_gate_baseline": "selected targetwise tree single seed26",
+    "retention_gate": "validation total improves2pct, each target <=+2pct, historicaltotal <=+2pct",
+    "uniform7channel_clip": false,
+    "height35cap": false,
+    "neural_hyperparameter_search": false,
+    "carbon_conservation_claimed": false
+  },
+  "tree_and_neural_source_snapshots_registered_separately": true,
+  "no_source_mutation_while_that_stage_runs": true,
+  "neural_code_must_pass_numerical_IO_checks_before_full_training": true,
+  "future_accuracy_unknown_until_manual_submission": true,
+  "agent_upload": false,
+  "stacking_in_this_run": false,
+  "plots_in_this_run": false
+}

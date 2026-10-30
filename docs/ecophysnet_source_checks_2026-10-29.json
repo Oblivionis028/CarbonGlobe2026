@@ -1,0 +1,174 @@
+{
+  "checked_at": "2026-10-29T19:41:01+08:00",
+  "source_url": "https://www.kaggle.com/code/robinamirbahar/ecophysnet-physics-guided-carbon-cycle-emulator",
+  "source_sha256": "4ef3af4c3ee5a85b821f00d7a31277df031655884bb9dcce99d4fe7a19cbf8b9",
+  "external_notebook_executed": false,
+  "static_AST_only": true,
+  "downloaded_cells_execution_evidence": [
+    {
+      "cell": 2,
+      "execution_count": null,
+      "outputs": 0
+    },
+    {
+      "cell": 4,
+      "execution_count": null,
+      "outputs": 0
+    },
+    {
+      "cell": 6,
+      "execution_count": null,
+      "outputs": 0
+    },
+    {
+      "cell": 8,
+      "execution_count": null,
+      "outputs": 0
+    }
+  ],
+  "climate_feature_dimensions": {
+    "terms": {
+      "ann_tair.mean(1)": 1,
+      "tair_d1": 1,
+      "tair_d2": 1,
+      "tair_d3": 1,
+      "tair_d4": 1,
+      "warming_40": 1,
+      "warming_last5": 1,
+      "ann_prec.mean(1)": 1,
+      "prec_d1": 1,
+      "prec_d4": 1,
+      "prec_change": 1,
+      "prec_warm_mean": 1,
+      "prec_warm_d4_d1": 1,
+      "ann_sw.mean(1)": 1,
+      "sw_d1": 1,
+      "sw_d4": 1,
+      "sw_change": 1,
+      "ann_q.mean(1)": 1,
+      "q_d1": 1,
+      "q_d4": 1,
+      "q_change": 1,
+      "ann_wind.mean(1)": 1,
+      "ann_tdiu.mean(1)": 1,
+      "tair_seas": 1,
+      "prec_seas": 1,
+      "sw_seas": 1,
+      "tair_max": 1,
+      "tair_min": 1,
+      "tair_std": 1,
+      "prec_std": 1,
+      "gdd": 1,
+      "aridity": 1,
+      "ch_2_33_mean": 31,
+      "ch_2_14_diff": 12,
+      "static_vars": 7
+    },
+    "total": 82
+  },
+  "per_age_feature_dimensions": {
+    "terms": {
+      "own7": 7,
+      "i40_7": 7,
+      "d40_7": 7,
+      "d20_7": 7,
+      "slp_ha": 2,
+      "cue": 1,
+      "nep": 1,
+      "allom": 1,
+      "lai_h": 1,
+      "headrooms": 10,
+      "flat_profile_105": 105,
+      "clim_feats": 82,
+      "inter_w": 4
+    },
+    "total": 235
+  },
+  "model_fit_counts_by_static_loops": {
+    "neural": 5,
+    "stage1_tree": 270,
+    "stage2_tree": 20
+  },
+  "age_interpolation_inputs_are_known_initial_states": true,
+  "transformer_axis": "15 stand-age conditions, not the 40 forecast years",
+  "normalization_scope": "All historical climate sites before folds; not fold-training-only",
+  "stage2_validation_dependency_check": [
+    {
+      "outer_fold": 0,
+      "outer_training_sites": 43321,
+      "outer_validation_sites": 10831,
+      "meta_train_sites_with_tree_feature_label_dependency_on_outer_validation": 36101,
+      "meta_train_sites_with_neural_feature_label_dependency_on_outer_validation": 43321,
+      "interpretation": "Dependency path from outer validation labels to meta-training features; not actual competition-test label access."
+    },
+    {
+      "outer_fold": 1,
+      "outer_training_sites": 43321,
+      "outer_validation_sites": 10831,
+      "meta_train_sites_with_tree_feature_label_dependency_on_outer_validation": 43321,
+      "meta_train_sites_with_neural_feature_label_dependency_on_outer_validation": 43321,
+      "interpretation": "Dependency path from outer validation labels to meta-training features; not actual competition-test label access."
+    },
+    {
+      "outer_fold": 2,
+      "outer_training_sites": 43322,
+      "outer_validation_sites": 10830,
+      "meta_train_sites_with_tree_feature_label_dependency_on_outer_validation": 36101,
+      "meta_train_sites_with_neural_feature_label_dependency_on_outer_validation": 43322,
+      "interpretation": "Dependency path from outer validation labels to meta-training features; not actual competition-test label access."
+    },
+    {
+      "outer_fold": 3,
+      "outer_training_sites": 43322,
+      "outer_validation_sites": 10830,
+      "meta_train_sites_with_tree_feature_label_dependency_on_outer_validation": 43322,
+      "meta_train_sites_with_neural_feature_label_dependency_on_outer_validation": 43322,
+      "interpretation": "Dependency path from outer validation labels to meta-training features; not actual competition-test label access."
+    },
+    {
+      "outer_fold": 4,
+      "outer_training_sites": 43322,
+      "outer_validation_sites": 10830,
+      "meta_train_sites_with_tree_feature_label_dependency_on_outer_validation": 36102,
+      "meta_train_sites_with_neural_feature_label_dependency_on_outer_validation": 43322,
+      "interpretation": "Dependency path from outer validation labels to meta-training features; not actual competition-test label access."
+    }
+  ],
+  "real_data_readonly_sample_check": {
+    "sampled_training_sites": 64,
+    "ages": 15,
+    "state_years": [
+      0,
+      20,
+      40
+    ],
+    "month0_vs_month11_mismatched_values": 0,
+    "month11_vs_annual_cache_mismatched_values": 0,
+    "negative_counts_height_agb_soil_lai_gpp_npp_rh": [
+      0,
+      0,
+      0,
+      0,
+      279,
+      787,
+      0
+    ],
+    "sampled_minimum_height_agb_soil_lai_gpp_npp_rh": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.001414373517036438,
+      -0.07842715829610825,
+      0.0
+    ],
+    "climate_values_finite": true,
+    "original_source_metadata_unchanged": true,
+    "interpretation": "Bounded sample consistency check, not proof over every source value"
+  },
+  "clipping_caution": "Source clips channels 1: nonnegative, including GPP/NPP; our full training audit already found genuine negative values.",
+  "physics_loss": "weighted supervised MSE only; no explicit carbon-budget residual in the downloaded source",
+  "new_training_started": false,
+  "plots_created": false,
+  "uploaded": false
+}

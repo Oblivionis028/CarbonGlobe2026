@@ -1,0 +1,4539 @@
+{
+  "finished_at": "2026-10-30T02:02:00+08:00",
+  "chosen_new_scheme": "F3",
+  "seeds_completed": [
+    20261026
+  ],
+  "replication_criteria_met_all_seeds": false,
+  "replication_gates": {
+    "20261026": {
+      "passed": false,
+      "checks": {
+        "validation_total_reduction_at_least_2pct": true,
+        "height_validation_no_more_than_2pct_worse": true,
+        "agb_validation_no_more_than_2pct_worse": false,
+        "historical_total_no_more_than_2pct_worse": true
+      },
+      "validation_relative_change": -0.05551553625691408,
+      "historical_relative_change": -0.022993795113745108
+    }
+  },
+  "replication_direction_and_target_support": {
+    "20261026": {
+      "validation_improves": true,
+      "height_validation_no_more_than_2pct_worse": true,
+      "agb_validation_no_more_than_2pct_worse": false,
+      "historical_total_no_more_than_2pct_worse": true
+    }
+  },
+  "core": {
+    "finished_at": "2026-10-30T02:01:49+08:00",
+    "results": {
+      "F1": {
+        "finished_at": "2026-10-30T02:01:46+08:00",
+        "scheme": "F1",
+        "seed": 20261026,
+        "metrics": {
+          "val": {
+            "raw": {
+              "rows": 5070,
+              "score": 0.010282286842890474,
+              "height_mse": 0.011279733085341461,
+              "agb_mse": 0.009284840600439489,
+              "by_age": {
+                "1": 0.0025678424895794276,
+                "10": 0.0022062952616589485,
+                "20": 0.003028473126367469,
+                "30": 0.004573099600727799,
+                "50": 0.009037023121345458,
+                "70": 0.00756351083936847,
+                "100": 0.007696354722674714,
+                "150": 0.01073012284640342,
+                "200": 0.01202380492002945,
+                "250": 0.013471933974891877,
+                "300": 0.0154918997188956,
+                "350": 0.01683161000721043,
+                "400": 0.01659305202995402,
+                "450": 0.016835429701825864,
+                "500": 0.01558385028242511
+              }
+            },
+            "nonnegative": {
+              "rows": 5070,
+              "score": 0.010273808180134167,
+              "height_mse": 0.011269093456669531,
+              "agb_mse": 0.009278522903598803,
+              "by_age": {
+                "1": 0.002566916116255099,
+                "10": 0.0022053610421432176,
+                "20": 0.0030266860261483103,
+                "30": 0.00456814762912727,
+                "50": 0.009012481230181116,
+                "70": 0.0075319029539085425,
+                "100": 0.007675558516120299,
+                "150": 0.01071292624434222,
+                "200": 0.012019309103133657,
+                "250": 0.01346888167472134,
+                "300": 0.015489219820999033,
+                "350": 0.016826399167445927,
+                "400": 0.016589746057311363,
+                "450": 0.016832983269345025,
+                "500": 0.015580603850831034
+              }
+            },
+            "rmse_physical": [
+              1.1577849530138948,
+              0.32708821706655267
+            ],
+            "raw_negative_fraction": [
+              0.04595660749506903,
+              0.09250493096646943
+            ],
+            "zero_fraction": [
+              0.04595660749506903,
+              0.09250493096646943
+            ]
+          },
+          "holdout": {
+            "raw": {
+              "rows": 15000,
+              "score": 0.014432180244610621,
+              "height_mse": 0.014928121666062314,
+              "agb_mse": 0.013936238823158928,
+              "by_age": {
+                "1": 0.005537960210754056,
+                "10": 0.0067508352284432575,
+                "20": 0.008172983315650445,
+                "30": 0.01152504254313646,
+                "50": 0.014665951582770741,
+                "70": 0.01489769553927804,
+                "100": 0.015482688248954674,
+                "150": 0.01802873530883749,
+                "200": 0.015800368941281673,
+                "250": 0.015549715402738378,
+                "300": 0.015953889501460358,
+                "350": 0.017197382240888452,
+                "400": 0.01887552220641352,
+                "450": 0.018460461492543153,
+                "500": 0.019583471906012548
+              }
+            },
+            "nonnegative": {
+              "rows": 15000,
+              "score": 0.014411057847439223,
+              "height_mse": 0.014908077770936043,
+              "agb_mse": 0.013914037923942402,
+              "by_age": {
+                "1": 0.005536837859460026,
+                "10": 0.00674957350921976,
+                "20": 0.00817139125051938,
+                "30": 0.011520651550418015,
+                "50": 0.014623132315145313,
+                "70": 0.014809547984627592,
+                "100": 0.015449631465252356,
+                "150": 0.018022086181384452,
+                "200": 0.015785764978813243,
+                "250": 0.015511284148759161,
+                "300": 0.01593023536832687,
+                "350": 0.01717074608734627,
+                "400": 0.018866922985990804,
+                "450": 0.018449267133371965,
+                "500": 0.019568794892957025
+              }
+            },
+            "rmse_physical": [
+              1.3316627044058988,
+              0.40054569653549216
+            ],
+            "raw_negative_fraction": [
+              0.056666666666666664,
+              0.0966
+            ],
+            "zero_fraction": [
+              0.056666666666666664,
+              0.0966
+            ]
+          },
+          "future": {
+            "ssp126": {
+              "mean_physical": [
+                10.770541117933064,
+                3.3870556267358802
+              ],
+              "zero_fraction": [
+                0.1815805109922757,
+                0.006395505860746503
+              ],
+              "max_physical": [
+                36.22180370290279,
+                27.01584638719082
+              ],
+              "accuracy_estimate": false
+            },
+            "ssp585": {
+              "mean_physical": [
+                11.044475849924037,
+                3.420577512819216
+              ],
+              "zero_fraction": [
+                0.1429157889050937,
+                0.012153621779290228
+              ],
+              "max_physical": [
+                35.116273023736476,
+                27.51319583676338
+              ],
+              "accuracy_estimate": false
+            }
+          }
+        },
+        "train_sites": 52814,
+        "all_ages": [
+          1,
+          10,
+          20,
+          30,
+          50,
+          70,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
+        ],
+        "trajectories_covered": 792210,
+        "fitted_regressors": 2,
+        "model_sha256": {
+          "pooled_height.txt": "b3a3ee472547c438ca171a514a9fdc3e7939a68634429f36cdf19960d2ce2dd1",
+          "pooled_agb.txt": "028dda3e2e3db6493c993053ba696bd484e535c8d01e87a19058af0a8f190543"
+        },
+        "prediction_sha256": {
+          "val_raw_scaled.npy": "3b9f036298ae7a5d42951f07b1a6fa7918c88ae09ec25c64bc08022b9482bcdc",
+          "holdout_raw_scaled.npy": "8e7e8241e2ed1322248831333c4972ba31443ee6b2a8bfdec268c9b2cbf21e0b",
+          "future_raw_scaled.npy": "5085aa40d9c908f2ae54e7a44de99814cd82c49aa8d788b4ce8235aa15baa92e"
+        },
+        "fit_seconds": 577.4375986000086,
+        "fits": [
+          {
+            "finished_at": "2026-10-30T01:32:16+08:00",
+            "scheme": "F1",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": null,
+            "initial_age": null,
+            "train_sites": 52814,
+            "training_rows": 792210,
+            "feature_count": 521,
+            "forecast_years": 40,
+            "best_iteration": 1286,
+            "iterations_run": 1386,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 280.3513254000063,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10824966430664062,
+              "peak_working_set_GiB": 3.2061424255371094,
+              "free_system_memory_GiB": 8.369064331054688
+            },
+            "files": {
+              "pooled_height.txt": "b3a3ee472547c438ca171a514a9fdc3e7939a68634429f36cdf19960d2ce2dd1",
+              "pooled_height_history.json": "6d9e476ea59b73caa9f6dc1720fa4686f7afbc0f36fdebbede96f7bc2eded653",
+              "pooled_height_val.npy": "ad47338be95dad201c0a5db81fb7d0bd42bb7ec5f8fe76b862f7605d2245ca6c",
+              "pooled_height_future.npy": "4ab31cca5eb817d97592724b8058877578abc7bfcaf9022a5d663e41097a3c2b"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:37:15+08:00",
+            "scheme": "F1",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": null,
+            "initial_age": null,
+            "train_sites": 52814,
+            "training_rows": 792210,
+            "feature_count": 521,
+            "forecast_years": 40,
+            "best_iteration": 1500,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 297.0862732000023,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10808181762695312,
+              "peak_working_set_GiB": 3.2059249877929688,
+              "free_system_memory_GiB": 8.316448211669922
+            },
+            "files": {
+              "pooled_agb.txt": "028dda3e2e3db6493c993053ba696bd484e535c8d01e87a19058af0a8f190543",
+              "pooled_agb_history.json": "93159c7668de8eef76197e22a5f961bf980d685bbd432a9510c9cd80034334fa",
+              "pooled_agb_val.npy": "aa02e098fe6cb47d126108d1625c20a83626548ce66b49982b5c038702d0b388",
+              "pooled_agb_future.npy": "2dc1f2eb6a60b3841142b43afa1eb0e7769e41db625be10594624fa3f57d1344"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          }
+        ],
+        "historical_previously_inspected_not_new_blind_test": true,
+        "future_distribution_is_not_accuracy": true
+      },
+      "F2": {
+        "finished_at": "2026-10-30T02:01:47+08:00",
+        "scheme": "F2",
+        "seed": 20261026,
+        "metrics": {
+          "val": {
+            "raw": {
+              "rows": 5070,
+              "score": 0.00854478412553358,
+              "height_mse": 0.00895813765139352,
+              "agb_mse": 0.00813143059967364,
+              "by_age": {
+                "1": 0.0024718533494978716,
+                "10": 0.0028000030884847344,
+                "20": 0.003165213471478946,
+                "30": 0.004406249038440129,
+                "50": 0.007013890577764384,
+                "70": 0.007073048182797619,
+                "100": 0.0067790941933717755,
+                "150": 0.008672627702885216,
+                "200": 0.009766659610259248,
+                "250": 0.010259178770061838,
+                "300": 0.011041833254878196,
+                "350": 0.011752019159474427,
+                "400": 0.014598275109916186,
+                "450": 0.014108599782218349,
+                "500": 0.014263216591475445
+              }
+            },
+            "nonnegative": {
+              "rows": 5070,
+              "score": 0.008537084592018625,
+              "height_mse": 0.008945574970331426,
+              "agb_mse": 0.008128594213705823,
+              "by_age": {
+                "1": 0.0024675623542817445,
+                "10": 0.002799676526329979,
+                "20": 0.0031648285566126025,
+                "30": 0.004398927709824022,
+                "50": 0.006975222881130443,
+                "70": 0.007046008840628271,
+                "100": 0.006772602519762426,
+                "150": 0.008671823963092922,
+                "200": 0.009765342064971786,
+                "250": 0.010258353046585587,
+                "300": 0.011040990039504277,
+                "350": 0.011751311396990254,
+                "400": 0.014597614585861588,
+                "450": 0.014096717244027312,
+                "500": 0.014249287150676752
+              }
+            },
+            "rmse_physical": [
+              1.0315434858238437,
+              0.30614924965447193
+            ],
+            "raw_negative_fraction": [
+              0.04477317554240631,
+              0.0834319526627219
+            ],
+            "zero_fraction": [
+              0.04477317554240631,
+              0.0834319526627219
+            ]
+          },
+          "holdout": {
+            "raw": {
+              "rows": 15000,
+              "score": 0.013651997175865857,
+              "height_mse": 0.014478897483702529,
+              "agb_mse": 0.012825096868029186,
+              "by_age": {
+                "1": 0.004987585320734286,
+                "10": 0.006052647741233082,
+                "20": 0.0077231841868911615,
+                "30": 0.010621504084315359,
+                "50": 0.012532713539615057,
+                "70": 0.012191387765975776,
+                "100": 0.013181552850019002,
+                "150": 0.01616388295255056,
+                "200": 0.01536392445957723,
+                "250": 0.016118798106923446,
+                "300": 0.015598659939634007,
+                "350": 0.017577397597701362,
+                "400": 0.0192390534401738,
+                "450": 0.01778054073446447,
+                "500": 0.01964712491818271
+              }
+            },
+            "nonnegative": {
+              "rows": 15000,
+              "score": 0.013628932417842795,
+              "height_mse": 0.014455380236663429,
+              "agb_mse": 0.012802484599022163,
+              "by_age": {
+                "1": 0.004962473960687207,
+                "10": 0.0060268802302281994,
+                "20": 0.0076963161784249536,
+                "30": 0.01059699503576136,
+                "50": 0.012472540634533914,
+                "70": 0.012164966925572654,
+                "100": 0.013154071162482638,
+                "150": 0.01612589045245079,
+                "200": 0.015328123627536336,
+                "250": 0.016110297944716915,
+                "300": 0.015590919093559528,
+                "350": 0.017567721339466696,
+                "400": 0.01922997635088404,
+                "450": 0.017770946583845978,
+                "500": 0.01963586674749442
+              }
+            },
+            "rmse_physical": [
+              1.311288258272424,
+              0.3842134899687047
+            ],
+            "raw_negative_fraction": [
+              0.0516,
+              0.09686666666666667
+            ],
+            "zero_fraction": [
+              0.0516,
+              0.09686666666666667
+            ]
+          },
+          "future": {
+            "ssp126": {
+              "mean_physical": [
+                10.719917592276712,
+                3.327923207847838
+              ],
+              "zero_fraction": [
+                0.19514935450764329,
+                0.022892021822503106
+              ],
+              "max_physical": [
+                34.36514507499933,
+                27.88504413714409
+              ],
+              "accuracy_estimate": false
+            },
+            "ssp585": {
+              "mean_physical": [
+                10.818654721562392,
+                3.466497985682193
+              ],
+              "zero_fraction": [
+                0.163441905687895,
+                0.010997677307837735
+              ],
+              "max_physical": [
+                35.44397847086191,
+                27.548898791770934
+              ],
+              "accuracy_estimate": false
+            }
+          }
+        },
+        "train_sites": 52814,
+        "all_ages": [
+          1,
+          10,
+          20,
+          30,
+          50,
+          70,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
+        ],
+        "trajectories_covered": 792210,
+        "fitted_regressors": 2,
+        "model_sha256": {
+          "pooled_height.txt": "ebc83c2dbfd56462fcb30894d841ef0ab337ee6ecdc94bb2ff477d340de148db",
+          "pooled_agb.txt": "f6013b43059e410ec0cb2f27826ed5b2798dbc4c79372b7797438577f2018154"
+        },
+        "prediction_sha256": {
+          "val_raw_scaled.npy": "642b2bf723f00e3dcb2da61a8c5701a5b405759e629a935625323a20f2647aa2",
+          "holdout_raw_scaled.npy": "35dc39cfa5524fef26d7986517a6243f34bc948d0086a8096ab8e5a07d460d63",
+          "future_raw_scaled.npy": "16d71f5043ad5aa988f355c9778fc9a2869b9910498a393969078d6c4667645e"
+        },
+        "fit_seconds": 621.4090493999975,
+        "fits": [
+          {
+            "finished_at": "2026-10-30T01:42:28+08:00",
+            "scheme": "F2",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": null,
+            "initial_age": null,
+            "train_sites": 52814,
+            "training_rows": 792210,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1489,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 311.8112126999986,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.11004638671875,
+              "peak_working_set_GiB": 3.3005599975585938,
+              "free_system_memory_GiB": 8.400882720947266
+            },
+            "files": {
+              "pooled_height.txt": "ebc83c2dbfd56462fcb30894d841ef0ab337ee6ecdc94bb2ff477d340de148db",
+              "pooled_height_history.json": "68c43cc72f74c55b968ac44e8c89c5092c05b6a84e96ae475dd0c93c5ca323e5",
+              "pooled_height_val.npy": "5aaf8fde3baa466b690c433205216a2c918d0d378bd2201d1c91841167d2dd37",
+              "pooled_height_future.npy": "c6b164aca2c80105d437eceadd726d3a2b87e1347ff06243ebe852948bf67e9f"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:47:40+08:00",
+            "scheme": "F2",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": null,
+            "initial_age": null,
+            "train_sites": 52814,
+            "training_rows": 792210,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1500,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 309.5978366999989,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.11027908325195312,
+              "peak_working_set_GiB": 3.299560546875,
+              "free_system_memory_GiB": 8.453651428222656
+            },
+            "files": {
+              "pooled_agb.txt": "f6013b43059e410ec0cb2f27826ed5b2798dbc4c79372b7797438577f2018154",
+              "pooled_agb_history.json": "a196e27c9ba54f382b749294d2706cd5bb5f61c15a41526144e8bcdc6bc8740c",
+              "pooled_agb_val.npy": "f591b10cc6fe2ac8d5fa9b3d0876a460327d36a64bc5e9341fda24aefa8aae67",
+              "pooled_agb_future.npy": "240d3650c16162415ca3d69006504a5fc02028925fa1e69d14977ebca530a66e"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          }
+        ],
+        "historical_previously_inspected_not_new_blind_test": true,
+        "future_distribution_is_not_accuracy": true
+      },
+      "F3": {
+        "finished_at": "2026-10-30T02:01:49+08:00",
+        "scheme": "F3",
+        "seed": 20261026,
+        "metrics": {
+          "val": {
+            "raw": {
+              "rows": 5070,
+              "score": 0.008556564861301626,
+              "height_mse": 0.009451767282796683,
+              "agb_mse": 0.007661362439806568,
+              "by_age": {
+                "1": 0.0016526900314610983,
+                "10": 0.0017724267804910313,
+                "20": 0.0019763688994861835,
+                "30": 0.0031564617575168125,
+                "50": 0.007745173803870616,
+                "70": 0.005631150937119669,
+                "100": 0.005326218731076882,
+                "150": 0.008304079945816839,
+                "200": 0.011656792489111693,
+                "250": 0.010018492950821873,
+                "300": 0.011783667891668875,
+                "350": 0.01628968633098818,
+                "400": 0.013900869201283325,
+                "450": 0.013239724844332505,
+                "500": 0.015894668324479458
+              }
+            },
+            "nonnegative": {
+              "rows": 5070,
+              "score": 0.008527937881383577,
+              "height_mse": 0.00940756615366327,
+              "agb_mse": 0.007648309609103882,
+              "by_age": {
+                "1": 0.0016523707251563623,
+                "10": 0.001764629978908771,
+                "20": 0.0019756691656904564,
+                "30": 0.00315559828797119,
+                "50": 0.007740131140318943,
+                "70": 0.005597390667206744,
+                "100": 0.00532243945653251,
+                "150": 0.008300228128975554,
+                "200": 0.01165090190747132,
+                "250": 0.009740630033414138,
+                "300": 0.011750249143867393,
+                "350": 0.016281923324611418,
+                "400": 0.013881121764814177,
+                "450": 0.0132279906133005,
+                "500": 0.015877793882514906
+              }
+            },
+            "rmse_physical": [
+              1.05784503846696,
+              0.2969670106944441
+            ],
+            "raw_negative_fraction": [
+              0.05936883629191322,
+              0.0863905325443787
+            ],
+            "zero_fraction": [
+              0.05936883629191322,
+              0.0863905325443787
+            ]
+          },
+          "holdout": {
+            "raw": {
+              "rows": 15000,
+              "score": 0.014387768736229545,
+              "height_mse": 0.015627764966137946,
+              "agb_mse": 0.013147772506321143,
+              "by_age": {
+                "1": 0.004012143072220027,
+                "10": 0.004761570635120918,
+                "20": 0.006645559114816792,
+                "30": 0.009483306500162372,
+                "50": 0.012657933639076194,
+                "70": 0.012065507991059654,
+                "100": 0.013407362619185579,
+                "150": 0.017414989833972317,
+                "200": 0.0163522120419684,
+                "250": 0.017723320112064022,
+                "300": 0.017809429756393432,
+                "350": 0.02106443138859634,
+                "400": 0.020740278316515596,
+                "450": 0.01976813953234752,
+                "500": 0.021910346489948742
+              }
+            },
+            "nonnegative": {
+              "rows": 15000,
+              "score": 0.014364086302022492,
+              "height_mse": 0.015602567574771999,
+              "agb_mse": 0.013125605029272985,
+              "by_age": {
+                "1": 0.004011856615590895,
+                "10": 0.004761157032327736,
+                "20": 0.006645196630353946,
+                "30": 0.009478981275235504,
+                "50": 0.012603885680907048,
+                "70": 0.011995201204121434,
+                "100": 0.013368777124058229,
+                "150": 0.017396497960220764,
+                "200": 0.016313992422771324,
+                "250": 0.01769761455260775,
+                "300": 0.017783060374650134,
+                "350": 0.021053304266282092,
+                "400": 0.020716228815342633,
+                "450": 0.01973633516354512,
+                "500": 0.021899205412327257
+              }
+            },
+            "rmse_physical": [
+              1.3623272642276643,
+              0.3890318368933705
+            ],
+            "raw_negative_fraction": [
+              0.06386666666666667,
+              0.09673333333333334
+            ],
+            "zero_fraction": [
+              0.06386666666666667,
+              0.09673333333333334
+            ]
+          },
+          "future": {
+            "ssp126": {
+              "mean_physical": [
+                11.529870067645213,
+                3.243238366316324
+              ],
+              "zero_fraction": [
+                0.10506130826986441,
+                0.07727542807756711
+              ],
+              "max_physical": [
+                36.26076400247812,
+                26.313636458230018
+              ],
+              "accuracy_estimate": false
+            },
+            "ssp585": {
+              "mean_physical": [
+                11.492485998834756,
+                3.357013622246443
+              ],
+              "zero_fraction": [
+                0.09875222816399287,
+                0.027051261275860206
+              ],
+              "max_physical": [
+                35.98164776698351,
+                26.528301082406045
+              ],
+              "accuracy_estimate": false
+            }
+          }
+        },
+        "train_sites": 52814,
+        "all_ages": [
+          1,
+          10,
+          20,
+          30,
+          50,
+          70,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
+        ],
+        "trajectories_covered": 792210,
+        "fitted_regressors": 30,
+        "model_sha256": {
+          "age001_height.txt": "9259c63a5aa66a77f7cb28d979cb1cb71a05b8656b833b196f244aa9a1198fae",
+          "age001_agb.txt": "b947216e1706b65005d55f8a09f002f3b5d78e30906530232ff2987dcc4733b2",
+          "age010_height.txt": "86b3f3d12530d7e3ed5b4204000857bd977b4c7a547198fe698a60d33c8b2233",
+          "age010_agb.txt": "ab10c6b15fff6c38f0d78a14c5696b911b26ddc6855a605bafe59b042ea77e42",
+          "age020_height.txt": "9658dd2156e17ab4b0d6fe17f0e82afdbbba3e935a8aecc4b8ab744d7c5f3635",
+          "age020_agb.txt": "65b11d03c2aa79729921259949dbc9b41cb0ecc720efdbe0b763f07de2d0b49b",
+          "age030_height.txt": "add17d7b9bb63d1a14a295f6f8e735045d1daf2f87c67d6756ca4bbbfacee232",
+          "age030_agb.txt": "723819ad72488ee336e92d5f3c4642815f84f80f605b885b314d08bcfa39a9df",
+          "age050_height.txt": "f4535587723fbc4bc507bfea0494e028ac86394e6af8575a87b5d146acc1037e",
+          "age050_agb.txt": "0102f301c503efad0d67fc90d125b530697064457ad531e2ec475afaa36ef69b",
+          "age070_height.txt": "7a02ba177907b260360393575a35785bce766ed2e2c1556ee0ee7fb927432147",
+          "age070_agb.txt": "40cfc02a1839282dba5bc9953849f3dc9b148316674d25e9df6751f25ba59e58",
+          "age100_height.txt": "bcae71c7555f9caae552195a19197072e37108f5b2fa1d7f76c4e40925b474b3",
+          "age100_agb.txt": "d53d92b1cb1146cbd233bfb588c759d919a75b6b03b9523bb73b9a16ec1b68dd",
+          "age150_height.txt": "66c2f6aa4abf0fb1025c26ce649f5768c733322781dc73b529f17359a3a679c8",
+          "age150_agb.txt": "f5299a44adfd32c5c6afb6e71efdca564f7123804af3d477f954d7fa646091ef",
+          "age200_height.txt": "2fa79a741a306e9a9380018bb66742713a876e87579013fe6f01758bfd55e35b",
+          "age200_agb.txt": "a8ac651499388360e3c88a7055fdd78b839922fbbd60bc9f78596500c59ef953",
+          "age250_height.txt": "5e785c6d52b247a0bffb84e76a3d6b5f243a5146e0ca637be39bfc1bc442ab3a",
+          "age250_agb.txt": "86e68696f163318fb78c51e80c11247d9761d6f5da92ac34467a4ae98891b196",
+          "age300_height.txt": "badeb0e3139ceeec18bb480f9a38bf2ae899909af1e52c264f30ec0d6a0fe602",
+          "age300_agb.txt": "737814ba52a675af81a012df0811964d36b8ea1ff4367c1d004f1d4e9c1a4274",
+          "age350_height.txt": "ad6a3a8560484b702cf46b79a596beefc63d4c68bcf9caa2200fc4b56458cbd8",
+          "age350_agb.txt": "e40bff7b6791d98116d9d3c8d2460108b45a5c0e3ca31b92eada1bf7284cd498",
+          "age400_height.txt": "b937b4a1722978c22660ba331e94e53b9f43e3d2805c7f73d99f262c1edf993d",
+          "age400_agb.txt": "59e51711ba34965e301678c973ed0ffa174ea0932bc9e751faafe8fda05f847c",
+          "age450_height.txt": "e5202f12be1d3cd78c46bb9aefcc5fa03c8e65cc9b0d0bcdad2db0044b39eaf7",
+          "age450_agb.txt": "bc18175050169fac521c834745acb05b6673ea7adb68094b2299209711df3ed0",
+          "age500_height.txt": "4b7823909cd9f343ef962617a3bfc84b769ed018024d6dbf164ef0a8e428ddb5",
+          "age500_agb.txt": "95ec12cbe00a0bed367f1728e383a6d8346bee1ef6314dfccf076a0ee6b146b7"
+        },
+        "prediction_sha256": {
+          "val_raw_scaled.npy": "58254fbb9b17393d5a7366a81a3aef5c40fa43124f7c90e6e9ddb976e06f0f40",
+          "holdout_raw_scaled.npy": "df1830b3413afc32673c83851c8f1324259d4a2a753502e3f03473666c2d084a",
+          "future_raw_scaled.npy": "fa3d2122da8ab98b988ee2a1dc4f6d8170c894975606b0bc10dfa516e5f4bf8c"
+        },
+        "fit_seconds": 794.186261599978,
+        "fits": [
+          {
+            "finished_at": "2026-10-30T01:48:14+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 0,
+            "initial_age": 1,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1500,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 32.08701019999717,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10324859619140625,
+              "peak_working_set_GiB": 0.9031715393066406,
+              "free_system_memory_GiB": 8.45248794555664
+            },
+            "files": {
+              "age001_height.txt": "9259c63a5aa66a77f7cb28d979cb1cb71a05b8656b833b196f244aa9a1198fae",
+              "age001_height_history.json": "65b9b44e2194c615d78f71bb1d567d76b654eab590ca7421a631f09a6daceebb",
+              "age001_height_val.npy": "aab213ff2ba8260b7fac3c8a86981b11a7bfa5aa70e07566de43759e3e271c3a",
+              "age001_height_future.npy": "c8478fcf4ed1df58596f18813ce4f9d455c19c60e3fa6a3c64c0c0601735bd52"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:48:33+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 0,
+            "initial_age": 1,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 659,
+            "iterations_run": 759,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 17.075489800001378,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.09836959838867188,
+              "peak_working_set_GiB": 0.9032363891601562,
+              "free_system_memory_GiB": 8.459697723388672
+            },
+            "files": {
+              "age001_agb.txt": "b947216e1706b65005d55f8a09f002f3b5d78e30906530232ff2987dcc4733b2",
+              "age001_agb_history.json": "14367449dcbd756f83fe577618bb9357d6ebb3a87c57f8e96fdc4db2441ae48f",
+              "age001_agb_val.npy": "05819aeefbd561cf8d570c5f1059a171214efea15396d2692c8ee6204a2df5e1",
+              "age001_agb_future.npy": "d09afeff1ea18b627dc80de8c2397ede83db9afd6ba8f9cba5aaca7147455253"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:49:03+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 1,
+            "initial_age": 10,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1219,
+            "iterations_run": 1319,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 28.47732779999933,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10133743286132812,
+              "peak_working_set_GiB": 0.9028816223144531,
+              "free_system_memory_GiB": 8.465660095214844
+            },
+            "files": {
+              "age010_height.txt": "86b3f3d12530d7e3ed5b4204000857bd977b4c7a547198fe698a60d33c8b2233",
+              "age010_height_history.json": "4cb407f380c298724f6432854b7f54877afa144d3432b97f8ee8450240e04f89",
+              "age010_height_val.npy": "e338d2cd803e6626a6674b6e567f1ee69879116b0ed9a0e9f0a7bf3cc3e8ac0b",
+              "age010_height_future.npy": "2e35899ea40a67ebbf4022eecd8fb114ff5e667e175593b77012672d78350fd9"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:49:23+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 1,
+            "initial_age": 10,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 764,
+            "iterations_run": 864,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 19.10542450000503,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.09893035888671875,
+              "peak_working_set_GiB": 0.9030647277832031,
+              "free_system_memory_GiB": 8.454174041748047
+            },
+            "files": {
+              "age010_agb.txt": "ab10c6b15fff6c38f0d78a14c5696b911b26ddc6855a605bafe59b042ea77e42",
+              "age010_agb_history.json": "715c740775ffccd064feb3157ccf7d402f27c2160aafd63bfc408162fc76c7ab",
+              "age010_agb_val.npy": "206dde415e4c5fc99e0f49f1f63d177514ba9fa38034c8c1e4737c4c612a978d",
+              "age010_agb_future.npy": "32e18321d1d7ff23f29181a2c1873ae7d0ffa74c66396e728565594ec0546072"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:49:56+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 2,
+            "initial_age": 20,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1487,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 32.0630275999938,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10359954833984375,
+              "peak_working_set_GiB": 0.9031600952148438,
+              "free_system_memory_GiB": 8.445323944091797
+            },
+            "files": {
+              "age020_height.txt": "9658dd2156e17ab4b0d6fe17f0e82afdbbba3e935a8aecc4b8ab744d7c5f3635",
+              "age020_height_history.json": "11b22b1896a20478256887b0056ead13881d5bc1516887f8868da87a1c44c435",
+              "age020_height_val.npy": "9a8cf2a867696436b9492244b992eb830c37ee2a00f31f230c706629a694a44d",
+              "age020_height_future.npy": "204ea9a0ec1fecd8f656abc799714503b05cae174ba1ef61131efdabf0eb46b3"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:50:29+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 2,
+            "initial_age": 20,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1499,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.750571200005652,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10327911376953125,
+              "peak_working_set_GiB": 0.903289794921875,
+              "free_system_memory_GiB": 8.450843811035156
+            },
+            "files": {
+              "age020_agb.txt": "65b11d03c2aa79729921259949dbc9b41cb0ecc720efdbe0b763f07de2d0b49b",
+              "age020_agb_history.json": "e8169cad0e6d8533978ac723dafa0267516c0c3d189395a03cac0a9c5bec89c2",
+              "age020_agb_val.npy": "2e365bf28c5d9f8df7691e6fb6d8692dea8ea36f11d1b27eb5d83176c51bd10f",
+              "age020_agb_future.npy": "5429b83db0fc7f9edc00d99517c0a6b7b9ab8a272f3ef4615901fa7912d171c6"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:50:53+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 3,
+            "initial_age": 30,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 856,
+            "iterations_run": 956,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 22.37466379999387,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.1011962890625,
+              "peak_working_set_GiB": 0.9032135009765625,
+              "free_system_memory_GiB": 8.45809555053711
+            },
+            "files": {
+              "age030_height.txt": "add17d7b9bb63d1a14a295f6f8e735045d1daf2f87c67d6756ca4bbbfacee232",
+              "age030_height_history.json": "99241ff0d1520a3f8848a3a9ee33aaf55308ab0ac3f4f554031d4cf7df52c6fc",
+              "age030_height_val.npy": "65717413bbed91d6edd6b3c6386e8b65a5e759f24f868c9389621e16fae619cd",
+              "age030_height_future.npy": "6aa4cfabfe842b32b00363a44c11e9ae2c1bb373bc42ea742d27b3e8e1e7167a"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:51:25+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 3,
+            "initial_age": 30,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1391,
+            "iterations_run": 1491,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.356413900000916,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10237884521484375,
+              "peak_working_set_GiB": 0.9031867980957031,
+              "free_system_memory_GiB": 8.450138092041016
+            },
+            "files": {
+              "age030_agb.txt": "723819ad72488ee336e92d5f3c4642815f84f80f605b885b314d08bcfa39a9df",
+              "age030_agb_history.json": "75578ec049f86cdfc0bd91608be061904be0b9df1ea5937b6d3dd53569da1fc5",
+              "age030_agb_val.npy": "a77964d60e938dcea2891f48642bd34754a124095cc14653a34c0babb01af726",
+              "age030_agb_future.npy": "4c7b9556f8770737660a75b87571234bd01af99ade14f711caa49750cc40c436"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:51:42+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 4,
+            "initial_age": 50,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 546,
+            "iterations_run": 646,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 15.814202100002149,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.09828948974609375,
+              "peak_working_set_GiB": 0.9034423828125,
+              "free_system_memory_GiB": 8.46059799194336
+            },
+            "files": {
+              "age050_height.txt": "f4535587723fbc4bc507bfea0494e028ac86394e6af8575a87b5d146acc1037e",
+              "age050_height_history.json": "3752309d7b86f030f737d537c772f24a8174b07eb4e072d3001f6b760b2c74f3",
+              "age050_height_val.npy": "d8be1922d8bd6aa9a323ef4fc19c9b09ee4479fa9b2674975ffc27675d01f2ae",
+              "age050_height_future.npy": "e7b31948e6b1ac9e888c761a30fa175291b8eaa575183dd6224424aa33ba5c21"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:52:10+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 4,
+            "initial_age": 50,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1104,
+            "iterations_run": 1204,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 24.977403400000185,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.1009674072265625,
+              "peak_working_set_GiB": 0.9031448364257812,
+              "free_system_memory_GiB": 8.456851959228516
+            },
+            "files": {
+              "age050_agb.txt": "0102f301c503efad0d67fc90d125b530697064457ad531e2ec475afaa36ef69b",
+              "age050_agb_history.json": "7919454d367e721b133e31f2b399c97880dbb71a8af7fc0d0a9d714d603b247e",
+              "age050_agb_val.npy": "1a9f7a3a256e188d323feea13f22f5104df0e564588c48a15785ac136e11bc4d",
+              "age050_agb_future.npy": "a40a7eefb5452377b278430e37fadfda4b076bad92a2090a6a79defcd9851404"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:52:41+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 5,
+            "initial_age": 70,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1355,
+            "iterations_run": 1455,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.91423819999909,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10215377807617188,
+              "peak_working_set_GiB": 0.9026107788085938,
+              "free_system_memory_GiB": 8.452144622802734
+            },
+            "files": {
+              "age070_height.txt": "7a02ba177907b260360393575a35785bce766ed2e2c1556ee0ee7fb927432147",
+              "age070_height_history.json": "e8b82e9530b4aba862f8956850cfd5eb999ab0550ddf58d6bb7a76311f2da41f",
+              "age070_height_val.npy": "a61b49bcb5d3fb8144f9c8c43ad1a9909d6c776ec79f1347df518863df51e8a8",
+              "age070_height_future.npy": "418a8cb48890fda01da85565ccdd30c7912b9e72ae61f26eaae0686d58abe01f"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:53:13+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 5,
+            "initial_age": 70,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1499,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.804490199996508,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.1030120849609375,
+              "peak_working_set_GiB": 0.9025726318359375,
+              "free_system_memory_GiB": 8.44683837890625
+            },
+            "files": {
+              "age070_agb.txt": "40cfc02a1839282dba5bc9953849f3dc9b148316674d25e9df6751f25ba59e58",
+              "age070_agb_history.json": "8913c832ca6190227cc4c09f2ed97d6b80320d40ff273c5ba5fb44208405f3db",
+              "age070_agb_val.npy": "611027ea1ff10484bdceea14330a427c8cbb6007a69fcd546e3153c126988863",
+              "age070_agb_future.npy": "ff33fdbd5aaca0a6d8b1cfc1df48de8472e3335ba0079b55d85afe9364c6dca9"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:53:47+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 6,
+            "initial_age": 100,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1498,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 32.02403559999948,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10297012329101562,
+              "peak_working_set_GiB": 0.9009056091308594,
+              "free_system_memory_GiB": 8.44818115234375
+            },
+            "files": {
+              "age100_height.txt": "bcae71c7555f9caae552195a19197072e37108f5b2fa1d7f76c4e40925b474b3",
+              "age100_height_history.json": "2e159374d00f24312c7cd2fed49083203ae38a4a33a91a61062e67f1fff6688c",
+              "age100_height_val.npy": "5f73fe700b56e1c6e9b0bf459ecdd92ae169752bd71d457d9dd23491217a76f2",
+              "age100_height_future.npy": "3df2a21a8eb458ce54a97965c8e3a21e20d894926b42f24eaf3331f6235024a0"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:54:10+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 6,
+            "initial_age": 100,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 870,
+            "iterations_run": 970,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 21.18326579999848,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10001754760742188,
+              "peak_working_set_GiB": 0.9004325866699219,
+              "free_system_memory_GiB": 8.47140884399414
+            },
+            "files": {
+              "age100_agb.txt": "d53d92b1cb1146cbd233bfb588c759d919a75b6b03b9523bb73b9a16ec1b68dd",
+              "age100_agb_history.json": "b88e5c83808ca7998b1548861454a0db4d235fdac20b0e59e065355a50f78427",
+              "age100_agb_val.npy": "8b40513011e85fc79547d59d80cf13d07b625320e891cff5db5f34355b3758a8",
+              "age100_agb_future.npy": "13edc7fd1323fa0bef7bbd06b397747880ec5dde3cb06e68692c3ee879511c6c"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:54:38+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 7,
+            "initial_age": 150,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1160,
+            "iterations_run": 1260,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 27.222018599997682,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10033416748046875,
+              "peak_working_set_GiB": 0.9002494812011719,
+              "free_system_memory_GiB": 8.464195251464844
+            },
+            "files": {
+              "age150_height.txt": "66c2f6aa4abf0fb1025c26ce649f5768c733322781dc73b529f17359a3a679c8",
+              "age150_height_history.json": "d0bdb90a17a923df52d9735a7d0cf714852b6cb6647271461847e4ae19e7cc4a",
+              "age150_height_val.npy": "3188cbd73c6a0128fb0c889b34b3f885ffa3c31b34b3e8ecee8d7ec7b9425ce7",
+              "age150_height_future.npy": "72d0d9a92418f8b804aed7c053897ad6f04e70afc81d1ecf0974e35a7d0d6d35"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:55:02+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 7,
+            "initial_age": 150,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1003,
+            "iterations_run": 1103,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 23.421602000002167,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10041427612304688,
+              "peak_working_set_GiB": 0.9006195068359375,
+              "free_system_memory_GiB": 8.461036682128906
+            },
+            "files": {
+              "age150_agb.txt": "f5299a44adfd32c5c6afb6e71efdca564f7123804af3d477f954d7fa646091ef",
+              "age150_agb_history.json": "1a71a9d6ccc23321cb70aec68bee7667ffdda686f838cc02225fac1e5cec9b67",
+              "age150_agb_val.npy": "104edb903163036c2e0568118b20476aa3eb6b1b953913fd707b6e5d944fb78f",
+              "age150_agb_future.npy": "eab4e91dc37ba87000f2976fd9636c6b30a83423ec5a1ac54438d78c0a223b50"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:55:37+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 8,
+            "initial_age": 200,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1500,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 31.775846799995634,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10426712036132812,
+              "peak_working_set_GiB": 0.9006462097167969,
+              "free_system_memory_GiB": 8.460395812988281
+            },
+            "files": {
+              "age200_height.txt": "2fa79a741a306e9a9380018bb66742713a876e87579013fe6f01758bfd55e35b",
+              "age200_height_history.json": "a4a080fc84684aa22e6999817b1118c35fcad40747aa8b3605794df41bcb1beb",
+              "age200_height_val.npy": "2aa39504bf57fe6c1425015ca82ffe8e9df8693832047062a4ff215c275a7653",
+              "age200_height_future.npy": "23ec30161e0cc528027a61d0ba91cfc006d6f7a608097490502789d597b1b6cb"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:56:10+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 8,
+            "initial_age": 200,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1500,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.980573499997263,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10286712646484375,
+              "peak_working_set_GiB": 0.9002342224121094,
+              "free_system_memory_GiB": 8.464614868164062
+            },
+            "files": {
+              "age200_agb.txt": "a8ac651499388360e3c88a7055fdd78b839922fbbd60bc9f78596500c59ef953",
+              "age200_agb_history.json": "55152bc6860f6a61333e15d08c604cb2692588b920e2a0a797251c7e55335781",
+              "age200_agb_val.npy": "a9945a95c8ec2a5c2f311ba7d3fdbca36bcb5701c576f6965a2b30b5679feacf",
+              "age200_agb_future.npy": "21a0d9d7ce3c8c5b397ad75990ea25afd2a9c19c4a0914f09068741446204ba1"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:56:42+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 9,
+            "initial_age": 250,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1350,
+            "iterations_run": 1450,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 31.36509990000195,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10114288330078125,
+              "peak_working_set_GiB": 0.9005546569824219,
+              "free_system_memory_GiB": 8.461132049560547
+            },
+            "files": {
+              "age250_height.txt": "5e785c6d52b247a0bffb84e76a3d6b5f243a5146e0ca637be39bfc1bc442ab3a",
+              "age250_height_history.json": "5e8b3bddceb8aa99313275d86a82906fdcef2939eeb4cddefd244f1edc10273a",
+              "age250_height_val.npy": "418d25587a5eaef2eacd76b3bf27eba6ae69bdba0d84a04b76cbfc43f0710bb0",
+              "age250_height_future.npy": "c734f5253fb8a5667cdad433bd651e173cc276570fd8d37ef3879b8e99710074"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:57:16+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 9,
+            "initial_age": 250,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1499,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 31.44949469999119,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10313034057617188,
+              "peak_working_set_GiB": 0.9009361267089844,
+              "free_system_memory_GiB": 8.461662292480469
+            },
+            "files": {
+              "age250_agb.txt": "86e68696f163318fb78c51e80c11247d9761d6f5da92ac34467a4ae98891b196",
+              "age250_agb_history.json": "2ac700b0059d3639e9437e31eb30fc4aa2daf8591c2c5278c77cc8f80414d61f",
+              "age250_agb_val.npy": "bd5c0695d81d0e8cec92c93a64439f0eddedef3cfeb80c5856ea1db57b0841ad",
+              "age250_agb_future.npy": "058a2a0b36e8471bba2a29cfe22d8a3247bdebe36da3a4a0f639bfb03f3969f5"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:57:43+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 10,
+            "initial_age": 300,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 988,
+            "iterations_run": 1088,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 24.056273199996212,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10054779052734375,
+              "peak_working_set_GiB": 0.9006614685058594,
+              "free_system_memory_GiB": 8.466064453125
+            },
+            "files": {
+              "age300_height.txt": "badeb0e3139ceeec18bb480f9a38bf2ae899909af1e52c264f30ec0d6a0fe602",
+              "age300_height_history.json": "1529fcd6f0e82c294ade8b14033d92c667d476b316689f9831a1c3ebc1d05fa1",
+              "age300_height_val.npy": "828d9d8f592b5a53c7d22cd1cd56505a3c3486e170e067ed025be78a0aff2a62",
+              "age300_height_future.npy": "70ee970cd948515816a4563902520f6c79ae3f033608b86ecd576d22b5eef824"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:58:16+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 10,
+            "initial_age": 300,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1432,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.607287899998482,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10239410400390625,
+              "peak_working_set_GiB": 0.9006462097167969,
+              "free_system_memory_GiB": 8.467903137207031
+            },
+            "files": {
+              "age300_agb.txt": "737814ba52a675af81a012df0811964d36b8ea1ff4367c1d004f1d4e9c1a4274",
+              "age300_agb_history.json": "6f0e1421d0f0f2a61e5e6adfebde8d018bf0a4b49e190358aaaaa8b5c03210c2",
+              "age300_agb_val.npy": "e38df203b13e3ac6aadcb6f85208a8df2497b9f98ad39eeb99581917239e7ef2",
+              "age300_agb_future.npy": "698dc722d0922ad4d320b41949d2512597ce944ca8bee045a14f593714260b1a"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:58:26+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 11,
+            "initial_age": 350,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 175,
+            "iterations_run": 275,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 9.036184199998388,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.09445571899414062,
+              "peak_working_set_GiB": 0.900482177734375,
+              "free_system_memory_GiB": 8.485553741455078
+            },
+            "files": {
+              "age350_height.txt": "ad6a3a8560484b702cf46b79a596beefc63d4c68bcf9caa2200fc4b56458cbd8",
+              "age350_height_history.json": "7e3552fda85aa8e51e8d26e2a6000c4d673e067da50284378e3696ddd2b71a66",
+              "age350_height_val.npy": "af7d85bf30735a4e8f88b399eb1aa59a8530b3cfd6da5cf77353f2249b8343a5",
+              "age350_height_future.npy": "e470e46334260a6407c4d93a51ee3cc80ec66898411baedf03ae51306325d7d5"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:58:58+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 11,
+            "initial_age": 350,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1414,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 31.118051400000695,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10262298583984375,
+              "peak_working_set_GiB": 0.9005050659179688,
+              "free_system_memory_GiB": 8.478782653808594
+            },
+            "files": {
+              "age350_agb.txt": "e40bff7b6791d98116d9d3c8d2460108b45a5c0e3ca31b92eada1bf7284cd498",
+              "age350_agb_history.json": "491c677faf9505db2ebbe9722659ddc9b888726201e4b718052bf8b1427b0840",
+              "age350_agb_val.npy": "f71773edd85e979856117a3a92e9822a0e76b6bb52319d88e23ea05bd68c2ce6",
+              "age350_agb_future.npy": "080605da3ac0829946f13defe8de73d3dd00303537cb3760f50cca1a42207eca"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:59:31+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 12,
+            "initial_age": 400,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1458,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 32.104166100005386,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10320663452148438,
+              "peak_working_set_GiB": 0.9008331298828125,
+              "free_system_memory_GiB": 8.470710754394531
+            },
+            "files": {
+              "age400_height.txt": "b937b4a1722978c22660ba331e94e53b9f43e3d2805c7f73d99f262c1edf993d",
+              "age400_height_history.json": "6e46870d49a542b337106c415a98eaf8e9de69403b7ff44e614a55c688d966fc",
+              "age400_height_val.npy": "4d833c75604a7fa2c74e49e4ddae0d9dcf21c71f860c68e719e180a4db73b409",
+              "age400_height_future.npy": "cff141ebfe84547bc663240321c7f1a420bcacee7201f280162070a8071d82b4"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T01:59:57+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 12,
+            "initial_age": 400,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 937,
+            "iterations_run": 1037,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 23.46531069999037,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.09979629516601562,
+              "peak_working_set_GiB": 0.9005470275878906,
+              "free_system_memory_GiB": 8.475784301757812
+            },
+            "files": {
+              "age400_agb.txt": "59e51711ba34965e301678c973ed0ffa174ea0932bc9e751faafe8fda05f847c",
+              "age400_agb_history.json": "26da6e0e2ad1921e26006bfd667465c9d69823acce6c3f1de7d81b9c51264644",
+              "age400_agb_val.npy": "762cb5ee2382a40a32424869a33ee9067ad6926cd7b4e93f690644bebcdb213e",
+              "age400_agb_future.npy": "664f9ad69c51849238889983a0f23ae849ac4e6b3e0607d76c812a8006fc8261"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T02:00:30+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 13,
+            "initial_age": 450,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1366,
+            "iterations_run": 1466,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 31.41040970000904,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10198593139648438,
+              "peak_working_set_GiB": 0.900604248046875,
+              "free_system_memory_GiB": 8.46457290649414
+            },
+            "files": {
+              "age450_height.txt": "e5202f12be1d3cd78c46bb9aefcc5fa03c8e65cc9b0d0bcdad2db0044b39eaf7",
+              "age450_height_history.json": "f2500ce1324d6dbe79ccee948a909e1b6e8fd0c5b6756a20569f9031ad958729",
+              "age450_height_val.npy": "6ca38e14798236655979c84ee095418f2f07e0f865235af0d358b844e5c6e8de",
+              "age450_height_future.npy": "e961713a827dfb73962a91ff726a799f9dbbdad301e621fe46d237d55912102a"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T02:01:04+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 13,
+            "initial_age": 450,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1460,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 31.127864500012947,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10277557373046875,
+              "peak_working_set_GiB": 0.9005546569824219,
+              "free_system_memory_GiB": 8.463371276855469
+            },
+            "files": {
+              "age450_agb.txt": "bc18175050169fac521c834745acb05b6673ea7adb68094b2299209711df3ed0",
+              "age450_agb_history.json": "d02f6ceae66592a779491620af9aa5193e726b5a6f6635419066ba53a158d16b",
+              "age450_agb_val.npy": "d23759ea591a5d0a1dbde71ec8bf95678f5377c851aab6ed925aaadefa00a712",
+              "age450_agb_future.npy": "94aae0da042ef85db20d22125add2c5acf6d2c33f6ad3089c05ccfbb87649fb6"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T02:01:12+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "height",
+            "age_index": 14,
+            "initial_age": 500,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 75,
+            "iterations_run": 175,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 6.85733369999798,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.09703445434570312,
+              "peak_working_set_GiB": 0.8939132690429688,
+              "free_system_memory_GiB": 8.471000671386719
+            },
+            "files": {
+              "age500_height.txt": "4b7823909cd9f343ef962617a3bfc84b769ed018024d6dbf164ef0a8e428ddb5",
+              "age500_height_history.json": "d1203257d8079fac91b9339e609084a02701d646a112fb55ddda703803027c09",
+              "age500_height_val.npy": "bf41384d5abd93049d55dbc7f066bd63b5b6f11c22d62c65a3521b17e16d9f12",
+              "age500_height_future.npy": "d4bffc218136a324c2db1b4ad87e0d7466a84b5aeea41e7133ca6659f6ebca85"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          },
+          {
+            "finished_at": "2026-10-30T02:01:43+08:00",
+            "scheme": "F3",
+            "seed": 20261026,
+            "target": "agb",
+            "age_index": 14,
+            "initial_age": 500,
+            "train_sites": 52814,
+            "training_rows": 52814,
+            "feature_count": 549,
+            "forecast_years": 40,
+            "best_iteration": 1496,
+            "iterations_run": 1500,
+            "params": {
+              "objective": "regression_l2",
+              "metric": "l2",
+              "learning_rate": 0.05,
+              "num_leaves": 63,
+              "min_data_in_leaf": 50,
+              "max_bin": 127,
+              "feature_fraction": 1.0,
+              "bagging_fraction": 0.9,
+              "bagging_freq": 1,
+              "lambda_l2": 1.0,
+              "num_threads": 4,
+              "verbosity": -1,
+              "deterministic": true,
+              "force_col_wise": true,
+              "seed": 20261026
+            },
+            "largest_sequence_read": 4096,
+            "label": "scaled year40 minus scaled own initial",
+            "seconds": 30.181180599989602,
+            "serialized_model_prediction_exact": true,
+            "resources": {
+              "working_set_GiB": 0.10228347778320312,
+              "peak_working_set_GiB": 0.8937339782714844,
+              "free_system_memory_GiB": 8.45806884765625
+            },
+            "files": {
+              "age500_agb.txt": "95ec12cbe00a0bed367f1728e383a6d8346bee1ef6314dfccf076a0ee6b146b7",
+              "age500_agb_history.json": "3e4d9c1b875c50105df1f309ecb876e7f16642eb1e78ba86316f18aa8651391f",
+              "age500_agb_val.npy": "0530e51476ce64375c1bdcb60a29a57631aa778aa71e4ef3be4b252f46a25912",
+              "age500_agb_future.npy": "77443938735fb5a17c34df59cd547e2f808bb8d34e47fc1fd43d008e042738f4"
+            },
+            "historical_metrics_not_used_to_select_iterations": true
+          }
+        ],
+        "historical_previously_inspected_not_new_blind_test": true,
+        "future_distribution_is_not_accuracy": true
+      }
+    },
+    "old_same_seed": {
+      "validation": {
+        "raw": {
+          "rows": 5070,
+          "score": 0.009035428738707073,
+          "height_mse": 0.010968852025455696,
+          "agb_mse": 0.00710200545195845,
+          "by_age": {
+            "1": 0.0027055538078921857,
+            "10": 0.0024330727202885,
+            "20": 0.0029678956280457876,
+            "30": 0.004732263900362742,
+            "50": 0.00789091445532378,
+            "70": 0.00734450145855263,
+            "100": 0.006716207612696351,
+            "150": 0.010794322018773055,
+            "200": 0.010725281454045719,
+            "250": 0.011720680187034446,
+            "300": 0.01245783147985315,
+            "350": 0.015209588593167673,
+            "400": 0.014079879155994094,
+            "450": 0.013000071189215512,
+            "500": 0.012753367419361127
+          }
+        },
+        "nonnegative": {
+          "rows": 5070,
+          "score": 0.009029198688548576,
+          "height_mse": 0.010960524332256328,
+          "agb_mse": 0.007097873044840825,
+          "by_age": {
+            "1": 0.002704545422373887,
+            "10": 0.0024324490824674393,
+            "20": 0.002967364597148183,
+            "30": 0.004730078031714937,
+            "50": 0.00786648826912181,
+            "70": 0.007313243267245596,
+            "100": 0.006712010270907383,
+            "150": 0.010790242472501908,
+            "200": 0.010724180365731835,
+            "250": 0.011719173777642356,
+            "300": 0.012453232232025904,
+            "350": 0.015201885085927815,
+            "400": 0.014078444702984496,
+            "450": 0.012996427306916108,
+            "500": 0.01274821544351955
+          }
+        },
+        "rmse_physical": [
+          1.1418237675830287,
+          0.2860813795566213
+        ],
+        "raw_negative_fraction": [
+          0.046548323471400394,
+          0.09388560157790928
+        ],
+        "zero_fraction": [
+          0.046548323471400394,
+          0.09388560157790928
+        ]
+      },
+      "historical_check": {
+        "raw": {
+          "rows": 15000,
+          "score": 0.014735430233319104,
+          "height_mse": 0.015781036344831648,
+          "agb_mse": 0.01368982412180656,
+          "by_age": {
+            "1": 0.0054789983120255605,
+            "10": 0.006756445533990514,
+            "20": 0.007889018365182597,
+            "30": 0.01114832046381621,
+            "50": 0.013619760728720318,
+            "70": 0.013843893362774431,
+            "100": 0.014821234805575654,
+            "150": 0.01868318138533246,
+            "200": 0.017025243458426677,
+            "250": 0.016864498307132714,
+            "300": 0.016637642821599585,
+            "350": 0.018384679355602587,
+            "400": 0.020003746039827696,
+            "450": 0.019579041392446414,
+            "500": 0.02029574916733766
+          }
+        },
+        "nonnegative": {
+          "rows": 15000,
+          "score": 0.014702144398043807,
+          "height_mse": 0.015754899737378775,
+          "agb_mse": 0.013649389058708838,
+          "by_age": {
+            "1": 0.005476933815680698,
+            "10": 0.00675444856085634,
+            "20": 0.007883192512607502,
+            "30": 0.011140615791803348,
+            "50": 0.013588804372970787,
+            "70": 0.013774413305623595,
+            "100": 0.014739696074670397,
+            "150": 0.018668147437036365,
+            "200": 0.016981304845854236,
+            "250": 0.01681971125701927,
+            "300": 0.0166063765849607,
+            "350": 0.01834665476079145,
+            "400": 0.019971047894483774,
+            "450": 0.019543591670694038,
+            "500": 0.020237227085609325
+          }
+        },
+        "rmse_physical": [
+          1.3689614990629249,
+          0.39671816307117297
+        ],
+        "raw_negative_fraction": [
+          0.05506666666666667,
+          0.10006666666666666
+        ],
+        "zero_fraction": [
+          0.05506666666666667,
+          0.10006666666666666
+        ]
+      },
+      "best_iterations": {
+        "height": 1500,
+        "agb": 1500
+      },
+      "model_sha256": {
+        "height": "914a1d4b80c6ec8ec02ce1b92f77bfcb445387ee3fb3033089cda6008661a063",
+        "agb": "05e58d50a313f7201e3adb39eda0c9ff8a005750173bcf1432fea5d88b042189"
+      },
+      "future": {
+        "ssp126": {
+          "mean_physical": [
+            10.379176224814591,
+            3.4614185042025465
+          ],
+          "zero_fraction": [
+            0.24919786096256685,
+            0.0009614865229838492
+          ],
+          "max_physical": [
+            34.11939329280853,
+            27.47164439769745
+          ],
+          "accuracy_estimate": false
+        },
+        "ssp585": {
+          "mean_physical": [
+            10.641185633935518,
+            3.4970121121267135
+          ],
+          "zero_fraction": [
+            0.19549505752714308,
+            0.0034570301949981095
+          ],
+          "max_physical": [
+            34.68878365243673,
+            27.40772234519005
+          ],
+          "accuracy_estimate": false
+        }
+      },
+      "reload_verified": true
+    },
+    "gates": {
+      "F1": {
+        "passed": false,
+        "checks": {
+          "validation_total_reduction_at_least_2pct": false,
+          "height_validation_no_more_than_2pct_worse": false,
+          "agb_validation_no_more_than_2pct_worse": false,
+          "historical_total_no_more_than_2pct_worse": true
+        },
+        "validation_relative_change": 0.13784274048195289,
+        "historical_relative_change": -0.01979891794854871
+      },
+      "F2": {
+        "passed": false,
+        "checks": {
+          "validation_total_reduction_at_least_2pct": true,
+          "height_validation_no_more_than_2pct_worse": true,
+          "agb_validation_no_more_than_2pct_worse": false,
+          "historical_total_no_more_than_2pct_worse": true
+        },
+        "validation_relative_change": -0.05450252159741287,
+        "historical_relative_change": -0.0729969690913802
+      },
+      "F3": {
+        "passed": false,
+        "checks": {
+          "validation_total_reduction_at_least_2pct": true,
+          "height_validation_no_more_than_2pct_worse": true,
+          "agb_validation_no_more_than_2pct_worse": false,
+          "historical_total_no_more_than_2pct_worse": true
+        },
+        "validation_relative_change": -0.05551553625691408,
+        "historical_relative_change": -0.022993795113745108
+      }
+    },
+    "replication_selected": null,
+    "best_new_validation_scheme": "F3",
+    "core_regressors_fitted": 34,
+    "selection_rule_frozen": true,
+    "historical_set_previously_inspected": true
+  },
+  "replicated_models": {
+    "20261026": {
+      "finished_at": "2026-10-30T02:01:49+08:00",
+      "scheme": "F3",
+      "seed": 20261026,
+      "metrics": {
+        "val": {
+          "raw": {
+            "rows": 5070,
+            "score": 0.008556564861301626,
+            "height_mse": 0.009451767282796683,
+            "agb_mse": 0.007661362439806568,
+            "by_age": {
+              "1": 0.0016526900314610983,
+              "10": 0.0017724267804910313,
+              "20": 0.0019763688994861835,
+              "30": 0.0031564617575168125,
+              "50": 0.007745173803870616,
+              "70": 0.005631150937119669,
+              "100": 0.005326218731076882,
+              "150": 0.008304079945816839,
+              "200": 0.011656792489111693,
+              "250": 0.010018492950821873,
+              "300": 0.011783667891668875,
+              "350": 0.01628968633098818,
+              "400": 0.013900869201283325,
+              "450": 0.013239724844332505,
+              "500": 0.015894668324479458
+            }
+          },
+          "nonnegative": {
+            "rows": 5070,
+            "score": 0.008527937881383577,
+            "height_mse": 0.00940756615366327,
+            "agb_mse": 0.007648309609103882,
+            "by_age": {
+              "1": 0.0016523707251563623,
+              "10": 0.001764629978908771,
+              "20": 0.0019756691656904564,
+              "30": 0.00315559828797119,
+              "50": 0.007740131140318943,
+              "70": 0.005597390667206744,
+              "100": 0.00532243945653251,
+              "150": 0.008300228128975554,
+              "200": 0.01165090190747132,
+              "250": 0.009740630033414138,
+              "300": 0.011750249143867393,
+              "350": 0.016281923324611418,
+              "400": 0.013881121764814177,
+              "450": 0.0132279906133005,
+              "500": 0.015877793882514906
+            }
+          },
+          "rmse_physical": [
+            1.05784503846696,
+            0.2969670106944441
+          ],
+          "raw_negative_fraction": [
+            0.05936883629191322,
+            0.0863905325443787
+          ],
+          "zero_fraction": [
+            0.05936883629191322,
+            0.0863905325443787
+          ]
+        },
+        "holdout": {
+          "raw": {
+            "rows": 15000,
+            "score": 0.014387768736229545,
+            "height_mse": 0.015627764966137946,
+            "agb_mse": 0.013147772506321143,
+            "by_age": {
+              "1": 0.004012143072220027,
+              "10": 0.004761570635120918,
+              "20": 0.006645559114816792,
+              "30": 0.009483306500162372,
+              "50": 0.012657933639076194,
+              "70": 0.012065507991059654,
+              "100": 0.013407362619185579,
+              "150": 0.017414989833972317,
+              "200": 0.0163522120419684,
+              "250": 0.017723320112064022,
+              "300": 0.017809429756393432,
+              "350": 0.02106443138859634,
+              "400": 0.020740278316515596,
+              "450": 0.01976813953234752,
+              "500": 0.021910346489948742
+            }
+          },
+          "nonnegative": {
+            "rows": 15000,
+            "score": 0.014364086302022492,
+            "height_mse": 0.015602567574771999,
+            "agb_mse": 0.013125605029272985,
+            "by_age": {
+              "1": 0.004011856615590895,
+              "10": 0.004761157032327736,
+              "20": 0.006645196630353946,
+              "30": 0.009478981275235504,
+              "50": 0.012603885680907048,
+              "70": 0.011995201204121434,
+              "100": 0.013368777124058229,
+              "150": 0.017396497960220764,
+              "200": 0.016313992422771324,
+              "250": 0.01769761455260775,
+              "300": 0.017783060374650134,
+              "350": 0.021053304266282092,
+              "400": 0.020716228815342633,
+              "450": 0.01973633516354512,
+              "500": 0.021899205412327257
+            }
+          },
+          "rmse_physical": [
+            1.3623272642276643,
+            0.3890318368933705
+          ],
+          "raw_negative_fraction": [
+            0.06386666666666667,
+            0.09673333333333334
+          ],
+          "zero_fraction": [
+            0.06386666666666667,
+            0.09673333333333334
+          ]
+        },
+        "future": {
+          "ssp126": {
+            "mean_physical": [
+              11.529870067645213,
+              3.243238366316324
+            ],
+            "zero_fraction": [
+              0.10506130826986441,
+              0.07727542807756711
+            ],
+            "max_physical": [
+              36.26076400247812,
+              26.313636458230018
+            ],
+            "accuracy_estimate": false
+          },
+          "ssp585": {
+            "mean_physical": [
+              11.492485998834756,
+              3.357013622246443
+            ],
+            "zero_fraction": [
+              0.09875222816399287,
+              0.027051261275860206
+            ],
+            "max_physical": [
+              35.98164776698351,
+              26.528301082406045
+            ],
+            "accuracy_estimate": false
+          }
+        }
+      },
+      "train_sites": 52814,
+      "all_ages": [
+        1,
+        10,
+        20,
+        30,
+        50,
+        70,
+        100,
+        150,
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500
+      ],
+      "trajectories_covered": 792210,
+      "fitted_regressors": 30,
+      "model_sha256": {
+        "age001_height.txt": "9259c63a5aa66a77f7cb28d979cb1cb71a05b8656b833b196f244aa9a1198fae",
+        "age001_agb.txt": "b947216e1706b65005d55f8a09f002f3b5d78e30906530232ff2987dcc4733b2",
+        "age010_height.txt": "86b3f3d12530d7e3ed5b4204000857bd977b4c7a547198fe698a60d33c8b2233",
+        "age010_agb.txt": "ab10c6b15fff6c38f0d78a14c5696b911b26ddc6855a605bafe59b042ea77e42",
+        "age020_height.txt": "9658dd2156e17ab4b0d6fe17f0e82afdbbba3e935a8aecc4b8ab744d7c5f3635",
+        "age020_agb.txt": "65b11d03c2aa79729921259949dbc9b41cb0ecc720efdbe0b763f07de2d0b49b",
+        "age030_height.txt": "add17d7b9bb63d1a14a295f6f8e735045d1daf2f87c67d6756ca4bbbfacee232",
+        "age030_agb.txt": "723819ad72488ee336e92d5f3c4642815f84f80f605b885b314d08bcfa39a9df",
+        "age050_height.txt": "f4535587723fbc4bc507bfea0494e028ac86394e6af8575a87b5d146acc1037e",
+        "age050_agb.txt": "0102f301c503efad0d67fc90d125b530697064457ad531e2ec475afaa36ef69b",
+        "age070_height.txt": "7a02ba177907b260360393575a35785bce766ed2e2c1556ee0ee7fb927432147",
+        "age070_agb.txt": "40cfc02a1839282dba5bc9953849f3dc9b148316674d25e9df6751f25ba59e58",
+        "age100_height.txt": "bcae71c7555f9caae552195a19197072e37108f5b2fa1d7f76c4e40925b474b3",
+        "age100_agb.txt": "d53d92b1cb1146cbd233bfb588c759d919a75b6b03b9523bb73b9a16ec1b68dd",
+        "age150_height.txt": "66c2f6aa4abf0fb1025c26ce649f5768c733322781dc73b529f17359a3a679c8",
+        "age150_agb.txt": "f5299a44adfd32c5c6afb6e71efdca564f7123804af3d477f954d7fa646091ef",
+        "age200_height.txt": "2fa79a741a306e9a9380018bb66742713a876e87579013fe6f01758bfd55e35b",
+        "age200_agb.txt": "a8ac651499388360e3c88a7055fdd78b839922fbbd60bc9f78596500c59ef953",
+        "age250_height.txt": "5e785c6d52b247a0bffb84e76a3d6b5f243a5146e0ca637be39bfc1bc442ab3a",
+        "age250_agb.txt": "86e68696f163318fb78c51e80c11247d9761d6f5da92ac34467a4ae98891b196",
+        "age300_height.txt": "badeb0e3139ceeec18bb480f9a38bf2ae899909af1e52c264f30ec0d6a0fe602",
+        "age300_agb.txt": "737814ba52a675af81a012df0811964d36b8ea1ff4367c1d004f1d4e9c1a4274",
+        "age350_height.txt": "ad6a3a8560484b702cf46b79a596beefc63d4c68bcf9caa2200fc4b56458cbd8",
+        "age350_agb.txt": "e40bff7b6791d98116d9d3c8d2460108b45a5c0e3ca31b92eada1bf7284cd498",
+        "age400_height.txt": "b937b4a1722978c22660ba331e94e53b9f43e3d2805c7f73d99f262c1edf993d",
+        "age400_agb.txt": "59e51711ba34965e301678c973ed0ffa174ea0932bc9e751faafe8fda05f847c",
+        "age450_height.txt": "e5202f12be1d3cd78c46bb9aefcc5fa03c8e65cc9b0d0bcdad2db0044b39eaf7",
+        "age450_agb.txt": "bc18175050169fac521c834745acb05b6673ea7adb68094b2299209711df3ed0",
+        "age500_height.txt": "4b7823909cd9f343ef962617a3bfc84b769ed018024d6dbf164ef0a8e428ddb5",
+        "age500_agb.txt": "95ec12cbe00a0bed367f1728e383a6d8346bee1ef6314dfccf076a0ee6b146b7"
+      },
+      "prediction_sha256": {
+        "val_raw_scaled.npy": "58254fbb9b17393d5a7366a81a3aef5c40fa43124f7c90e6e9ddb976e06f0f40",
+        "holdout_raw_scaled.npy": "df1830b3413afc32673c83851c8f1324259d4a2a753502e3f03473666c2d084a",
+        "future_raw_scaled.npy": "fa3d2122da8ab98b988ee2a1dc4f6d8170c894975606b0bc10dfa516e5f4bf8c"
+      },
+      "fit_seconds": 794.186261599978,
+      "fits": [
+        {
+          "finished_at": "2026-10-30T01:48:14+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 0,
+          "initial_age": 1,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1500,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 32.08701019999717,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10324859619140625,
+            "peak_working_set_GiB": 0.9031715393066406,
+            "free_system_memory_GiB": 8.45248794555664
+          },
+          "files": {
+            "age001_height.txt": "9259c63a5aa66a77f7cb28d979cb1cb71a05b8656b833b196f244aa9a1198fae",
+            "age001_height_history.json": "65b9b44e2194c615d78f71bb1d567d76b654eab590ca7421a631f09a6daceebb",
+            "age001_height_val.npy": "aab213ff2ba8260b7fac3c8a86981b11a7bfa5aa70e07566de43759e3e271c3a",
+            "age001_height_future.npy": "c8478fcf4ed1df58596f18813ce4f9d455c19c60e3fa6a3c64c0c0601735bd52"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:48:33+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 0,
+          "initial_age": 1,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 659,
+          "iterations_run": 759,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 17.075489800001378,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.09836959838867188,
+            "peak_working_set_GiB": 0.9032363891601562,
+            "free_system_memory_GiB": 8.459697723388672
+          },
+          "files": {
+            "age001_agb.txt": "b947216e1706b65005d55f8a09f002f3b5d78e30906530232ff2987dcc4733b2",
+            "age001_agb_history.json": "14367449dcbd756f83fe577618bb9357d6ebb3a87c57f8e96fdc4db2441ae48f",
+            "age001_agb_val.npy": "05819aeefbd561cf8d570c5f1059a171214efea15396d2692c8ee6204a2df5e1",
+            "age001_agb_future.npy": "d09afeff1ea18b627dc80de8c2397ede83db9afd6ba8f9cba5aaca7147455253"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:49:03+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 1,
+          "initial_age": 10,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1219,
+          "iterations_run": 1319,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 28.47732779999933,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10133743286132812,
+            "peak_working_set_GiB": 0.9028816223144531,
+            "free_system_memory_GiB": 8.465660095214844
+          },
+          "files": {
+            "age010_height.txt": "86b3f3d12530d7e3ed5b4204000857bd977b4c7a547198fe698a60d33c8b2233",
+            "age010_height_history.json": "4cb407f380c298724f6432854b7f54877afa144d3432b97f8ee8450240e04f89",
+            "age010_height_val.npy": "e338d2cd803e6626a6674b6e567f1ee69879116b0ed9a0e9f0a7bf3cc3e8ac0b",
+            "age010_height_future.npy": "2e35899ea40a67ebbf4022eecd8fb114ff5e667e175593b77012672d78350fd9"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:49:23+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 1,
+          "initial_age": 10,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 764,
+          "iterations_run": 864,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 19.10542450000503,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.09893035888671875,
+            "peak_working_set_GiB": 0.9030647277832031,
+            "free_system_memory_GiB": 8.454174041748047
+          },
+          "files": {
+            "age010_agb.txt": "ab10c6b15fff6c38f0d78a14c5696b911b26ddc6855a605bafe59b042ea77e42",
+            "age010_agb_history.json": "715c740775ffccd064feb3157ccf7d402f27c2160aafd63bfc408162fc76c7ab",
+            "age010_agb_val.npy": "206dde415e4c5fc99e0f49f1f63d177514ba9fa38034c8c1e4737c4c612a978d",
+            "age010_agb_future.npy": "32e18321d1d7ff23f29181a2c1873ae7d0ffa74c66396e728565594ec0546072"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:49:56+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 2,
+          "initial_age": 20,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1487,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 32.0630275999938,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10359954833984375,
+            "peak_working_set_GiB": 0.9031600952148438,
+            "free_system_memory_GiB": 8.445323944091797
+          },
+          "files": {
+            "age020_height.txt": "9658dd2156e17ab4b0d6fe17f0e82afdbbba3e935a8aecc4b8ab744d7c5f3635",
+            "age020_height_history.json": "11b22b1896a20478256887b0056ead13881d5bc1516887f8868da87a1c44c435",
+            "age020_height_val.npy": "9a8cf2a867696436b9492244b992eb830c37ee2a00f31f230c706629a694a44d",
+            "age020_height_future.npy": "204ea9a0ec1fecd8f656abc799714503b05cae174ba1ef61131efdabf0eb46b3"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:50:29+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 2,
+          "initial_age": 20,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1499,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.750571200005652,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10327911376953125,
+            "peak_working_set_GiB": 0.903289794921875,
+            "free_system_memory_GiB": 8.450843811035156
+          },
+          "files": {
+            "age020_agb.txt": "65b11d03c2aa79729921259949dbc9b41cb0ecc720efdbe0b763f07de2d0b49b",
+            "age020_agb_history.json": "e8169cad0e6d8533978ac723dafa0267516c0c3d189395a03cac0a9c5bec89c2",
+            "age020_agb_val.npy": "2e365bf28c5d9f8df7691e6fb6d8692dea8ea36f11d1b27eb5d83176c51bd10f",
+            "age020_agb_future.npy": "5429b83db0fc7f9edc00d99517c0a6b7b9ab8a272f3ef4615901fa7912d171c6"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:50:53+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 3,
+          "initial_age": 30,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 856,
+          "iterations_run": 956,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 22.37466379999387,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.1011962890625,
+            "peak_working_set_GiB": 0.9032135009765625,
+            "free_system_memory_GiB": 8.45809555053711
+          },
+          "files": {
+            "age030_height.txt": "add17d7b9bb63d1a14a295f6f8e735045d1daf2f87c67d6756ca4bbbfacee232",
+            "age030_height_history.json": "99241ff0d1520a3f8848a3a9ee33aaf55308ab0ac3f4f554031d4cf7df52c6fc",
+            "age030_height_val.npy": "65717413bbed91d6edd6b3c6386e8b65a5e759f24f868c9389621e16fae619cd",
+            "age030_height_future.npy": "6aa4cfabfe842b32b00363a44c11e9ae2c1bb373bc42ea742d27b3e8e1e7167a"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:51:25+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 3,
+          "initial_age": 30,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1391,
+          "iterations_run": 1491,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.356413900000916,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10237884521484375,
+            "peak_working_set_GiB": 0.9031867980957031,
+            "free_system_memory_GiB": 8.450138092041016
+          },
+          "files": {
+            "age030_agb.txt": "723819ad72488ee336e92d5f3c4642815f84f80f605b885b314d08bcfa39a9df",
+            "age030_agb_history.json": "75578ec049f86cdfc0bd91608be061904be0b9df1ea5937b6d3dd53569da1fc5",
+            "age030_agb_val.npy": "a77964d60e938dcea2891f48642bd34754a124095cc14653a34c0babb01af726",
+            "age030_agb_future.npy": "4c7b9556f8770737660a75b87571234bd01af99ade14f711caa49750cc40c436"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:51:42+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 4,
+          "initial_age": 50,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 546,
+          "iterations_run": 646,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 15.814202100002149,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.09828948974609375,
+            "peak_working_set_GiB": 0.9034423828125,
+            "free_system_memory_GiB": 8.46059799194336
+          },
+          "files": {
+            "age050_height.txt": "f4535587723fbc4bc507bfea0494e028ac86394e6af8575a87b5d146acc1037e",
+            "age050_height_history.json": "3752309d7b86f030f737d537c772f24a8174b07eb4e072d3001f6b760b2c74f3",
+            "age050_height_val.npy": "d8be1922d8bd6aa9a323ef4fc19c9b09ee4479fa9b2674975ffc27675d01f2ae",
+            "age050_height_future.npy": "e7b31948e6b1ac9e888c761a30fa175291b8eaa575183dd6224424aa33ba5c21"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:52:10+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 4,
+          "initial_age": 50,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1104,
+          "iterations_run": 1204,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 24.977403400000185,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.1009674072265625,
+            "peak_working_set_GiB": 0.9031448364257812,
+            "free_system_memory_GiB": 8.456851959228516
+          },
+          "files": {
+            "age050_agb.txt": "0102f301c503efad0d67fc90d125b530697064457ad531e2ec475afaa36ef69b",
+            "age050_agb_history.json": "7919454d367e721b133e31f2b399c97880dbb71a8af7fc0d0a9d714d603b247e",
+            "age050_agb_val.npy": "1a9f7a3a256e188d323feea13f22f5104df0e564588c48a15785ac136e11bc4d",
+            "age050_agb_future.npy": "a40a7eefb5452377b278430e37fadfda4b076bad92a2090a6a79defcd9851404"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:52:41+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 5,
+          "initial_age": 70,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1355,
+          "iterations_run": 1455,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.91423819999909,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10215377807617188,
+            "peak_working_set_GiB": 0.9026107788085938,
+            "free_system_memory_GiB": 8.452144622802734
+          },
+          "files": {
+            "age070_height.txt": "7a02ba177907b260360393575a35785bce766ed2e2c1556ee0ee7fb927432147",
+            "age070_height_history.json": "e8b82e9530b4aba862f8956850cfd5eb999ab0550ddf58d6bb7a76311f2da41f",
+            "age070_height_val.npy": "a61b49bcb5d3fb8144f9c8c43ad1a9909d6c776ec79f1347df518863df51e8a8",
+            "age070_height_future.npy": "418a8cb48890fda01da85565ccdd30c7912b9e72ae61f26eaae0686d58abe01f"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:53:13+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 5,
+          "initial_age": 70,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1499,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.804490199996508,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.1030120849609375,
+            "peak_working_set_GiB": 0.9025726318359375,
+            "free_system_memory_GiB": 8.44683837890625
+          },
+          "files": {
+            "age070_agb.txt": "40cfc02a1839282dba5bc9953849f3dc9b148316674d25e9df6751f25ba59e58",
+            "age070_agb_history.json": "8913c832ca6190227cc4c09f2ed97d6b80320d40ff273c5ba5fb44208405f3db",
+            "age070_agb_val.npy": "611027ea1ff10484bdceea14330a427c8cbb6007a69fcd546e3153c126988863",
+            "age070_agb_future.npy": "ff33fdbd5aaca0a6d8b1cfc1df48de8472e3335ba0079b55d85afe9364c6dca9"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:53:47+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 6,
+          "initial_age": 100,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1498,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 32.02403559999948,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10297012329101562,
+            "peak_working_set_GiB": 0.9009056091308594,
+            "free_system_memory_GiB": 8.44818115234375
+          },
+          "files": {
+            "age100_height.txt": "bcae71c7555f9caae552195a19197072e37108f5b2fa1d7f76c4e40925b474b3",
+            "age100_height_history.json": "2e159374d00f24312c7cd2fed49083203ae38a4a33a91a61062e67f1fff6688c",
+            "age100_height_val.npy": "5f73fe700b56e1c6e9b0bf459ecdd92ae169752bd71d457d9dd23491217a76f2",
+            "age100_height_future.npy": "3df2a21a8eb458ce54a97965c8e3a21e20d894926b42f24eaf3331f6235024a0"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:54:10+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 6,
+          "initial_age": 100,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 870,
+          "iterations_run": 970,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 21.18326579999848,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10001754760742188,
+            "peak_working_set_GiB": 0.9004325866699219,
+            "free_system_memory_GiB": 8.47140884399414
+          },
+          "files": {
+            "age100_agb.txt": "d53d92b1cb1146cbd233bfb588c759d919a75b6b03b9523bb73b9a16ec1b68dd",
+            "age100_agb_history.json": "b88e5c83808ca7998b1548861454a0db4d235fdac20b0e59e065355a50f78427",
+            "age100_agb_val.npy": "8b40513011e85fc79547d59d80cf13d07b625320e891cff5db5f34355b3758a8",
+            "age100_agb_future.npy": "13edc7fd1323fa0bef7bbd06b397747880ec5dde3cb06e68692c3ee879511c6c"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:54:38+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 7,
+          "initial_age": 150,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1160,
+          "iterations_run": 1260,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 27.222018599997682,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10033416748046875,
+            "peak_working_set_GiB": 0.9002494812011719,
+            "free_system_memory_GiB": 8.464195251464844
+          },
+          "files": {
+            "age150_height.txt": "66c2f6aa4abf0fb1025c26ce649f5768c733322781dc73b529f17359a3a679c8",
+            "age150_height_history.json": "d0bdb90a17a923df52d9735a7d0cf714852b6cb6647271461847e4ae19e7cc4a",
+            "age150_height_val.npy": "3188cbd73c6a0128fb0c889b34b3f885ffa3c31b34b3e8ecee8d7ec7b9425ce7",
+            "age150_height_future.npy": "72d0d9a92418f8b804aed7c053897ad6f04e70afc81d1ecf0974e35a7d0d6d35"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:55:02+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 7,
+          "initial_age": 150,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1003,
+          "iterations_run": 1103,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 23.421602000002167,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10041427612304688,
+            "peak_working_set_GiB": 0.9006195068359375,
+            "free_system_memory_GiB": 8.461036682128906
+          },
+          "files": {
+            "age150_agb.txt": "f5299a44adfd32c5c6afb6e71efdca564f7123804af3d477f954d7fa646091ef",
+            "age150_agb_history.json": "1a71a9d6ccc23321cb70aec68bee7667ffdda686f838cc02225fac1e5cec9b67",
+            "age150_agb_val.npy": "104edb903163036c2e0568118b20476aa3eb6b1b953913fd707b6e5d944fb78f",
+            "age150_agb_future.npy": "eab4e91dc37ba87000f2976fd9636c6b30a83423ec5a1ac54438d78c0a223b50"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:55:37+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 8,
+          "initial_age": 200,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1500,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 31.775846799995634,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10426712036132812,
+            "peak_working_set_GiB": 0.9006462097167969,
+            "free_system_memory_GiB": 8.460395812988281
+          },
+          "files": {
+            "age200_height.txt": "2fa79a741a306e9a9380018bb66742713a876e87579013fe6f01758bfd55e35b",
+            "age200_height_history.json": "a4a080fc84684aa22e6999817b1118c35fcad40747aa8b3605794df41bcb1beb",
+            "age200_height_val.npy": "2aa39504bf57fe6c1425015ca82ffe8e9df8693832047062a4ff215c275a7653",
+            "age200_height_future.npy": "23ec30161e0cc528027a61d0ba91cfc006d6f7a608097490502789d597b1b6cb"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:56:10+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 8,
+          "initial_age": 200,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1500,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.980573499997263,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10286712646484375,
+            "peak_working_set_GiB": 0.9002342224121094,
+            "free_system_memory_GiB": 8.464614868164062
+          },
+          "files": {
+            "age200_agb.txt": "a8ac651499388360e3c88a7055fdd78b839922fbbd60bc9f78596500c59ef953",
+            "age200_agb_history.json": "55152bc6860f6a61333e15d08c604cb2692588b920e2a0a797251c7e55335781",
+            "age200_agb_val.npy": "a9945a95c8ec2a5c2f311ba7d3fdbca36bcb5701c576f6965a2b30b5679feacf",
+            "age200_agb_future.npy": "21a0d9d7ce3c8c5b397ad75990ea25afd2a9c19c4a0914f09068741446204ba1"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:56:42+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 9,
+          "initial_age": 250,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1350,
+          "iterations_run": 1450,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 31.36509990000195,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10114288330078125,
+            "peak_working_set_GiB": 0.9005546569824219,
+            "free_system_memory_GiB": 8.461132049560547
+          },
+          "files": {
+            "age250_height.txt": "5e785c6d52b247a0bffb84e76a3d6b5f243a5146e0ca637be39bfc1bc442ab3a",
+            "age250_height_history.json": "5e8b3bddceb8aa99313275d86a82906fdcef2939eeb4cddefd244f1edc10273a",
+            "age250_height_val.npy": "418d25587a5eaef2eacd76b3bf27eba6ae69bdba0d84a04b76cbfc43f0710bb0",
+            "age250_height_future.npy": "c734f5253fb8a5667cdad433bd651e173cc276570fd8d37ef3879b8e99710074"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:57:16+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 9,
+          "initial_age": 250,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1499,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 31.44949469999119,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10313034057617188,
+            "peak_working_set_GiB": 0.9009361267089844,
+            "free_system_memory_GiB": 8.461662292480469
+          },
+          "files": {
+            "age250_agb.txt": "86e68696f163318fb78c51e80c11247d9761d6f5da92ac34467a4ae98891b196",
+            "age250_agb_history.json": "2ac700b0059d3639e9437e31eb30fc4aa2daf8591c2c5278c77cc8f80414d61f",
+            "age250_agb_val.npy": "bd5c0695d81d0e8cec92c93a64439f0eddedef3cfeb80c5856ea1db57b0841ad",
+            "age250_agb_future.npy": "058a2a0b36e8471bba2a29cfe22d8a3247bdebe36da3a4a0f639bfb03f3969f5"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:57:43+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 10,
+          "initial_age": 300,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 988,
+          "iterations_run": 1088,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 24.056273199996212,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10054779052734375,
+            "peak_working_set_GiB": 0.9006614685058594,
+            "free_system_memory_GiB": 8.466064453125
+          },
+          "files": {
+            "age300_height.txt": "badeb0e3139ceeec18bb480f9a38bf2ae899909af1e52c264f30ec0d6a0fe602",
+            "age300_height_history.json": "1529fcd6f0e82c294ade8b14033d92c667d476b316689f9831a1c3ebc1d05fa1",
+            "age300_height_val.npy": "828d9d8f592b5a53c7d22cd1cd56505a3c3486e170e067ed025be78a0aff2a62",
+            "age300_height_future.npy": "70ee970cd948515816a4563902520f6c79ae3f033608b86ecd576d22b5eef824"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:58:16+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 10,
+          "initial_age": 300,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1432,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.607287899998482,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10239410400390625,
+            "peak_working_set_GiB": 0.9006462097167969,
+            "free_system_memory_GiB": 8.467903137207031
+          },
+          "files": {
+            "age300_agb.txt": "737814ba52a675af81a012df0811964d36b8ea1ff4367c1d004f1d4e9c1a4274",
+            "age300_agb_history.json": "6f0e1421d0f0f2a61e5e6adfebde8d018bf0a4b49e190358aaaaa8b5c03210c2",
+            "age300_agb_val.npy": "e38df203b13e3ac6aadcb6f85208a8df2497b9f98ad39eeb99581917239e7ef2",
+            "age300_agb_future.npy": "698dc722d0922ad4d320b41949d2512597ce944ca8bee045a14f593714260b1a"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:58:26+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 11,
+          "initial_age": 350,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 175,
+          "iterations_run": 275,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 9.036184199998388,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.09445571899414062,
+            "peak_working_set_GiB": 0.900482177734375,
+            "free_system_memory_GiB": 8.485553741455078
+          },
+          "files": {
+            "age350_height.txt": "ad6a3a8560484b702cf46b79a596beefc63d4c68bcf9caa2200fc4b56458cbd8",
+            "age350_height_history.json": "7e3552fda85aa8e51e8d26e2a6000c4d673e067da50284378e3696ddd2b71a66",
+            "age350_height_val.npy": "af7d85bf30735a4e8f88b399eb1aa59a8530b3cfd6da5cf77353f2249b8343a5",
+            "age350_height_future.npy": "e470e46334260a6407c4d93a51ee3cc80ec66898411baedf03ae51306325d7d5"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:58:58+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 11,
+          "initial_age": 350,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1414,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 31.118051400000695,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10262298583984375,
+            "peak_working_set_GiB": 0.9005050659179688,
+            "free_system_memory_GiB": 8.478782653808594
+          },
+          "files": {
+            "age350_agb.txt": "e40bff7b6791d98116d9d3c8d2460108b45a5c0e3ca31b92eada1bf7284cd498",
+            "age350_agb_history.json": "491c677faf9505db2ebbe9722659ddc9b888726201e4b718052bf8b1427b0840",
+            "age350_agb_val.npy": "f71773edd85e979856117a3a92e9822a0e76b6bb52319d88e23ea05bd68c2ce6",
+            "age350_agb_future.npy": "080605da3ac0829946f13defe8de73d3dd00303537cb3760f50cca1a42207eca"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:59:31+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 12,
+          "initial_age": 400,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1458,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 32.104166100005386,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10320663452148438,
+            "peak_working_set_GiB": 0.9008331298828125,
+            "free_system_memory_GiB": 8.470710754394531
+          },
+          "files": {
+            "age400_height.txt": "b937b4a1722978c22660ba331e94e53b9f43e3d2805c7f73d99f262c1edf993d",
+            "age400_height_history.json": "6e46870d49a542b337106c415a98eaf8e9de69403b7ff44e614a55c688d966fc",
+            "age400_height_val.npy": "4d833c75604a7fa2c74e49e4ddae0d9dcf21c71f860c68e719e180a4db73b409",
+            "age400_height_future.npy": "cff141ebfe84547bc663240321c7f1a420bcacee7201f280162070a8071d82b4"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T01:59:57+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 12,
+          "initial_age": 400,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 937,
+          "iterations_run": 1037,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 23.46531069999037,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.09979629516601562,
+            "peak_working_set_GiB": 0.9005470275878906,
+            "free_system_memory_GiB": 8.475784301757812
+          },
+          "files": {
+            "age400_agb.txt": "59e51711ba34965e301678c973ed0ffa174ea0932bc9e751faafe8fda05f847c",
+            "age400_agb_history.json": "26da6e0e2ad1921e26006bfd667465c9d69823acce6c3f1de7d81b9c51264644",
+            "age400_agb_val.npy": "762cb5ee2382a40a32424869a33ee9067ad6926cd7b4e93f690644bebcdb213e",
+            "age400_agb_future.npy": "664f9ad69c51849238889983a0f23ae849ac4e6b3e0607d76c812a8006fc8261"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T02:00:30+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 13,
+          "initial_age": 450,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1366,
+          "iterations_run": 1466,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 31.41040970000904,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10198593139648438,
+            "peak_working_set_GiB": 0.900604248046875,
+            "free_system_memory_GiB": 8.46457290649414
+          },
+          "files": {
+            "age450_height.txt": "e5202f12be1d3cd78c46bb9aefcc5fa03c8e65cc9b0d0bcdad2db0044b39eaf7",
+            "age450_height_history.json": "f2500ce1324d6dbe79ccee948a909e1b6e8fd0c5b6756a20569f9031ad958729",
+            "age450_height_val.npy": "6ca38e14798236655979c84ee095418f2f07e0f865235af0d358b844e5c6e8de",
+            "age450_height_future.npy": "e961713a827dfb73962a91ff726a799f9dbbdad301e621fe46d237d55912102a"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T02:01:04+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 13,
+          "initial_age": 450,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1460,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 31.127864500012947,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10277557373046875,
+            "peak_working_set_GiB": 0.9005546569824219,
+            "free_system_memory_GiB": 8.463371276855469
+          },
+          "files": {
+            "age450_agb.txt": "bc18175050169fac521c834745acb05b6673ea7adb68094b2299209711df3ed0",
+            "age450_agb_history.json": "d02f6ceae66592a779491620af9aa5193e726b5a6f6635419066ba53a158d16b",
+            "age450_agb_val.npy": "d23759ea591a5d0a1dbde71ec8bf95678f5377c851aab6ed925aaadefa00a712",
+            "age450_agb_future.npy": "94aae0da042ef85db20d22125add2c5acf6d2c33f6ad3089c05ccfbb87649fb6"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T02:01:12+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "height",
+          "age_index": 14,
+          "initial_age": 500,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 75,
+          "iterations_run": 175,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 6.85733369999798,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.09703445434570312,
+            "peak_working_set_GiB": 0.8939132690429688,
+            "free_system_memory_GiB": 8.471000671386719
+          },
+          "files": {
+            "age500_height.txt": "4b7823909cd9f343ef962617a3bfc84b769ed018024d6dbf164ef0a8e428ddb5",
+            "age500_height_history.json": "d1203257d8079fac91b9339e609084a02701d646a112fb55ddda703803027c09",
+            "age500_height_val.npy": "bf41384d5abd93049d55dbc7f066bd63b5b6f11c22d62c65a3521b17e16d9f12",
+            "age500_height_future.npy": "d4bffc218136a324c2db1b4ad87e0d7466a84b5aeea41e7133ca6659f6ebca85"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        },
+        {
+          "finished_at": "2026-10-30T02:01:43+08:00",
+          "scheme": "F3",
+          "seed": 20261026,
+          "target": "agb",
+          "age_index": 14,
+          "initial_age": 500,
+          "train_sites": 52814,
+          "training_rows": 52814,
+          "feature_count": 549,
+          "forecast_years": 40,
+          "best_iteration": 1496,
+          "iterations_run": 1500,
+          "params": {
+            "objective": "regression_l2",
+            "metric": "l2",
+            "learning_rate": 0.05,
+            "num_leaves": 63,
+            "min_data_in_leaf": 50,
+            "max_bin": 127,
+            "feature_fraction": 1.0,
+            "bagging_fraction": 0.9,
+            "bagging_freq": 1,
+            "lambda_l2": 1.0,
+            "num_threads": 4,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "seed": 20261026
+          },
+          "largest_sequence_read": 4096,
+          "label": "scaled year40 minus scaled own initial",
+          "seconds": 30.181180599989602,
+          "serialized_model_prediction_exact": true,
+          "resources": {
+            "working_set_GiB": 0.10228347778320312,
+            "peak_working_set_GiB": 0.8937339782714844,
+            "free_system_memory_GiB": 8.45806884765625
+          },
+          "files": {
+            "age500_agb.txt": "95ec12cbe00a0bed367f1728e383a6d8346bee1ef6314dfccf076a0ee6b146b7",
+            "age500_agb_history.json": "3e4d9c1b875c50105df1f309ecb876e7f16642eb1e78ba86316f18aa8651391f",
+            "age500_agb_val.npy": "0530e51476ce64375c1bdcb60a29a57631aa778aa71e4ef3be4b252f46a25912",
+            "age500_agb_future.npy": "77443938735fb5a17c34df59cd547e2f808bb8d34e47fc1fd43d008e042738f4"
+          },
+          "historical_metrics_not_used_to_select_iterations": true
+        }
+      ],
+      "historical_previously_inspected_not_new_blind_test": true,
+      "future_distribution_is_not_accuracy": true
+    }
+  },
+  "comparison": {
+    "val": {
+      "original0088_ensemble": {
+        "raw": {
+          "rows": 5070,
+          "score": 0.005432391826995042,
+          "height_mse": 0.007037774220748295,
+          "agb_mse": 0.0038270094332417894,
+          "by_age": {
+            "1": 0.001504078597747275,
+            "10": 0.0014023426539869963,
+            "20": 0.0017640770815660362,
+            "30": 0.0027188192220913934,
+            "50": 0.005560905398114225,
+            "70": 0.0033241444492734086,
+            "100": 0.004141532456686959,
+            "150": 0.005650893164005359,
+            "200": 0.005606715025888401,
+            "250": 0.006701231948347365,
+            "300": 0.006890641147427587,
+            "350": 0.010227770824841581,
+            "400": 0.008996655584928827,
+            "450": 0.008685806711219884,
+            "500": 0.008310263138800749
+          }
+        },
+        "nonnegative": {
+          "rows": 5070,
+          "score": 0.005432391826995042,
+          "height_mse": 0.007037774220748295,
+          "agb_mse": 0.0038270094332417894,
+          "by_age": {
+            "1": 0.001504078597747275,
+            "10": 0.0014023426539869963,
+            "20": 0.0017640770815660362,
+            "30": 0.0027188192220913934,
+            "50": 0.005560905398114225,
+            "70": 0.0033241444492734086,
+            "100": 0.004141532456686959,
+            "150": 0.005650893164005359,
+            "200": 0.005606715025888401,
+            "250": 0.006701231948347365,
+            "300": 0.006890641147427587,
+            "350": 0.010227770824841581,
+            "400": 0.008996655584928827,
+            "450": 0.008685806711219884,
+            "500": 0.008310263138800749
+          }
+        },
+        "rmse_physical": [
+          0.9149578292955871,
+          0.2100657476475875
+        ],
+        "raw_negative_fraction": [
+          0.0,
+          0.0
+        ],
+        "zero_fraction": [
+          0.004339250493096647,
+          0.0067061143984220905
+        ]
+      },
+      "new_LGB_mean": {
+        "raw": {
+          "rows": 5070,
+          "score": 0.008527937881383577,
+          "height_mse": 0.00940756615366327,
+          "agb_mse": 0.007648309609103882,
+          "by_age": {
+            "1": 0.0016523707251563623,
+            "10": 0.001764629978908771,
+            "20": 0.0019756691656904564,
+            "30": 0.00315559828797119,
+            "50": 0.007740131140318943,
+            "70": 0.005597390667206744,
+            "100": 0.00532243945653251,
+            "150": 0.008300228128975554,
+            "200": 0.01165090190747132,
+            "250": 0.009740630033414138,
+            "300": 0.011750249143867393,
+            "350": 0.016281923324611418,
+            "400": 0.013881121764814177,
+            "450": 0.0132279906133005,
+            "500": 0.015877793882514906
+          }
+        },
+        "nonnegative": {
+          "rows": 5070,
+          "score": 0.008527937881383577,
+          "height_mse": 0.00940756615366327,
+          "agb_mse": 0.007648309609103882,
+          "by_age": {
+            "1": 0.0016523707251563623,
+            "10": 0.001764629978908771,
+            "20": 0.0019756691656904564,
+            "30": 0.00315559828797119,
+            "50": 0.007740131140318943,
+            "70": 0.005597390667206744,
+            "100": 0.00532243945653251,
+            "150": 0.008300228128975554,
+            "200": 0.01165090190747132,
+            "250": 0.009740630033414138,
+            "300": 0.011750249143867393,
+            "350": 0.016281923324611418,
+            "400": 0.013881121764814177,
+            "450": 0.0132279906133005,
+            "500": 0.015877793882514906
+          }
+        },
+        "rmse_physical": [
+          1.0578450377876145,
+          0.29696701104752826
+        ],
+        "raw_negative_fraction": [
+          0.0,
+          0.0
+        ],
+        "zero_fraction": [
+          0.05936883629191322,
+          0.0863905325443787
+        ]
+      },
+      "diagnostic_half_new_LGB_half_old_GRU": {
+        "raw": {
+          "rows": 5070,
+          "score": 0.00526618759143038,
+          "height_mse": 0.00647670922288195,
+          "agb_mse": 0.00405566595997881,
+          "by_age": {
+            "1": 0.0012408703978337213,
+            "10": 0.0012636038851600627,
+            "20": 0.001445473300541228,
+            "30": 0.0023779192360957853,
+            "50": 0.0057758282118517195,
+            "70": 0.0027477714116468078,
+            "100": 0.0036011989133647396,
+            "150": 0.0047852289940025165,
+            "200": 0.006296764360721404,
+            "250": 0.006069170464559834,
+            "300": 0.0062636616975470915,
+            "350": 0.010389857349506617,
+            "400": 0.008852794315188586,
+            "450": 0.00854933886461119,
+            "500": 0.009333332468825072
+          }
+        },
+        "nonnegative": {
+          "rows": 5070,
+          "score": 0.00526618759143038,
+          "height_mse": 0.00647670922288195,
+          "agb_mse": 0.00405566595997881,
+          "by_age": {
+            "1": 0.0012408703978337213,
+            "10": 0.0012636038851600627,
+            "20": 0.001445473300541228,
+            "30": 0.0023779192360957853,
+            "50": 0.0057758282118517195,
+            "70": 0.0027477714116468078,
+            "100": 0.0036011989133647396,
+            "150": 0.0047852289940025165,
+            "200": 0.006296764360721404,
+            "250": 0.006069170464559834,
+            "300": 0.0062636616975470915,
+            "350": 0.010389857349506617,
+            "400": 0.008852794315188586,
+            "450": 0.00854933886461119,
+            "500": 0.009333332468825072
+          }
+        },
+        "rmse_physical": [
+          0.8777293331669712,
+          0.21625022429608082
+        ],
+        "raw_negative_fraction": [
+          0.0,
+          0.0
+        ],
+        "zero_fraction": [
+          0.009861932938856016,
+          0.013609467455621301
+        ]
+      },
+      "ensemble_model_count_matched": false
+    },
+    "holdout": {
+      "original0088_ensemble": {
+        "raw": {
+          "rows": 15000,
+          "score": 0.009790766928542798,
+          "height_mse": 0.011581268521767463,
+          "agb_mse": 0.008000265335318134,
+          "by_age": {
+            "1": 0.003061725759487925,
+            "10": 0.004472177195612628,
+            "20": 0.005882795319342525,
+            "30": 0.008261249148879829,
+            "50": 0.009277588549159792,
+            "70": 0.009782685399383194,
+            "100": 0.009477122193599126,
+            "150": 0.011278342698504102,
+            "200": 0.010501781169397702,
+            "250": 0.010595599548553188,
+            "300": 0.011272268602013238,
+            "350": 0.01211412502926876,
+            "400": 0.014565989599653927,
+            "450": 0.012920780961318285,
+            "500": 0.01339727275396951
+          }
+        },
+        "nonnegative": {
+          "rows": 15000,
+          "score": 0.009790766928542798,
+          "height_mse": 0.011581268521767463,
+          "agb_mse": 0.008000265335318134,
+          "by_age": {
+            "1": 0.003061725759487925,
+            "10": 0.004472177195612628,
+            "20": 0.005882795319342525,
+            "30": 0.008261249148879829,
+            "50": 0.009277588549159792,
+            "70": 0.009782685399383194,
+            "100": 0.009477122193599126,
+            "150": 0.011278342698504102,
+            "200": 0.010501781169397702,
+            "250": 0.010595599548553188,
+            "300": 0.011272268602013238,
+            "350": 0.01211412502926876,
+            "400": 0.014565989599653927,
+            "450": 0.012920780961318285,
+            "500": 0.01339727275396951
+          }
+        },
+        "rmse_physical": [
+          1.173711820272667,
+          0.30372299461831953
+        ],
+        "raw_negative_fraction": [
+          0.0,
+          0.0
+        ],
+        "zero_fraction": [
+          0.008533333333333334,
+          0.0134
+        ]
+      },
+      "new_LGB_mean": {
+        "raw": {
+          "rows": 15000,
+          "score": 0.014364086302022492,
+          "height_mse": 0.015602567574771999,
+          "agb_mse": 0.013125605029272985,
+          "by_age": {
+            "1": 0.004011856615590895,
+            "10": 0.004761157032327736,
+            "20": 0.006645196630353946,
+            "30": 0.009478981275235504,
+            "50": 0.012603885680907048,
+            "70": 0.011995201204121434,
+            "100": 0.013368777124058229,
+            "150": 0.017396497960220764,
+            "200": 0.016313992422771324,
+            "250": 0.01769761455260775,
+            "300": 0.017783060374650134,
+            "350": 0.021053304266282092,
+            "400": 0.020716228815342633,
+            "450": 0.01973633516354512,
+            "500": 0.021899205412327257
+          }
+        },
+        "nonnegative": {
+          "rows": 15000,
+          "score": 0.014364086302022492,
+          "height_mse": 0.015602567574771999,
+          "agb_mse": 0.013125605029272985,
+          "by_age": {
+            "1": 0.004011856615590895,
+            "10": 0.004761157032327736,
+            "20": 0.006645196630353946,
+            "30": 0.009478981275235504,
+            "50": 0.012603885680907048,
+            "70": 0.011995201204121434,
+            "100": 0.013368777124058229,
+            "150": 0.017396497960220764,
+            "200": 0.016313992422771324,
+            "250": 0.01769761455260775,
+            "300": 0.017783060374650134,
+            "350": 0.021053304266282092,
+            "400": 0.020716228815342633,
+            "450": 0.01973633516354512,
+            "500": 0.021899205412327257
+          }
+        },
+        "rmse_physical": [
+          1.362327266001532,
+          0.3890318366336772
+        ],
+        "raw_negative_fraction": [
+          0.0,
+          0.0
+        ],
+        "zero_fraction": [
+          0.06386666666666667,
+          0.09673333333333334
+        ]
+      },
+      "diagnostic_half_new_LGB_half_old_GRU": {
+        "raw": {
+          "rows": 15000,
+          "score": 0.0095303664355124,
+          "height_mse": 0.011541481292487218,
+          "agb_mse": 0.0075192515785375835,
+          "by_age": {
+            "1": 0.0025419980293306813,
+            "10": 0.003746735046129859,
+            "20": 0.0054400155969304845,
+            "30": 0.007610032775639367,
+            "50": 0.008884840729952872,
+            "70": 0.009022893191264932,
+            "100": 0.008938292389799906,
+            "150": 0.010945859526284294,
+            "200": 0.010204474584714617,
+            "250": 0.01061324154922855,
+            "300": 0.011491900646448266,
+            "350": 0.012744382169176472,
+            "400": 0.014386772527569727,
+            "450": 0.012600321715532737,
+            "500": 0.013783736054684546
+          }
+        },
+        "nonnegative": {
+          "rows": 15000,
+          "score": 0.0095303664355124,
+          "height_mse": 0.011541481292487218,
+          "agb_mse": 0.0075192515785375835,
+          "by_age": {
+            "1": 0.0025419980293306813,
+            "10": 0.003746735046129859,
+            "20": 0.0054400155969304845,
+            "30": 0.007610032775639367,
+            "50": 0.008884840729952872,
+            "70": 0.009022893191264932,
+            "100": 0.008938292389799906,
+            "150": 0.010945859526284294,
+            "200": 0.010204474584714617,
+            "250": 0.01061324154922855,
+            "300": 0.011491900646448266,
+            "350": 0.012744382169176472,
+            "400": 0.014386772527569727,
+            "450": 0.012600321715532737,
+            "500": 0.013783736054684546
+          }
+        },
+        "rmse_physical": [
+          1.1716939532998487,
+          0.29445083185841453
+        ],
+        "raw_negative_fraction": [
+          0.0,
+          0.0
+        ],
+        "zero_fraction": [
+          0.015133333333333334,
+          0.024466666666666668
+        ]
+      },
+      "ensemble_model_count_matched": false
+    }
+  },
+  "completed_regressors": 34,
+  "expected_regressors": 34,
+  "original0088_future_reconstruction_exact": true,
+  "candidates": [
+    {
+      "filename": "CarbonGlobe_V32_F3_single_seed26_CG52814_R2initial_nonnegative.csv",
+      "sha256": "0fd6420b5c0b2d502e0ab73edb47d6dd3403758cdd7d2bbd2737d6d56401a21d",
+      "rows": 185130,
+      "column_order_and_sample_ids_verified": true,
+      "unique_ids": 185130,
+      "finite_nonnegative": true,
+      "parsed_numeric_values_exact": true,
+      "already_scaled_no_second_division": true,
+      "target_scales": [
+        10.90645,
+        3.39567
+      ],
+      "public_score": null,
+      "uploaded": false,
+      "purpose": "新方案独立表现；先与同种子旧LightGBM对照",
+      "model_provenance": {
+        "age001_height.txt": "9259c63a5aa66a77f7cb28d979cb1cb71a05b8656b833b196f244aa9a1198fae",
+        "age001_agb.txt": "b947216e1706b65005d55f8a09f002f3b5d78e30906530232ff2987dcc4733b2",
+        "age010_height.txt": "86b3f3d12530d7e3ed5b4204000857bd977b4c7a547198fe698a60d33c8b2233",
+        "age010_agb.txt": "ab10c6b15fff6c38f0d78a14c5696b911b26ddc6855a605bafe59b042ea77e42",
+        "age020_height.txt": "9658dd2156e17ab4b0d6fe17f0e82afdbbba3e935a8aecc4b8ab744d7c5f3635",
+        "age020_agb.txt": "65b11d03c2aa79729921259949dbc9b41cb0ecc720efdbe0b763f07de2d0b49b",
+        "age030_height.txt": "add17d7b9bb63d1a14a295f6f8e735045d1daf2f87c67d6756ca4bbbfacee232",
+        "age030_agb.txt": "723819ad72488ee336e92d5f3c4642815f84f80f605b885b314d08bcfa39a9df",
+        "age050_height.txt": "f4535587723fbc4bc507bfea0494e028ac86394e6af8575a87b5d146acc1037e",
+        "age050_agb.txt": "0102f301c503efad0d67fc90d125b530697064457ad531e2ec475afaa36ef69b",
+        "age070_height.txt": "7a02ba177907b260360393575a35785bce766ed2e2c1556ee0ee7fb927432147",
+        "age070_agb.txt": "40cfc02a1839282dba5bc9953849f3dc9b148316674d25e9df6751f25ba59e58",
+        "age100_height.txt": "bcae71c7555f9caae552195a19197072e37108f5b2fa1d7f76c4e40925b474b3",
+        "age100_agb.txt": "d53d92b1cb1146cbd233bfb588c759d919a75b6b03b9523bb73b9a16ec1b68dd",
+        "age150_height.txt": "66c2f6aa4abf0fb1025c26ce649f5768c733322781dc73b529f17359a3a679c8",
+        "age150_agb.txt": "f5299a44adfd32c5c6afb6e71efdca564f7123804af3d477f954d7fa646091ef",
+        "age200_height.txt": "2fa79a741a306e9a9380018bb66742713a876e87579013fe6f01758bfd55e35b",
+        "age200_agb.txt": "a8ac651499388360e3c88a7055fdd78b839922fbbd60bc9f78596500c59ef953",
+        "age250_height.txt": "5e785c6d52b247a0bffb84e76a3d6b5f243a5146e0ca637be39bfc1bc442ab3a",
+        "age250_agb.txt": "86e68696f163318fb78c51e80c11247d9761d6f5da92ac34467a4ae98891b196",
+        "age300_height.txt": "badeb0e3139ceeec18bb480f9a38bf2ae899909af1e52c264f30ec0d6a0fe602",
+        "age300_agb.txt": "737814ba52a675af81a012df0811964d36b8ea1ff4367c1d004f1d4e9c1a4274",
+        "age350_height.txt": "ad6a3a8560484b702cf46b79a596beefc63d4c68bcf9caa2200fc4b56458cbd8",
+        "age350_agb.txt": "e40bff7b6791d98116d9d3c8d2460108b45a5c0e3ca31b92eada1bf7284cd498",
+        "age400_height.txt": "b937b4a1722978c22660ba331e94e53b9f43e3d2805c7f73d99f262c1edf993d",
+        "age400_agb.txt": "59e51711ba34965e301678c973ed0ffa174ea0932bc9e751faafe8fda05f847c",
+        "age450_height.txt": "e5202f12be1d3cd78c46bb9aefcc5fa03c8e65cc9b0d0bcdad2db0044b39eaf7",
+        "age450_agb.txt": "bc18175050169fac521c834745acb05b6673ea7adb68094b2299209711df3ed0",
+        "age500_height.txt": "4b7823909cd9f343ef962617a3bfc84b769ed018024d6dbf164ef0a8e428ddb5",
+        "age500_agb.txt": "95ec12cbe00a0bed367f1728e383a6d8346bee1ef6314dfccf076a0ee6b146b7"
+      },
+      "source_old_full_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_011929_15age_profile_full_archive",
+      "source_best_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\ProfileFamilyMean_n3_public0088_20261028",
+      "test_initial_transform_officially_confirmed": false
+    },
+    {
+      "filename": "CarbonGlobe_V32_F0_old_single_seed26_CG52814_R2initial_nonnegative.csv",
+      "sha256": "c295fe671dd0abe705380a7f8f12cf97c0b7f755b465b57ea585431a4b7c116d",
+      "rows": 185130,
+      "column_order_and_sample_ids_verified": true,
+      "unique_ids": 185130,
+      "finite_nonnegative": true,
+      "parsed_numeric_values_exact": true,
+      "already_scaled_no_second_division": true,
+      "target_scales": [
+        10.90645,
+        3.39567
+      ],
+      "public_score": null,
+      "uploaded": false,
+      "purpose": "旧同种子LightGBM独立对照，区别于0.106的旧三次平均",
+      "model_provenance": {
+        "height": "914a1d4b80c6ec8ec02ce1b92f77bfcb445387ee3fb3033089cda6008661a063",
+        "agb": "05e58d50a313f7201e3adb39eda0c9ff8a005750173bcf1432fea5d88b042189"
+      },
+      "source_old_full_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_011929_15age_profile_full_archive",
+      "source_best_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\ProfileFamilyMean_n3_public0088_20261028",
+      "test_initial_transform_officially_confirmed": false
+    }
+  ],
+  "preservation": {
+    "checked_at": "2026-10-30T02:02:00+08:00",
+    "original_metadata_unchanged": true,
+    "frozen_manifests_unchanged": true,
+    "source_snapshot_verified": true,
+    "all_preverified_hashes_rechecked": true
+  },
+  "public_scores_unknown": true,
+  "uploaded": false,
+  "quota": {
+    "status": "must_confirm_on_Kaggle_before_manual_upload",
+    "automatic_submission": false
+  },
+  "figures_created": 0,
+  "attention_network_or_stacking_trained": false
+}

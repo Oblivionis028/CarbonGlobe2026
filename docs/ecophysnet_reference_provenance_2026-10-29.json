@@ -1,0 +1,19 @@
+{
+  "read_at": "2026-10-29T19:31:13+08:00",
+  "source_url": "https://www.kaggle.com/code/robinamirbahar/ecophysnet-physics-guided-carbon-cycle-emulator",
+  "executed_notebook": false,
+  "downloaded_competition_data": false,
+  "modified_original_data": false,
+  "uploaded": false,
+  "read_success": true,
+  "files": {
+    "ecophysnet-physics-guided-carbon-cycle-emulator.ipynb": {
+      "bytes": 45463,
+      "sha256": "4ef3af4c3ee5a85b821f00d7a31277df031655884bb9dcce99d4fe7a19cbf8b9"
+    },
+    "kernel-metadata.json": {
+      "bytes": 783,
+      "sha256": "d87a97556f04d712c1022bb1c5f4adb4205fdbed858ea158aca7b0bf6f4ccb04"
+    }
+  }
+}

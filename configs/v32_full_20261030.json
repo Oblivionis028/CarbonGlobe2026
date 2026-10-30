@@ -1,0 +1,49 @@
+{
+  "project": "D:\\KAGGLE\\CarbonGlobe2026",
+  "data_dir": "D:\\KAGGLE\\CarbonGlobe2026\\data\\carbonglobe",
+  "test_dir": "D:\\KAGGLE\\CarbonGlobe2026\\data\\competition\\public",
+  "artifact_dir": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts",
+  "cache": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\cache\\cg_expanded_31ca48c962b56939",
+  "reference_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\ProfileFamilyMean_n3_public0088_20261028",
+  "run_id": "20261030_012700",
+  "output": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\V32_全量训练_20261030_012700",
+  "old_full_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\20261028_011929_15age_profile_full_archive",
+  "training": {
+    "library": "existing LightGBM CPU runtime",
+    "params": {
+      "objective": "regression_l2",
+      "metric": "l2",
+      "learning_rate": 0.05,
+      "num_leaves": 63,
+      "min_data_in_leaf": 50,
+      "max_bin": 127,
+      "feature_fraction": 1.0,
+      "bagging_fraction": 0.9,
+      "bagging_freq": 1,
+      "lambda_l2": 1.0,
+      "num_threads": 4,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true,
+      "seed": 20261026
+    },
+    "seed": 20261026,
+    "maximum_rounds": 1500,
+    "early_stopping_rounds": 100,
+    "evaluation": "existing same scaled target MSE, followed by identical final floor for comparisons",
+    "per_age_same_seed_and_parameters": true,
+    "one_regressor_active_at_a_time": true,
+    "frozen_control_reload_prediction_check_before_training": true,
+    "extra_rounds_or_climate_changes_not_searched_in_core_runs": true
+  },
+  "protocol_name": "V3.2_full_initial_state_and_age_reference_v1",
+  "execute_all_three_core_experiments": true,
+  "conditional_replication": true,
+  "target_scales": [
+    10.90645,
+    3.39567
+  ],
+  "empirical_R2_officially_confirmed": false,
+  "agent_submission": false,
+  "ablation_figures": false
+}

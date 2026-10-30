@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-10-30T13:33:00+08:00",
+  "benchmark": {
+    "preserved_at": "2026-10-30T13:33:00+08:00",
+    "key": "V33_F4height_keep_original0088AGB",
+    "filename": "CarbonGlobe_V33_F4height_keep0088AGB_CG52814_R2initial_nonnegative.csv",
+    "public_score": 0.085,
+    "public_score_api_raw": "0.085",
+    "previous_confirmed_public_score": 0.088,
+    "relative_reduction_using_displayed_scores": 0.03409090909090895,
+    "score_precision_api_words": 3,
+    "submission_reference": 57793908,
+    "official_checked_at": "2026-10-30T13:29:04+08:00",
+    "submission_by": "user",
+    "uploaded_by_agent": false,
+    "final_selection_changed": false,
+    "prediction_groups": 6,
+    "weight_files": 9,
+    "train_sites": 52814,
+    "validation_sites": 338,
+    "historical_check_sites": 1000,
+    "label_horizon_years": 40,
+    "ages": 15,
+    "initial_R2_officially_confirmed": false,
+    "formula": ".5*mean3(max(each targetwiseLGB raw scaled,0),float64)+.5*mean3(max(each originalGRU raw scaled,0),float64)",
+    "tree_target_inputs": {
+      "height": "F4:416base+30profile+28reference=474",
+      "agb": "F0:416base+30profile=446"
+    },
+    "GRU_context": "original30known heightandAGB profile, frozen monthly128 annual256 model",
+    "AGB_equal_original0088_all185130rows": true,
+    "six_group_scored_CSV_reconstruction_exact": true,
+    "CSV_sha256": "68433c90254fa0e8e663f6cacd57df676adffa97415086d27c86a604f8707959",
+    "source_primary_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_targetwise_age_attention_20261030_104945",
+    "previous_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\ProfileFamilyMean_n3_public0088_20261028",
+    "age_attention_control_public_score": 0.12,
+    "age_attention_control_weights": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_targetwise_age_attention_20261030_104945\\neural\\best.pt",
+    "private_score": null,
+    "remote_submitted_file_bytes_independently_verified": false
+  },
+  "new_best_archive": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_height_only_public0085_20261030_133258",
+  "age_attention_submission": {
+    "filename": "CarbonGlobe_V33_age_attention_seed26_CG52814_R2initial_nonnegative.csv",
+    "public_score_api_raw": "0.120",
+    "status_api": "SubmissionStatus.COMPLETE",
+    "submission_reference": 57793894,
+    "date_api": "2026-10-30 05:22:33.120000"
+  },
+  "quota": {
+    "num_today": 2,
+    "num_total": 23,
+    "num_allowed_now": 3,
+    "limited_by_total": false
+  },
+  "all_previous_versions_preserved": true,
+  "new_training_started": false,
+  "uploaded_by_agent": false
+}

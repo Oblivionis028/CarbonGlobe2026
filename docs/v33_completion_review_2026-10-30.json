@@ -1,0 +1,48 @@
+{
+  "verified_at": "2026-10-30T11:53:49+08:00",
+  "primary_finished_at": "2026-10-30T11:39:31+08:00",
+  "status": "complete",
+  "new_tree_regressors": 6,
+  "new_attention_models": 1,
+  "attention_all_epochs_full_data": true,
+  "all_final_sources_preserved": {
+    "checked_at": "2026-10-30T11:39:26+08:00",
+    "original_metadata_unchanged": true,
+    "frozen_manifests_unchanged": true,
+    "source_snapshot_verified": true,
+    "all_preverified_hashes_rechecked": true,
+    "v32_frozen_reference_verified": true
+  },
+  "archives_rehashed": {
+    "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_targetwise_age_attention_20261030_104945": 163,
+    "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_height_only_addon_20261030_114658": 5
+  },
+  "original_full_F4_repeat_gate_passed": false,
+  "height_only_new_configuration_passed": true,
+  "public_scores_unknown": true,
+  "manual_candidate_paths": {
+    "C1": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_height_only_addon_20261030_114658\\CarbonGlobe_V33_F4height_keep0088AGB_CG52814_R2initial_nonnegative.csv",
+    "C2": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_targetwise_age_attention_20261030_104945\\提交候选\\CarbonGlobe_V33_age_attention_seed26_CG52814_R2initial_nonnegative.csv",
+    "C3_optional": "D:\\KAGGLE\\CarbonGlobe2026\\artifacts\\releases\\V33_targetwise_age_attention_20261030_104945\\提交候选\\CarbonGlobe_V33_targetwise_LGB_n3_CG52814_R2initial_nonnegative.csv"
+  },
+  "recommended_submissions": 2,
+  "optional_diagnostic_submissions": 1,
+  "C1_validation_reduction_vs_original0088": 0.07182788852198685,
+  "C1_historical_reduction_vs_original0088": 0.010789474016385081,
+  "quota_snapshot": {
+    "checked_at": "2026-10-30T11:52:57+08:00",
+    "competition": "ieee-bigdata-cup-2026-ai-emulation-challenge",
+    "method": "official Kaggle SDK competition_get_submission_limits; read only",
+    "uploaded": false,
+    "note": "Quota is a snapshot; confirm again immediately before manual upload.",
+    "read_success": true,
+    "num_today": 0,
+    "num_total": 21,
+    "num_allowed_now": 5,
+    "limited_by_total": false
+  },
+  "all_CSV_rows": 185130,
+  "uploaded": false,
+  "learned_stacking_trained": false,
+  "figures_created": 0
+}

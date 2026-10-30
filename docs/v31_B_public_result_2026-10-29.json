@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-10-29T19:16:22+08:00",
+  "submission_description": "V31_B_varied_replace1",
+  "reported_public_score": 0.088,
+  "previous_best_reported_public_score": 0.088,
+  "result_interpretation": "tie_at_user_reported_precision; no demonstrated public-score improvement",
+  "score_source": "user_text_feedback",
+  "official_API_reverified": false,
+  "exact_unrounded_score_available": false,
+  "submission_timestamp_not_provided": true,
+  "local_candidate": {
+    "path": "D:\\Codex program\\2026-10-24\\ieee-big-data-cup-2026-carbonglobe-2\\outputs\\V31_全量训练_20261029\\提交候选\\CarbonGlobe_V31_B_varied_replace1_CG52814_R2initial_nonnegative.csv",
+    "sha256": "e50a4019d3029883565d987027a35005c28665fc6a3ab23b41ad4a3ca0704e9a",
+    "rows": 185130,
+    "columns_and_ID_order_checked": true,
+    "finite_nonnegative": true,
+    "parsed_values_exact": true,
+    "scaled_once": true,
+    "public_score": null,
+    "only_replaces_GRU_seed20261026": true
+  },
+  "actual_uploaded_file_independently_verified": false,
+  "matching_basis": "user-reported submission description matches the recommended local candidate",
+  "candidate_replaces_one_of_six_equal_weight_groups": true,
+  "new_member_final_weight": 0.16666666666666666,
+  "future_prediction_change": {
+    "ssp126": {
+      "replaced_member_mean_absolute_change_physical": [
+        0.5996039028041341,
+        0.18170879708304952
+      ],
+      "ensemble_mean_absolute_change_physical": [
+        0.09993398380068803,
+        0.030284799513841606
+      ],
+      "ensemble_RMS_change_scaled": [
+        0.02026706257950043,
+        0.018554279769851967
+      ],
+      "rows_with_any_prediction_change": 91725,
+      "future_accuracy_inferred": false
+    },
+    "ssp585": {
+      "replaced_member_mean_absolute_change_physical": [
+        0.5470428444466198,
+        0.1760760256131849
+      ],
+      "ensemble_mean_absolute_change_physical": [
+        0.09117380740777278,
+        0.029346004268864592
+      ],
+      "ensemble_RMS_change_scaled": [
+        0.019540331416852463,
+        0.01727766394482111
+      ],
+      "rows_with_any_prediction_change": 91267,
+      "future_accuracy_inferred": false
+    }
+  },
+  "validation_relative_MSE_change_vs_old_ensemble": 0.004820884755155186,
+  "historical_relative_MSE_change_vs_old_ensemble": -0.008518998697368052,
+  "remaining_A_score_reported": false,
+  "original_best_retained": true,
+  "sealed_training_archive_modified": false,
+  "additional_training_started": false,
+  "ablation_figures_created": false,
+  "uploaded_by_agent": false
+}
