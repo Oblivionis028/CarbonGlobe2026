@@ -1,0 +1,260 @@
+{
+  "snapshot_date": "2026-11-02",
+  "lower_is_better": true,
+  "metric": "MSE of two pre-scaled targets",
+  "contains_only_actual_scored_submissions": true,
+  "entries": [
+    {
+      "matrix_index": 0,
+      "filename": "CarbonGlobe_NCW5_AGB_noCO2_seed26_CG52814_R2initial_nonnegative.csv",
+      "reference": 57859092,
+      "public_score": 0.084,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 1,
+      "filename": "CarbonGlobe_NC1_AGB_noCO2_seed26_keep0085height_CG52814_R2initial_nonnegative.csv",
+      "reference": 57857279,
+      "public_score": 0.084,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 2,
+      "filename": "CarbonGlobe_G1_oldAGBtree_newGRU3_keep0085height_CG52814_R2initial_nonnegative.csv",
+      "reference": 57827509,
+      "public_score": 0.085,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 3,
+      "filename": "CarbonGlobe_V34_T1_new_AGBtree_keep_old_GRU_CG52814_R2initial_nonnegative.csv",
+      "reference": 57823545,
+      "public_score": 0.087,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 4,
+      "filename": "CarbonGlobe_V34_AB_fixed_CG52814_R2initial_nonnegative.csv",
+      "reference": 57823149,
+      "public_score": 0.094,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 5,
+      "filename": "CarbonGlobe_V34_A_single_CG52814_R2initial_nonnegative.csv",
+      "reference": 57823141,
+      "public_score": 0.119,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 6,
+      "filename": "CarbonGlobe_V34_B_full_CG52814_R2initial_nonnegative.csv",
+      "reference": 57823138,
+      "public_score": 0.086,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 7,
+      "filename": "CarbonGlobe_V33_F4height_keep0088AGB_CG52814_R2initial_nonnegative.csv",
+      "reference": 57793908,
+      "public_score": 0.085,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 8,
+      "filename": "CarbonGlobe_V33_age_attention_seed26_CG52814_R2initial_nonnegative.csv",
+      "reference": 57793894,
+      "public_score": 0.12,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 9,
+      "filename": "CarbonGlobe_V31_A_fixed_replace1_CG52814_R2initial_nonnegative.csv",
+      "reference": 57769200,
+      "public_score": 0.088,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 10,
+      "filename": "CarbonGlobe_V31_B_varied_replace1_CG52814_R2initial_nonnegative.csv",
+      "reference": 57768939,
+      "public_score": 0.088,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 11,
+      "filename": "CarbonGlobe_TF_profile_n1_CG52814_R2initial_nonnegative.csv",
+      "reference": 57756847,
+      "public_score": 0.124,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 12,
+      "filename": "CarbonGlobe_U1_S2_inverse7_CG52814_nonnegative.csv",
+      "reference": 57756843,
+      "public_score": 0.156,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 13,
+      "filename": "CarbonGlobe_U2_C3_inverse7_n3_CG52814_nonnegative.csv",
+      "reference": 57756839,
+      "public_score": 0.131,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 14,
+      "filename": "CarbonGlobe_TF_profile_n1_best0088_equal_CG52814_R2initial_nonnegative.csv",
+      "reference": 57732815,
+      "public_score": 0.096,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 15,
+      "filename": "CarbonGlobe_profile_family_mean_n3_CG52814_R2initial_nonnegative.csv",
+      "reference": 57723320,
+      "public_score": 0.088,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 16,
+      "filename": "CarbonGlobe_LGB_profile_n3_CG52814_R2initial_nonnegative.csv",
+      "reference": 57723312,
+      "public_score": 0.106,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 17,
+      "filename": "CarbonGlobe_GRU_profile_n3_CG52814_R2initial_nonnegative.csv",
+      "reference": 57723309,
+      "public_score": 0.117,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 18,
+      "filename": "CarbonGlobe_GRU_control_n3_CG52814_R2initial_nonnegative.csv",
+      "reference": 57723300,
+      "public_score": 0.131,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 19,
+      "filename": "CarbonGlobe_R2_C2_y0_inverse_7vars_CG52814_nonnegative.csv",
+      "reference": 57704586,
+      "public_score": 0.128,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 20,
+      "filename": "CarbonGlobe_R1_C2_y0_inverse_HA_CG52814_nonnegative.csv",
+      "reference": 57704583,
+      "public_score": 0.131,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 21,
+      "filename": "CarbonGlobe_C3_V2_noanchor3_CG52814_nonnegative.csv",
+      "reference": 57703095,
+      "public_score": 0.175,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 22,
+      "filename": "CarbonGlobe_C2_V2_anchor3_CG52814_nonnegative.csv",
+      "reference": 57703085,
+      "public_score": 0.165,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 23,
+      "filename": "CarbonGlobe_C1_V2_equal6_CG52814_nonnegative.csv",
+      "reference": 57703082,
+      "public_score": 0.168,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 24,
+      "filename": "CarbonGlobe_S5_family_mean_CG52814_nonnegative.csv",
+      "reference": 57664228,
+      "public_score": 0.184,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 25,
+      "filename": "CarbonGlobe_S4_V2_mean_CG52814_nonnegative.csv",
+      "reference": 57664218,
+      "public_score": 0.172,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 26,
+      "filename": "CarbonGlobe_S3_V2_direct_CG52814_nonnegative.csv",
+      "reference": 57664211,
+      "public_score": 0.171,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 27,
+      "filename": "CarbonGlobe_S2_V2_recursive_CG52814_nonnegative.csv",
+      "reference": 57664200,
+      "public_score": 0.186,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 28,
+      "filename": "CarbonGlobe_S1_V1_LightGBM_CG52814_nonnegative.csv",
+      "reference": 57664190,
+      "public_score": 0.277,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 29,
+      "filename": "CarbonGlobe_V1.0.1_LightGBM_nonnegative.csv",
+      "reference": 57634507,
+      "public_score": 0.275,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 30,
+      "filename": "CarbonGlobe_LB1_publicFeedback30_convex_nonnegative.csv",
+      "reference": 57860811,
+      "public_score": 0.071,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 31,
+      "filename": "CarbonGlobe_LB2_publicFeedback31_bounded_nonnegative.csv",
+      "reference": 57861343,
+      "public_score": 0.068,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 32,
+      "filename": "CarbonGlobe_LB3_RoundingAware32_nonnegative.csv",
+      "reference": 57871428,
+      "public_score": 0.064,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 33,
+      "filename": "CarbonGlobe_LB4_XGB174_probe25_with_LB3_nonnegative.csv",
+      "reference": 57893976,
+      "public_score": 0.066,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 34,
+      "filename": "CarbonGlobe_LB5_XGB25_AGBonly_keep0064height_nonnegative.csv",
+      "reference": 57894368,
+      "public_score": 0.065,
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "matrix_index": 35,
+      "filename": "CarbonGlobe_LB6_DHT1_probe15_with_LB3_nonnegative.csv",
+      "reference": 57895191,
+      "public_score": 0.068,
+      "status": "SubmissionStatus.COMPLETE"
+    }
+  ]
+}

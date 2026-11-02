@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-02T20:48:08+08:00",
+  "pending_files": 305,
+  "python_syntax_checked": 236,
+  "JSON_checked": 13,
+  "total_bytes": 6343902,
+  "existing_unit_tests": {
+    "passed": 52,
+    "failed": 0,
+    "new_full_training": false
+  },
+  "new_entry_markdown_links_resolve": true,
+  "possible_credential_findings": 0,
+  "original_data_and_model_files_included": false,
+  "frozen_training_sources_verified": 9,
+  "best_public_MSE": 0.064,
+  "best_CSV_hash_unchanged": true,
+  "line_endings": "Git may normalize CRLF to LF according to existing .gitattributes",
+  "limits": "unit tests and syntax checks do not prove future accuracy or fresh-machine reproduction"
+}

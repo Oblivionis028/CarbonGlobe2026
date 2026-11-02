@@ -32,3 +32,5 @@ credentials*
 *.log
 .DS_Store
 Thumbs.db
+*.ubj
+*.safetensors

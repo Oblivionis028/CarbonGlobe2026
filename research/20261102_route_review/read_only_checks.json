@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-11-02T20:41:47+08:00",
+  "original_arrays_written": false,
+  "hidden_future_targets_read": false,
+  "best_CSV_sha256_verified": true,
+  "site_counts": {
+    "train": 52814,
+    "val": 338,
+    "holdout": 1000
+  },
+  "pairwise_site_disjoint": true,
+  "raw_X": {
+    "shape": [
+      54152,
+      40,
+      12,
+      136
+    ],
+    "dtype": "float32",
+    "read_only": true
+  },
+  "test_y0_shape": [
+    6171,
+    15,
+    7
+  ],
+  "test_y0_scenarios_identical": false,
+  "test_y0_scenario_difference": {
+    "different_values": 544507,
+    "different_fraction_by_variable": [
+      0.9007724301841948,
+      0.8967212229244315,
+      0.9085831577810187,
+      0.8922702965483714,
+      0.896386323124291,
+      0.9031923513206935,
+      0.48450278182898504
+    ],
+    "max_abs_difference_by_variable": [
+      11.726423263549805,
+      6.069946885108948,
+      6.979282379150391,
+      6.6108845472335815,
+      4.544984221458435,
+      2.306905508041382,
+      2.3670724034309387
+    ],
+    "mean_abs_difference_by_variable": [
+      0.05078546489114531,
+      0.040993329707884434,
+      0.052741090931239715,
+      0.1841767587793522,
+      0.1582960778108864,
+      0.07981349699897254,
+      0.09340271871056645
+    ]
+  },
+  "scenario_specific_initial_cache_checks": {
+    "V33_全量执行_20261030_104945/derived/future_initial.npy": {
+      "max_abs_difference": 0.0,
+      "correct_scenario_order": true
+    },
+    "DHT1_full_20261101_192100/future_initial.npy": {
+      "max_abs_difference": 0.0,
+      "correct_scenario_order": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+**Fig1_AGB_diagnosis**
+
+AGB failure diagnosis on previously inspected historical sites. (a) Required versus learned endpoint reference corrections, in competition-scaled units, for the same 4,000 randomly selected trajectories from the 1,000-site check set in each period. Corrections are effective values after the final nonnegative floor. (b) Later-period AGB MSE over forecast lead. (c) Fixed-weight counterfactual replacement of CO2 channels and/or five auxiliary initial states with earlier-period values. These artificial input combinations diagnose model sensitivity and are not valid future-input corrections. (d) Fixed-weight sampling alternatives. All points and curves are descriptive results; the check set is not a new blind test.
+
+**Fig2_height_reuse**
+
+Evidence for and against reusing the P2 height output. (a) Earlier and later twenty-year tasks on the same 1,000-site check set. The pure age reference outperforms P2 generation only in the later period. (b) Forty-year inference using the frozen twenty-year P2 weights, compared with the frozen 0.085 ensemble and the age reference. This is an inference-horizon extension, not a newly trained forty-year P2 model. AGB outputs remain exactly those of the 0.085 ensemble in the corresponding combined-score comparisons. Historical validation and check sets have been inspected previously.

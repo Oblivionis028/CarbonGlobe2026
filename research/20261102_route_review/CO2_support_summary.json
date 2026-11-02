@@ -1,0 +1,67 @@
+{
+  "training": {
+    "1": {
+      "horizon_years": 1,
+      "window_count": 2112560,
+      "origins_each_site": 40,
+      "minimum": 348.8344554901123,
+      "maximum": 447.1948724322849
+    },
+    "5": {
+      "horizon_years": 5,
+      "window_count": 1901304,
+      "origins_each_site": 36,
+      "minimum": 351.3892274008857,
+      "maximum": 443.45865802764894
+    },
+    "40": {
+      "horizon_years": 40,
+      "window_count": 52814,
+      "origins_each_site": 1,
+      "minimum": 375.6391832881503,
+      "maximum": 405.9707791142993
+    }
+  },
+  "future": {
+    "ssp126": {
+      "1": {
+        "rollout_window_count": 246840,
+        "minimum": 363.80093585120306,
+        "maximum": 371.15178362528485,
+        "fraction_outside_train_window_mean_range": 0.0
+      },
+      "5": {
+        "rollout_window_count": 49368,
+        "minimum": 364.49920717875165,
+        "maximum": 371.08886320326064,
+        "fraction_outside_train_window_mean_range": 0.0
+      },
+      "40": {
+        "rollout_window_count": 6171,
+        "minimum": 368.60098100503285,
+        "maximum": 368.60098100503285,
+        "fraction_outside_train_window_mean_range": 1.0
+      }
+    },
+    "ssp585": {
+      "1": {
+        "rollout_window_count": 246840,
+        "minimum": 363.93354405297174,
+        "maximum": 393.0963266160753,
+        "fraction_outside_train_window_mean_range": 0.0
+      },
+      "5": {
+        "rollout_window_count": 49368,
+        "minimum": 364.81100940704346,
+        "maximum": 390.8346337212457,
+        "fraction_outside_train_window_mean_range": 0.0
+      },
+      "40": {
+        "rollout_window_count": 6171,
+        "minimum": 376.1675208674537,
+        "maximum": 376.1675208674537,
+        "fraction_outside_train_window_mean_range": 0.0
+      }
+    }
+  }
+}
