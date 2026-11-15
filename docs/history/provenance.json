@@ -1,0 +1,890 @@
+{
+  "prepared_at": "2026-11-15T12:12:50+08:00",
+  "timestamp_basis": "original file last-modified time, not an original Git commit",
+  "original_worktree_changed": false,
+  "skipped_duplicates": {
+    "already_in_git_or_duplicate": 15
+  },
+  "items": [
+    {
+      "source": "original-project/docs/P0040_CO2_inverse_P11_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_CO2_inverse_P11_2026-11-07.md",
+      "last_modified": "2026-11-07T03:18:48+08:00",
+      "sha256": "e80b5a3515d28c317ebd41eb0f0a7be82e456e4fa5387d46ff44c73edcefa04c",
+      "size": 3791,
+      "git_blob_sha1": "cf92feb1dacea73491fc051539cba3b5fc7bdd9f"
+    },
+    {
+      "source": "original-project/docs/P0040_CT20_age_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_CT20_age_2026-11-07.md",
+      "last_modified": "2026-11-07T11:07:05+08:00",
+      "sha256": "c0239fa3f673892f44e327efaf5ef8b5c17c24c1d620ed1e1533ba50bcf9ccc5",
+      "size": 2489,
+      "git_blob_sha1": "6e3a10e175ae394ff5a6d076b388cdbeca39f46d"
+    },
+    {
+      "source": "original-project/docs/P0040_CT20_review_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_CT20_review_2026-11-06.md",
+      "last_modified": "2026-11-06T20:45:19+08:00",
+      "sha256": "c103d8601f797b71078d7aff4b91511c4a08797ca28fb02fc82436ec826760b6",
+      "size": 2076,
+      "git_blob_sha1": "0b8e8c973a0a17e418805dd3421bb4d624f9c130"
+    },
+    {
+      "source": "original-project/docs/P0040_CW43_climate_weighting_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_CW43_climate_weighting_2026-11-08.md",
+      "last_modified": "2026-11-08T13:34:51+08:00",
+      "sha256": "467d51272abc421786ad034c82ae95997e64320cb1d0d14bcdb00bd6a3ac51bc",
+      "size": 1406,
+      "git_blob_sha1": "0db4769754d6e197150fcbc1c2951deae9cf738c"
+    },
+    {
+      "source": "original-project/docs/P0040_D16profile_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_D16profile_2026-11-08.md",
+      "last_modified": "2026-11-08T14:57:38+08:00",
+      "sha256": "ee96680ff4c39c97055ce75ee949a333e9349aeb4f146701c0b7cba038d681bf",
+      "size": 1974,
+      "git_blob_sha1": "ec693a2c9492d34aa8bdd4349fd38935edb8cccf"
+    },
+    {
+      "source": "original-project/docs/P0040_EXT_AGB4500_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_EXT_AGB4500_2026-11-08.md",
+      "last_modified": "2026-11-08T18:55:46+08:00",
+      "sha256": "2122d67e4d0b96d5b887d06d449c2624de7dd4551f4921b0956d7467be683004",
+      "size": 1347,
+      "git_blob_sha1": "cd62adf4d50daeedecb8df6f5f340900e44cdb30"
+    },
+    {
+      "source": "original-project/docs/P0040_EXT_profile_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_EXT_profile_2026-11-08.md",
+      "last_modified": "2026-11-08T18:45:30+08:00",
+      "sha256": "10018cf7e4ecf914b0b4f5005c1368ba0e5596ba681fcc4d6a2ee0111928db6e",
+      "size": 2033,
+      "git_blob_sha1": "d60a767bf4947f5fbacad82175c5a353ca656ba0"
+    },
+    {
+      "source": "original-project/docs/P0040_FF1262_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_FF1262_2026-11-08.md",
+      "last_modified": "2026-11-08T14:48:19+08:00",
+      "sha256": "d29c61019cf2eb0cb8ed25ed222a7670de091f81210aa0fbbf3d8342412de616",
+      "size": 2150,
+      "git_blob_sha1": "e11b85e031fe8fc9432a7aa7fd75276f18487bc5"
+    },
+    {
+      "source": "original-project/docs/P0040_Huber_AGB_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_Huber_AGB_2026-11-08.md",
+      "last_modified": "2026-11-08T19:10:28+08:00",
+      "sha256": "a76149a2d4093e9ff12719def92e84b955743b34bdb3cfdc90b345f51eb34805",
+      "size": 1103,
+      "git_blob_sha1": "367a7c8e2f67eeafaefe4f4aa45bd34358cb3928"
+    },
+    {
+      "source": "original-project/docs/P0040_P10_confirmed_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_P10_confirmed_2026-11-06.md",
+      "last_modified": "2026-11-06T20:30:14+08:00",
+      "sha256": "863d5ac539f7fa1ca0dee7222825490194e2d7d84bdc69c0167551b0086af112",
+      "size": 618,
+      "git_blob_sha1": "6a3cb5e5c6e91963dfae6aee352f3a13b286389f"
+    },
+    {
+      "source": "original-project/docs/P0040_P10_followup_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_P10_followup_2026-11-06.md",
+      "last_modified": "2026-11-06T20:51:17+08:00",
+      "sha256": "16de34f6833ece24899fa1712cfccf317e66096e75ce847a4bfdaa87b4e3c9bb",
+      "size": 4087,
+      "git_blob_sha1": "122db77b6bcd7c20b5e124c42f1a5124066972d2"
+    },
+    {
+      "source": "original-project/docs/P0040_P11_confirmed_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_P11_confirmed_2026-11-07.md",
+      "last_modified": "2026-11-07T10:45:48+08:00",
+      "sha256": "cf21313a88ae4de15272e5c46b093bc907d951993c8a60b103e9f46c0a4dad6c",
+      "size": 1200,
+      "git_blob_sha1": "91bc54974474839bc5f4a232b511060aed6b2d86"
+    },
+    {
+      "source": "original-project/docs/P0040_P11_followup_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_P11_followup_2026-11-07.md",
+      "last_modified": "2026-11-07T10:50:33+08:00",
+      "sha256": "597dd4db21f86d306ee0986683c7c87f16887977d1e3ffbb589b8a8d590be36c",
+      "size": 2276,
+      "git_blob_sha1": "977dd8b9147c4050180563249868d94c20bc943d"
+    },
+    {
+      "source": "original-project/docs/P0040_P12_result_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_P12_result_2026-11-07.md",
+      "last_modified": "2026-11-07T16:43:36+08:00",
+      "sha256": "3d96a1508baa8acf2da06c72715a8bb3065120419f5f50bfdef1157fd6af479b",
+      "size": 737,
+      "git_blob_sha1": "74f1042ddbd6b7a7afb30dd3fd376103fe860486"
+    },
+    {
+      "source": "original-project/docs/P0040_P12_site_prior_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_P12_site_prior_2026-11-07.md",
+      "last_modified": "2026-11-07T16:40:25+08:00",
+      "sha256": "13a059c3d5d379c9b094d0dc360ba7d43a88cf0347cb0e150b4741e7a9c1294b",
+      "size": 2116,
+      "git_blob_sha1": "4d8bfd189ecb4943cba5d1e17d9cc1a94688f7c4"
+    },
+    {
+      "source": "original-project/docs/P0040_P13_domain_gate_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_P13_domain_gate_2026-11-08.md",
+      "last_modified": "2026-11-08T14:17:28+08:00",
+      "sha256": "414289bd59219bb031007ad4bb4732d8800dba33247ff3582a57791788612c63",
+      "size": 2045,
+      "git_blob_sha1": "eedfb97ecba72d664e62833ffb38c878d247fee9"
+    },
+    {
+      "source": "original-project/docs/P0040_P14_delivery_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_P14_delivery_2026-11-08.md",
+      "last_modified": "2026-11-08T18:48:03+08:00",
+      "sha256": "63b09b2ec8a171ac96a24792613b29cd254c2b19bfa3f1dac1ebb1b58333670a",
+      "size": 1681,
+      "git_blob_sha1": "1dfedd9db0ca6b3ac0a06a10970a48e161696616"
+    },
+    {
+      "source": "original-project/docs/P0040_P4_and_P5R_2026-11-03.md",
+      "destination": "docs/history/2026-11-03/reports/P0040_P4_and_P5R_2026-11-03.md",
+      "last_modified": "2026-11-03T12:07:04+08:00",
+      "sha256": "62202cefea06195b02b7a60485116f789c7648c609fe75b5872a36ede958483c",
+      "size": 2192,
+      "git_blob_sha1": "bba29c168d877a9d028e2a8a2a7636e9ca3b0fa9"
+    },
+    {
+      "source": "original-project/docs/P0040_P5R_and_P6_2026-11-03.md",
+      "destination": "docs/history/2026-11-03/reports/P0040_P5R_and_P6_2026-11-03.md",
+      "last_modified": "2026-11-03T12:18:59+08:00",
+      "sha256": "16ae16621d9a1694bf38c8ad25444fb9d16abbe6d92c956fa3d031edaea186e5",
+      "size": 2328,
+      "git_blob_sha1": "158eca6b0dbacf4f3e448418642c54712e5b2ddf"
+    },
+    {
+      "source": "original-project/docs/P0040_P6_and_P7_2026-11-03.md",
+      "destination": "docs/history/2026-11-03/reports/P0040_P6_and_P7_2026-11-03.md",
+      "last_modified": "2026-11-03T12:27:59+08:00",
+      "sha256": "5fb3b46a10de66e84ece89c76b9645f43859876d1c4fc021a9eba770ea7c8586",
+      "size": 1448,
+      "git_blob_sha1": "6c72420ae5f696585784eea8d73cdcda1423defe"
+    },
+    {
+      "source": "original-project/docs/P0040_P7_and_P8_2026-11-03.md",
+      "destination": "docs/history/2026-11-03/reports/P0040_P7_and_P8_2026-11-03.md",
+      "last_modified": "2026-11-03T12:41:50+08:00",
+      "sha256": "e23c2419e6d1fd77d4266446c4a5910b13af183e8437ccff87adab6d37d6be9f",
+      "size": 2190,
+      "git_blob_sha1": "2ac2bde6cd60c59c8bae6c1d0fdff54b2a86d716"
+    },
+    {
+      "source": "original-project/docs/P0040_P8_confirmed_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_P8_confirmed_2026-11-06.md",
+      "last_modified": "2026-11-06T12:56:43+08:00",
+      "sha256": "d213a87f7ff5f84e01faf1a541207bef53ea68bc056b93c96d21f4770ee9092c",
+      "size": 1456,
+      "git_blob_sha1": "48d1e13d8edba1fbd6c8f4edf6999c7216614683"
+    },
+    {
+      "source": "original-project/docs/P0040_P9_and_P10_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_P9_and_P10_2026-11-06.md",
+      "last_modified": "2026-11-06T20:27:08+08:00",
+      "sha256": "26ef2d9b57499ace67341ff3d376ce9e1987ea9a7e5c677414c5dcba064f171b",
+      "size": 1506,
+      "git_blob_sha1": "110731976215c213c33453f0d4387ffe936cc2fd"
+    },
+    {
+      "source": "original-project/docs/P0040_P9_confirmed_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_P9_confirmed_2026-11-06.md",
+      "last_modified": "2026-11-06T20:23:34+08:00",
+      "sha256": "84a2a3fc5a0ed21b9a2edae31a7343860d51981c1dae92e15f121ed90d5686ad",
+      "size": 1391,
+      "git_blob_sha1": "7c480d341b825e650e096949dd0f2d03e5adc52c"
+    },
+    {
+      "source": "original-project/docs/P0040_TA32_and_propagation_2026-11-07.md",
+      "destination": "docs/history/2026-11-07/reports/P0040_TA32_and_propagation_2026-11-07.md",
+      "last_modified": "2026-11-07T16:33:00+08:00",
+      "sha256": "0c673ee2ef80bc237ec00c6c6373091340c66a6d3164e6b7a7275421d4e4f584",
+      "size": 2778,
+      "git_blob_sha1": "6262d26a1a20aea5ab3ff7a3a88e8006af1c3895"
+    },
+    {
+      "source": "original-project/docs/P0040_TC59_climate_timing_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_TC59_climate_timing_2026-11-08.md",
+      "last_modified": "2026-11-08T14:17:28+08:00",
+      "sha256": "eaeb38e6d7d69664142302c593e6edcdd35d0c8b3f4419ac93bbd880fab318ea",
+      "size": 2591,
+      "git_blob_sha1": "a2f5d8816348a8040e77a486613a271b183871f9"
+    },
+    {
+      "source": "original-project/docs/P0040_TC59_domain_holdout_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_TC59_domain_holdout_2026-11-08.md",
+      "last_modified": "2026-11-08T14:29:53+08:00",
+      "sha256": "2da0fcffc667da0be4a07f06d2d01652c551e7859abf9a4c71b8a24c51102420",
+      "size": 2095,
+      "git_blob_sha1": "44cfc3d3d3ab8fb894ed79a352ba6f6dc3eee952"
+    },
+    {
+      "source": "original-project/docs/P0040_environment_controls_and_P9_2026-11-06.md",
+      "destination": "docs/history/2026-11-06/reports/P0040_environment_controls_and_P9_2026-11-06.md",
+      "last_modified": "2026-11-06T13:18:07+08:00",
+      "sha256": "ab15b51ef72b47f20fc0a19338c5a79ea7aff21f06440ccbda683fad3696b459",
+      "size": 2849,
+      "git_blob_sha1": "46ad2fdd28677a92cd9855902b51ac340953cd43"
+    },
+    {
+      "source": "original-project/docs/P0040_geospatial_full_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_geospatial_full_2026-11-08.md",
+      "last_modified": "2026-11-08T13:56:49+08:00",
+      "sha256": "a80e056fd6ffef818256c5f6be73eecd2c908306d789ee1a3e096ddd376aaa44",
+      "size": 2574,
+      "git_blob_sha1": "9c5bcaa0058a387b4525792d836d09ea0f1c4c34"
+    },
+    {
+      "source": "original-project/docs/P0040_next_submission_2026-11-03.md",
+      "destination": "docs/history/2026-11-03/reports/P0040_next_submission_2026-11-03.md",
+      "last_modified": "2026-11-03T00:02:05+08:00",
+      "sha256": "84088a96caab59ac476af0bb31e3df04884b0434df806e09410f71604e68f369",
+      "size": 2137,
+      "git_blob_sha1": "9805356fd8ee508cf45c5fdf5a61b185d0586a69"
+    },
+    {
+      "source": "original-project/docs/P0040_sprint_2026-11-02.md",
+      "destination": "docs/history/2026-11-02/reports/P0040_sprint_2026-11-02.md",
+      "last_modified": "2026-11-02T21:42:03+08:00",
+      "sha256": "31dbfdb3f9e86e892f3d29b669796e0f4c79b873a5bb0cd5c367e75c30285938",
+      "size": 1806,
+      "git_blob_sha1": "ccb1b10a23f50f0df0973f4ea866e2d726ac7629"
+    },
+    {
+      "source": "original-project/docs/P0040_tree_rollout_review_2026-11-02.md",
+      "destination": "docs/history/2026-11-02/reports/P0040_tree_rollout_review_2026-11-02.md",
+      "last_modified": "2026-11-02T23:52:50+08:00",
+      "sha256": "c6182b49e0d3b0444b5ed666a50b334d099592a4fb790718d61c63e91ee9c5a5",
+      "size": 4908,
+      "git_blob_sha1": "0fcfcf605c5ef560e5590f5ed14d0e63ff4c00dd"
+    },
+    {
+      "source": "original-project/docs/official_tutorial_review_2026-11-02.md",
+      "destination": "docs/history/2026-11-02/reports/official_tutorial_review_2026-11-02.md",
+      "last_modified": "2026-11-02T23:12:35+08:00",
+      "sha256": "f0df2457e9f35151ae5acce9955b5c4383d99638997ef53f9c80c738e1ec5232",
+      "size": 9316,
+      "git_blob_sha1": "0b2488cf0ff36919e7ee93423385af78e991296a"
+    },
+    {
+      "source": "workspace/work/reports/2026-11-15_0.055官方成绩和提交时间核验.md",
+      "destination": "docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md",
+      "last_modified": "2026-11-15T11:46:16+08:00",
+      "sha256": "87e434f591e5f2a916d29375c98a628674d8994ee3b7c39968aa41e71002b322",
+      "size": 1211,
+      "git_blob_sha1": "244797e295dbbf80a44d133ca16333f82721953f"
+    },
+    {
+      "source": "workspace/work/reports/2026-11-15_GitHub公榜里程碑发布记录.md",
+      "destination": "docs/history/2026-11-15/reports/2026-11-15_GitHub公榜里程碑发布记录.md",
+      "last_modified": "2026-11-15T11:49:48+08:00",
+      "sha256": "be94f5a583b0a7dc0733e4b556523d99bd15218827f8957d13702263e58c0646",
+      "size": 4906,
+      "git_blob_sha1": "7b98319dd1d5d479f1125d9644dadd5e875ebcf3"
+    },
+    {
+      "source": "workspace/work/reports/2026-11-15_P8林龄参考融合_公榜反馈.md",
+      "destination": "docs/history/2026-11-15/reports/2026-11-15_P8林龄参考融合_公榜反馈.md",
+      "last_modified": "2026-11-15T11:23:07+08:00",
+      "sha256": "5de7825581d0bd4562e5353fb24db5e7d7546d245e054a46d9f9c56fda6b5791",
+      "size": 2260,
+      "git_blob_sha1": "51829e1f4a227038f79d950591f5cea3c09e15e7"
+    },
+    {
+      "source": "workspace/work/reports/EcoPhysNet_AGB全量训练_2026-11-14.md",
+      "destination": "docs/history/2026-11-14/reports/EcoPhysNet_AGB全量训练_2026-11-14.md",
+      "last_modified": "2026-11-14T15:04:12+08:00",
+      "sha256": "b373cd7f552c21da6a4979c4e08147cd065281c541c48402056f1aa504eee707",
+      "size": 4929,
+      "git_blob_sha1": "4e1db230c2d6611d6a04324bda65df9fd59f2dc5"
+    },
+    {
+      "source": "workspace/work/reports/EcoPhysNet_分组与受控实验_2026-11-14.md",
+      "destination": "docs/history/2026-11-14/reports/EcoPhysNet_分组与受控实验_2026-11-14.md",
+      "last_modified": "2026-11-14T14:36:46+08:00",
+      "sha256": "acb989600235df2a5b2a159bbb9e1c94f66f62b9fca7d4fa75e096a12fa6144e",
+      "size": 7561,
+      "git_blob_sha1": "e6440757c1a725812eddfdacc20b551a948028ec"
+    },
+    {
+      "source": "workspace/work/reports/P0040_2026-11-09_score_identity_and_public_methods.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_2026-11-09_score_identity_and_public_methods.md",
+      "last_modified": "2026-11-09T11:58:55+08:00",
+      "sha256": "9c1f3b1cd6ca9b4fe6d6169b739324dcfc1fb45de76ccf5e19af61584056bd62",
+      "size": 1462,
+      "git_blob_sha1": "1c4042746f0c244a7a5229fc650b6e32272c0269"
+    },
+    {
+      "source": "workspace/work/reports/P0040_age_axis_alignment_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_age_axis_alignment_2026-11-09.md",
+      "last_modified": "2026-11-09T01:43:37+08:00",
+      "sha256": "4ede5a3b2517718b69d4f050f8e57c8b6e879d4b0e9ac3ee3e8a0d362876c233",
+      "size": 1731,
+      "git_blob_sha1": "223dfc26d3d0a211540fe0d091325835276c5c77"
+    },
+    {
+      "source": "workspace/work/reports/P0040_all_input_affines_2026-11-08.md",
+      "destination": "docs/history/2026-11-08/reports/P0040_all_input_affines_2026-11-08.md",
+      "last_modified": "2026-11-08T19:56:59+08:00",
+      "sha256": "42081c43ac56edfd44342ee237c66c84a03505be9f7cbc1b62fad5c52af4fc16",
+      "size": 1460,
+      "git_blob_sha1": "b5ec0088238742a9082206dde2adc94be5a6bdfd"
+    },
+    {
+      "source": "workspace/work/reports/P0040_allometric_AGB_full_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_allometric_AGB_full_2026-11-11.md",
+      "last_modified": "2026-11-11T14:04:34+08:00",
+      "sha256": "49ded64fb59c68b97be9aa52e3900d6b07f0fe3ee2d46e96253f0a6c8b31e908",
+      "size": 2125,
+      "git_blob_sha1": "033760df4144fd7612ef75a4a6ce525b0967869e"
+    },
+    {
+      "source": "workspace/work/reports/P0040_chronoresidual_crossperiod_and_twoorigin_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_chronoresidual_crossperiod_and_twoorigin_2026-11-11.md",
+      "last_modified": "2026-11-11T19:00:37+08:00",
+      "sha256": "24a09402e4b0da7963f2ecfb4818acf97057b2f29c564b2684fa248a67b270ca",
+      "size": 4082,
+      "git_blob_sha1": "fc4539d75edc55a2e8d746a8be894047ea97858c"
+    },
+    {
+      "source": "workspace/work/reports/P0040_chronoresidual_full_and_P19_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_chronoresidual_full_and_P19_2026-11-11.md",
+      "last_modified": "2026-11-11T18:49:34+08:00",
+      "sha256": "9ea7b3432fe3068e860ab7a9fffd639c056df3ef387264b30515d7e876effac2",
+      "size": 4989,
+      "git_blob_sha1": "531525a47602bcd1a899b520a344fe38bd9a850f"
+    },
+    {
+      "source": "workspace/work/reports/P0040_climate_shift_aug20_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_climate_shift_aug20_2026-11-11.md",
+      "last_modified": "2026-11-11T19:17:40+08:00",
+      "sha256": "6adbfa000cea4110d7256860f41a6ae9b27b4ea270d54ec59f19ae13e869c7ce",
+      "size": 1798,
+      "git_blob_sha1": "d6eb8e9591c32f50c0b5baf87a4a79cc25780eaf"
+    },
+    {
+      "source": "workspace/work/reports/P0040_CO2_LGB_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_CO2_LGB_2026-11-09.md",
+      "last_modified": "2026-11-09T01:30:24+08:00",
+      "sha256": "71dc238d31346136c5d993acf2fb61ff6050c0c60037836ceaf129a945e46c4a",
+      "size": 3724,
+      "git_blob_sha1": "022a10044af5f780f12c8b62e4cf47a3134d3399"
+    },
+    {
+      "source": "workspace/work/reports/P0040_crossperiod_climate_alignment_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_crossperiod_climate_alignment_2026-11-11.md",
+      "last_modified": "2026-11-11T14:09:37+08:00",
+      "sha256": "9358a27475728d60b8b70092406f750cc587f499bb41564b6555c91af933eb94",
+      "size": 1731,
+      "git_blob_sha1": "d70ad5f5bd1808ec7ccc5cea685cd1efc8134335"
+    },
+    {
+      "source": "workspace/work/reports/P0040_crossperiod_twoorigin_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_crossperiod_twoorigin_2026-11-09.md",
+      "last_modified": "2026-11-09T12:42:16+08:00",
+      "sha256": "46607c92c96f51462f66c7003440e14f57f6a4454cf20717b15690b39de7527f",
+      "size": 3884,
+      "git_blob_sha1": "44b09d915ebd46ff536df9af4d3245acec5e9528"
+    },
+    {
+      "source": "workspace/work/reports/P0040_D16height_P17_2026-11-09.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_D16height_P17_2026-11-09.md",
+      "last_modified": "2026-11-11T13:41:53+08:00",
+      "sha256": "3de00ef14adc422f6c925d735bc636f23daccecb94f7d9af52f8537eaec160f8",
+      "size": 3177,
+      "git_blob_sha1": "514a98696d5ee8cb827361f3b25536af3a4fa514"
+    },
+    {
+      "source": "workspace/work/reports/P0040_DeepED_full_data_decision_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_DeepED_full_data_decision_2026-11-09.md",
+      "last_modified": "2026-11-09T02:20:48+08:00",
+      "sha256": "66828c336b5bff7fce41ad8379cd12bd3b07fe7fa7fd545fff2e3c2ef4a2dced",
+      "size": 2103,
+      "git_blob_sha1": "9dc7fee2bc8ab9408b5a63afa453fffa4a1a4a92"
+    },
+    {
+      "source": "workspace/work/reports/P0040_FF1262_height_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_FF1262_height_2026-11-09.md",
+      "last_modified": "2026-11-09T02:12:35+08:00",
+      "sha256": "052b0b2064d92ced86809af8d394747bffd99d976335876c87a4a1b881ae4747",
+      "size": 3343,
+      "git_blob_sha1": "9abb43bbc0047a8d634d96a52efff8d441f910aa"
+    },
+    {
+      "source": "workspace/work/reports/P0040_initial_anchor_and_height_prior_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_initial_anchor_and_height_prior_2026-11-11.md",
+      "last_modified": "2026-11-11T14:46:59+08:00",
+      "sha256": "fd89a9254c0949bff520636daf9c6a686b746bea6280a84457f1ba3ed31d3d40",
+      "size": 3089,
+      "git_blob_sha1": "007f0c823f70d65c0d5ceb2b89e9f815236c4453"
+    },
+    {
+      "source": "workspace/work/reports/P0040_initial_anchor_gate_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_initial_anchor_gate_2026-11-09.md",
+      "last_modified": "2026-11-09T02:27:17+08:00",
+      "sha256": "280061536815d6544ef4f7b344f3cbad10c56b81b1d085d4b38172aeabe04dab",
+      "size": 1918,
+      "git_blob_sha1": "50acf62bba01105d8eaaba115371ba859f133fdf"
+    },
+    {
+      "source": "workspace/work/reports/P0040_initial_time_and_T5R_gate_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_initial_time_and_T5R_gate_2026-11-11.md",
+      "last_modified": "2026-11-11T19:47:21+08:00",
+      "sha256": "ce9cb6e24296e72aa78bea0ba68be4299749cdfa4e3e12784f16621004e8c27c",
+      "size": 2610,
+      "git_blob_sha1": "fdf77725c7bf51952399431d42ad1a7577dd85ec"
+    },
+    {
+      "source": "workspace/work/reports/P0040_Kgrid_weighted_full_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_Kgrid_weighted_full_2026-11-11.md",
+      "last_modified": "2026-11-11T13:38:51+08:00",
+      "sha256": "7e4af842d4fb21fcc7e04becfd3417f13179c8bcb2ba086e5e2234cd26cf28ca",
+      "size": 2956,
+      "git_blob_sha1": "87dab42eb8d102b767d6dc1e8d44b6626a0389dd"
+    },
+    {
+      "source": "workspace/work/reports/P0040_lagged_climate_transition_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_lagged_climate_transition_2026-11-11.md",
+      "last_modified": "2026-11-11T20:03:15+08:00",
+      "sha256": "eb4f6075d6944e14facd607239b69af80edffba7f383aef17db20139d7ef126c",
+      "size": 3052,
+      "git_blob_sha1": "bee9fca705edbf3da9b8fbfa84ad52b410b36eb0"
+    },
+    {
+      "source": "workspace/work/reports/P0040_log_AGB_full_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_log_AGB_full_2026-11-09.md",
+      "last_modified": "2026-11-09T13:04:48+08:00",
+      "sha256": "ff15353c5709bc1833d1bca33c9720bfc6ab924c98e1b45752bdf70fbfdeacfc",
+      "size": 2704,
+      "git_blob_sha1": "d4baa163fbe8fdff02b399f5a1456b5dd397ebf8"
+    },
+    {
+      "source": "workspace/work/reports/P0040_model_space_and_site_residual_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_model_space_and_site_residual_2026-11-09.md",
+      "last_modified": "2026-11-09T21:38:46+08:00",
+      "sha256": "fa33187880a878efa33028b9a7a7ca483e95dd37f5c4636b26dba4b077a1da92",
+      "size": 3517,
+      "git_blob_sha1": "7aeb612f521d89e75f9bb91d784c8f02a1bad67f"
+    },
+    {
+      "source": "workspace/work/reports/P0040_noCO2_height_full_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_noCO2_height_full_2026-11-09.md",
+      "last_modified": "2026-11-09T21:51:35+08:00",
+      "sha256": "be35f3f3fd4e0420c1d151d2b9c2b0d75c80da35203ecc2e9093e03d62819a7a",
+      "size": 2901,
+      "git_blob_sha1": "6f7b47c5f324c651fe040db6070525ef87aac331"
+    },
+    {
+      "source": "workspace/work/reports/P0040_P15_EXT75_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_P15_EXT75_2026-11-09.md",
+      "last_modified": "2026-11-09T01:23:21+08:00",
+      "sha256": "e8b3f5471f784e966734bab95b43dba00167666acf5b39808760a9054d846ddb",
+      "size": 1846,
+      "git_blob_sha1": "4692ccb3b16ea5f163e4923bab2ba6b47b6757e0"
+    },
+    {
+      "source": "workspace/work/reports/P0040_P17_feedback_Ridge446_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_P17_feedback_Ridge446_2026-11-09.md",
+      "last_modified": "2026-11-09T12:09:42+08:00",
+      "sha256": "45bff43e5224fdc2d2ad1a112030ead007463cc21219c2422b2756d3310e09a7",
+      "size": 1897,
+      "git_blob_sha1": "c342699d57f2ebaf5952f15cc979dbac1eb75e97"
+    },
+    {
+      "source": "workspace/work/reports/P0040_P17_followup_age_feedback_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_P17_followup_age_feedback_2026-11-11.md",
+      "last_modified": "2026-11-11T15:00:48+08:00",
+      "sha256": "f0fb208951d4a73440faa90c9b1cf3fa2f3388cf3c7fc4f64c7a4d898053c543",
+      "size": 2850,
+      "git_blob_sha1": "bf5828d3a881933df13a7491a424b55b413cd545"
+    },
+    {
+      "source": "workspace/work/reports/P0040_P17_zero_AGB_diagnostic_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_P17_zero_AGB_diagnostic_2026-11-09.md",
+      "last_modified": "2026-11-09T12:50:31+08:00",
+      "sha256": "6afc316b26feeb5245e466ab94071de4744a5ef5d2a4ec3f3c88e7bc896faea6",
+      "size": 2967,
+      "git_blob_sha1": "756e7b9dd0ea04835fe629352e3a05fc01b0ef0e"
+    },
+    {
+      "source": "workspace/work/reports/P0040_P20_降水与跨时期对照_2026-11-12.md",
+      "destination": "docs/history/2026-11-12/reports/P0040_P20_降水与跨时期对照_2026-11-12.md",
+      "last_modified": "2026-11-12T19:14:12+08:00",
+      "sha256": "1c018441b0ef4177efc1207b2ec05182333eafbeeed0d8fa0059299345e510bb",
+      "size": 11009,
+      "git_blob_sha1": "c8be9138502181a19f90ce8d4c54f9c6e4466e31"
+    },
+    {
+      "source": "workspace/work/reports/P0040_pair_transfer_2026-11-08.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_pair_transfer_2026-11-08.md",
+      "last_modified": "2026-11-09T01:09:19+08:00",
+      "sha256": "72d655565f4c299823192262558e35d282f3503c29e888bfc07223c7b4fcc38e",
+      "size": 3646,
+      "git_blob_sha1": "9ac8d5d6caf7eeaad1b02b789a53ce3652011d38"
+    },
+    {
+      "source": "workspace/work/reports/P0040_scenario_input_gap_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_scenario_input_gap_2026-11-09.md",
+      "last_modified": "2026-11-09T12:19:43+08:00",
+      "sha256": "9fd4dffca18d51e3550e03367b94d3ca03814bd423ab718bf1c00d8bb6abc3a3",
+      "size": 2860,
+      "git_blob_sha1": "6795772ce4721dcc4c4cdaaab0db66799f70aa65"
+    },
+    {
+      "source": "workspace/work/reports/P0040_site_residual_temporal_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_site_residual_temporal_2026-11-11.md",
+      "last_modified": "2026-11-11T13:54:15+08:00",
+      "sha256": "381c29561bf3caaca4dfdcd48f00458e4c33bfcb011803d9caefd350a6cbd3e7",
+      "size": 2811,
+      "git_blob_sha1": "29c49e15b25caadd6d98e97ed2e5ea217e783487"
+    },
+    {
+      "source": "workspace/work/reports/P0040_soil7_mixed_domain_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_soil7_mixed_domain_2026-11-11.md",
+      "last_modified": "2026-11-11T19:35:23+08:00",
+      "sha256": "0dac53dd2b868f05c67e95e3635af653954e6593bc724089a96c04d7f85b54bb",
+      "size": 2699,
+      "git_blob_sha1": "408fbbfcfb83f1174b8a6c28818f70cec501183a"
+    },
+    {
+      "source": "workspace/work/reports/P0040_solar_encoding_and_month_alignment_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_solar_encoding_and_month_alignment_2026-11-09.md",
+      "last_modified": "2026-11-09T21:11:15+08:00",
+      "sha256": "acdbd1f0af536d25cb0dfdb2e42e76fa87a123c96acc77004288d61652cd71e5",
+      "size": 4093,
+      "git_blob_sha1": "a655e654495c0fb29823c975232834abd37c45e5"
+    },
+    {
+      "source": "workspace/work/reports/P0040_status_2026-11-08_evening.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_status_2026-11-08_evening.md",
+      "last_modified": "2026-11-09T01:16:08+08:00",
+      "sha256": "3ed6ec7bef5fc2febd670137f4a468f7b736f0a4bde92816768b437be17ca43b",
+      "size": 2992,
+      "git_blob_sha1": "829936fee65d2deffc0816384aee6a8c62734f9a"
+    },
+    {
+      "source": "workspace/work/reports/P0040_test_soil_channel_audit_2026-11-11.md",
+      "destination": "docs/history/2026-11-11/reports/P0040_test_soil_channel_audit_2026-11-11.md",
+      "last_modified": "2026-11-11T14:37:43+08:00",
+      "sha256": "72803fad764721bd5b56a3c5893f1cf5b5b7610f60e99d3ea0f51e74c92c958f",
+      "size": 4179,
+      "git_blob_sha1": "23d1fb6b084e0c45ce060d3462bf11693bdd2abe"
+    },
+    {
+      "source": "workspace/work/reports/P0040_y0_by_age_and_P18_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_y0_by_age_and_P18_2026-11-09.md",
+      "last_modified": "2026-11-09T21:27:37+08:00",
+      "sha256": "6a678c5ec8df2ef91e048baf00fa5636e2f3aff32892fbc53e0c6412be9b13fd",
+      "size": 3034,
+      "git_blob_sha1": "336939d3e6becc9eecf5aa4f74331887487cc98a"
+    },
+    {
+      "source": "workspace/work/reports/P0040_yearly_forcing_alignment_2026-11-09.md",
+      "destination": "docs/history/2026-11-09/reports/P0040_yearly_forcing_alignment_2026-11-09.md",
+      "last_modified": "2026-11-09T21:18:07+08:00",
+      "sha256": "e1d760e75ae6600b8d5a5eaf76c65be7369f2b41b3d90b651be887d6368dd52e",
+      "size": 2595,
+      "git_blob_sha1": "5db84ad8ae0d58336da58ea5bab8cd2958899c4c"
+    },
+    {
+      "source": "workspace/work/reports/P0040_三天冲刺_2026-11-12.md",
+      "destination": "docs/history/2026-11-12/reports/P0040_三天冲刺_2026-11-12.md",
+      "last_modified": "2026-11-12T11:58:13+08:00",
+      "sha256": "b1e1d85e9a69e4c1401ea67770751c72c90f3525de80337fe96b5577239829eb",
+      "size": 5918,
+      "git_blob_sha1": "41ec38366c5ddf392b9a041c95b3dce661fa0d0e"
+    },
+    {
+      "source": "workspace/work/reports/P0040_辐射与气象换算_2026-11-13.md",
+      "destination": "docs/history/2026-11-13/reports/P0040_辐射与气象换算_2026-11-13.md",
+      "last_modified": "2026-11-13T16:56:23+08:00",
+      "sha256": "cd3333df78021ac9ae755bb1f218c34ac855e3b5896aee5477f60a63db18242d",
+      "size": 2681,
+      "git_blob_sha1": "870f123ddbd19ceb53daf0e5cac4dd61f0dcfc56"
+    },
+    {
+      "source": "workspace/work/reports/最后一次全量模型与提交候选_2026-11-15.md",
+      "destination": "docs/history/2026-11-15/reports/最后一次全量模型与提交候选_2026-11-15.md",
+      "last_modified": "2026-11-15T04:08:25+08:00",
+      "sha256": "3b3e8221913bbe98068c85bed536dc1c949b135a8fbfa71a333ca000957b252e",
+      "size": 8225,
+      "git_blob_sha1": "32fda8301a55c8415eadd90b72aab78e855ef5a6"
+    },
+    {
+      "source": "workspace/work/train_0040_reliable_gru.py",
+      "destination": "docs/history/2026-11-02/scripts/train_0040_reliable_gru.py",
+      "last_modified": "2026-11-02T21:39:12+08:00",
+      "sha256": "a7a596f40b62d668367db8e0e86be0a6f73b9d26dce277afc1416e448ee72647",
+      "size": 14417,
+      "git_blob_sha1": "94966d5afab5944b3d45d2a5c1d6a520d7f6364b"
+    },
+    {
+      "source": "workspace/work/train_0040_fiveyear_operator.py",
+      "destination": "docs/history/2026-11-02/scripts/train_0040_fiveyear_operator.py",
+      "last_modified": "2026-11-02T22:13:12+08:00",
+      "sha256": "d615ae5b01c1c4513afa83b62311699ba74c1573f1956afac3c286452f604f6f",
+      "size": 15126,
+      "git_blob_sha1": "a86467ecb417fe22f5207a56c21df9d9c26a9f1e"
+    },
+    {
+      "source": "workspace/work/audit_0040_domain_validation.py",
+      "destination": "docs/history/2026-11-02/scripts/audit_0040_domain_validation.py",
+      "last_modified": "2026-11-02T21:53:39+08:00",
+      "sha256": "c6363ce7d399b4d0544d500302175a724ff49e5e857a4c584b5be8077f8e1979",
+      "size": 6121,
+      "git_blob_sha1": "d2d955ebcbb0fd101620a8ce4b97bff9b838dc34"
+    },
+    {
+      "source": "workspace/work/review_official_tutorial.py",
+      "destination": "docs/history/2026-11-02/scripts/review_official_tutorial.py",
+      "last_modified": "2026-11-02T23:06:53+08:00",
+      "sha256": "154ada88c5b1e718de367577f6fef373b76d06920f93062fcf57c3e09233ede1",
+      "size": 4443,
+      "git_blob_sha1": "2edf423634d9afc709c7a82ee771f7ab21b79722"
+    },
+    {
+      "source": "workspace/work/carbonglobe_calibration_math.py",
+      "destination": "docs/history/2026-11-03/scripts/carbonglobe_calibration_math.py",
+      "last_modified": "2026-11-03T12:36:21+08:00",
+      "sha256": "9260a9b324cb5aa8aa0f69a8e3ab498edf94c5626a4f399af35b8f00e442fb6f",
+      "size": 5690,
+      "git_blob_sha1": "3e7c88ab6fd1a7a086b6a8c023845de28bfdb5a3"
+    },
+    {
+      "source": "workspace/work/replay_carbonglobe_calibration.py",
+      "destination": "docs/history/2026-11-03/scripts/replay_carbonglobe_calibration.py",
+      "last_modified": "2026-11-03T12:36:22+08:00",
+      "sha256": "e4779f1380f26a3e37f134dc670784145cba52858705c10c6821a27ccdbf9396",
+      "size": 1535,
+      "git_blob_sha1": "aede8442194c702e581c75251363e3578e78b0e8"
+    },
+    {
+      "source": "workspace/work/train_0040_CT20.py",
+      "destination": "docs/history/2026-11-06/scripts/train_0040_CT20.py",
+      "last_modified": "2026-11-06T20:32:40+08:00",
+      "sha256": "171404ab60bc28b4f90db7ef26dea73a5c5cfb56eddf97670e4352b817c532a8",
+      "size": 6746,
+      "git_blob_sha1": "00e2676b45ed762c5725b8d0e7c45a2c33d083fd"
+    },
+    {
+      "source": "workspace/work/prepare_0040_P9_NR1.py",
+      "destination": "docs/history/2026-11-06/scripts/prepare_0040_P9_NR1.py",
+      "last_modified": "2026-11-06T13:16:02+08:00",
+      "sha256": "a101dbe0957d2fa20e49c91daa4d9a535828a6e81d5896c4a17cb63211adcbed",
+      "size": 4594,
+      "git_blob_sha1": "0f6191d6996d4eb2afd85d3b7f8b6712599392f6"
+    },
+    {
+      "source": "workspace/work/replay_0040_P9.py",
+      "destination": "docs/history/2026-11-06/scripts/replay_0040_P9.py",
+      "last_modified": "2026-11-06T13:16:02+08:00",
+      "sha256": "ac180d102f2f3c02a90eb47cc2e6077e58c0cb4b13151e075831549142effb35",
+      "size": 1578,
+      "git_blob_sha1": "aa0cbbff982f7b6b561954a2ce6d380c095674f7"
+    },
+    {
+      "source": "workspace/work/carbonglobe_feedback.py",
+      "destination": "docs/history/2026-11-06/scripts/carbonglobe_feedback.py",
+      "last_modified": "2026-11-06T20:23:20+08:00",
+      "sha256": "c04fca3d28ff488ddede89c1f69ac2ab766cfc0da41101104fa597bf32e7fce5",
+      "size": 6440,
+      "git_blob_sha1": "4e1b3deac1f3cd88e82d4f2bf79b717fe2a32fff"
+    },
+    {
+      "source": "workspace/work/train_0040_CT20_age.py",
+      "destination": "docs/history/2026-11-07/scripts/train_0040_CT20_age.py",
+      "last_modified": "2026-11-07T10:56:08+08:00",
+      "sha256": "6a290ec3619ba65ed095df5a9968f87c6b55053cbcf2a5a373d712002dcffe31",
+      "size": 6949,
+      "git_blob_sha1": "7ebf6db6fb5760a6d1f03a85e3064759a4b1b12a"
+    },
+    {
+      "source": "workspace/work/prepare_0040_P12_site_prior.py",
+      "destination": "docs/history/2026-11-07/scripts/prepare_0040_P12_site_prior.py",
+      "last_modified": "2026-11-07T16:38:28+08:00",
+      "sha256": "04ba875f925b423d80bd7a730fa77b371be1a3b2b1d9c261515b1896aefc8ebd",
+      "size": 5653,
+      "git_blob_sha1": "82b5a1f77779ba599691cec1ea4f2e0130a03505"
+    },
+    {
+      "source": "workspace/work/replay_0040_P12.py",
+      "destination": "docs/history/2026-11-07/scripts/replay_0040_P12.py",
+      "last_modified": "2026-11-07T16:38:57+08:00",
+      "sha256": "e397b04d1bb9ee3e3949362685d7d32fa992d8007d3d6122495189939f44ad76",
+      "size": 1619,
+      "git_blob_sha1": "f506d11e509d7730ab9987d97c759fc51b1b7475"
+    },
+    {
+      "source": "workspace/work/train_0040_FF1262_AGB.py",
+      "destination": "docs/history/2026-11-08/scripts/train_0040_FF1262_AGB.py",
+      "last_modified": "2026-11-08T14:33:38+08:00",
+      "sha256": "7bd9173b0e5a02e687a9216249c78264ee2a20980fb68b96dab38e1262e0273b",
+      "size": 10510,
+      "git_blob_sha1": "066f9d8834d3d0b2fd87e6f47623ce414a5eea97"
+    },
+    {
+      "source": "workspace/work/train_0040_EXT_profile_full.py",
+      "destination": "docs/history/2026-11-08/scripts/train_0040_EXT_profile_full.py",
+      "last_modified": "2026-11-08T15:04:48+08:00",
+      "sha256": "6d5c3c23ab9adf03f583502d2e2b8a69e2945deac09c041bd0013b2e7a16911b",
+      "size": 8229,
+      "git_blob_sha1": "c253ee37cad734fc3d617b72405da4a659f0328f"
+    },
+    {
+      "source": "workspace/work/train_0040_Huber_AGB.py",
+      "destination": "docs/history/2026-11-08/scripts/train_0040_Huber_AGB.py",
+      "last_modified": "2026-11-08T19:01:28+08:00",
+      "sha256": "7045bd1b80bf257f5faaf40fda588634ef708ebabba1cd1ab6beffcc7bbc7868",
+      "size": 5631,
+      "git_blob_sha1": "19b8768e73bbf702917c98e43f74f23a8bb9aa78"
+    },
+    {
+      "source": "workspace/work/train_0040_FF1262_height.py",
+      "destination": "docs/history/2026-11-09/scripts/train_0040_FF1262_height.py",
+      "last_modified": "2026-11-09T01:47:15+08:00",
+      "sha256": "74b7c7e66d7cb06a44d8d39bb0576b4e68b5d18b8423f38a256d08c0389388f8",
+      "size": 10768,
+      "git_blob_sha1": "649fb6f537f4ac2a484e0278a381100d72002d5a"
+    },
+    {
+      "source": "workspace/work/train_0040_log_agb_profile.py",
+      "destination": "docs/history/2026-11-09/scripts/train_0040_log_agb_profile.py",
+      "last_modified": "2026-11-09T12:51:52+08:00",
+      "sha256": "81dde434659c83ebcf69b44c532b20b71c1c2e6e80bd33d03dd0e20bfa4360a0",
+      "size": 6718,
+      "git_blob_sha1": "f784194e8c83fb483e95567a581ac172fc20fe07"
+    },
+    {
+      "source": "workspace/work/train_0040_noCO2_height_full.py",
+      "destination": "docs/history/2026-11-09/scripts/train_0040_noCO2_height_full.py",
+      "last_modified": "2026-11-09T21:44:07+08:00",
+      "sha256": "760db52213d11d70bdfecff500bdf68f06fd084a35829f26816ffa1549442c5b",
+      "size": 6890,
+      "git_blob_sha1": "e7418d28728e69ecdf88d412f3ea4a4c9fd1ae75"
+    },
+    {
+      "source": "workspace/work/train_0040_allometric_AGB_profile.py",
+      "destination": "docs/history/2026-11-11/scripts/train_0040_allometric_AGB_profile.py",
+      "last_modified": "2026-11-11T14:01:05+08:00",
+      "sha256": "3beb297ad530a890424fa31269faa4c028a10c38bc88ec7388faa1c7a388bcd9",
+      "size": 6363,
+      "git_blob_sha1": "1b0327e7ff2f27b2931ce1e15a40e80f3910194b"
+    },
+    {
+      "source": "workspace/work/train_0040_chronoresidual_AGB.py",
+      "destination": "docs/history/2026-11-11/scripts/train_0040_chronoresidual_AGB.py",
+      "last_modified": "2026-11-11T18:32:37+08:00",
+      "sha256": "6069dfa4aef1078f2dfb86213c5eb53e813c0f2e005a3943985af246aa9ce049",
+      "size": 8696,
+      "git_blob_sha1": "86d5f5741400faf4f74742c5e7e9d0832fc12138"
+    },
+    {
+      "source": "workspace/work/train_0040_soil7_mixed_domain.py",
+      "destination": "docs/history/2026-11-11/scripts/train_0040_soil7_mixed_domain.py",
+      "last_modified": "2026-11-11T19:14:32+08:00",
+      "sha256": "9824b287516d638447c56ab5d73b70f52d396a4a1d12b81aabde919bba29e0ed",
+      "size": 11184,
+      "git_blob_sha1": "8d96c940848380e7731c81d4451221cbf39c7fec"
+    },
+    {
+      "source": "workspace/work/train_0040_reference_weather.py",
+      "destination": "docs/history/2026-11-12/scripts/train_0040_reference_weather.py",
+      "last_modified": "2026-11-12T11:45:31+08:00",
+      "sha256": "fa1b4326a1fc02b350a94178292a245544b3b99ad24ae7b6d3ebbdd62564f2df",
+      "size": 15516,
+      "git_blob_sha1": "dbc57ea0e53e12dc0ae70fcdc7b82970eea0cbb1"
+    },
+    {
+      "source": "workspace/work/train_0040_water_balance_AGB.py",
+      "destination": "docs/history/2026-11-12/scripts/train_0040_water_balance_AGB.py",
+      "last_modified": "2026-11-12T18:28:17+08:00",
+      "sha256": "ba1ff42b3eab92bf7f4bb9296bcf8269c428b8a795ec282d83ecac87b65e64ff",
+      "size": 15424,
+      "git_blob_sha1": "f5b94ab62c212197a5f78ef835a0c1e5826a3993"
+    },
+    {
+      "source": "workspace/work/train_0040_weather_scale_robust_40_AGB.py",
+      "destination": "docs/history/2026-11-12/scripts/train_0040_weather_scale_robust_40_AGB.py",
+      "last_modified": "2026-11-12T19:06:40+08:00",
+      "sha256": "a96c858c5a07a554dcbbfaea6e762dae416df62f2d59b8e1f835a760df763d75",
+      "size": 10255,
+      "git_blob_sha1": "f807f5757737d84cde7cabc76a65a6e5a41b2ee2"
+    },
+    {
+      "source": "workspace/work/train_0040_solar_level_relative_AGB.py",
+      "destination": "docs/history/2026-11-13/scripts/train_0040_solar_level_relative_AGB.py",
+      "last_modified": "2026-11-13T16:38:58+08:00",
+      "sha256": "93350c24df03c518784a30b07b8a93e4f3a0461cb80569e7572f86e2eea29cc9",
+      "size": 9454,
+      "git_blob_sha1": "e6a318c553df8207c2acfc5837d64243549610e6"
+    },
+    {
+      "source": "workspace/work/audit_0040_public_climate_sources.py",
+      "destination": "docs/history/2026-11-13/scripts/audit_0040_public_climate_sources.py",
+      "last_modified": "2026-11-13T16:57:02+08:00",
+      "sha256": "14d5af8980cd60c65866f816f8b1ebb2ea4ae6a56b708de1c966f70c219ab81d",
+      "size": 6406,
+      "git_blob_sha1": "7fba0183f30975138ad72c7655e9978e1f83c165"
+    },
+    {
+      "source": "workspace/work/train_ecophysnet_safe_agb_20261114.py",
+      "destination": "docs/history/2026-11-14/scripts/train_ecophysnet_safe_agb_20261114.py",
+      "last_modified": "2026-11-14T14:47:04+08:00",
+      "sha256": "d729f4cbbdc6b73b20942b784b9a10b5f3e0bd90a29695c66928fe6c4df14361",
+      "size": 13010,
+      "git_blob_sha1": "cbc3215f743b4c74134b9f145ae0b841abf94713"
+    },
+    {
+      "source": "workspace/work/ecophysnet_safe_features_20261114.py",
+      "destination": "docs/history/2026-11-14/scripts/ecophysnet_safe_features_20261114.py",
+      "last_modified": "2026-11-14T14:36:14+08:00",
+      "sha256": "eb9b11ed2cad36bf34020acdef881a8d2c92ccc8da121a816c1c200a7d3c373d",
+      "size": 6381,
+      "git_blob_sha1": "76a247c61ca1efa5ea45ef3f7ba133c6e20e02ca"
+    },
+    {
+      "source": "workspace/work/extend_ecophysnet_safe_agb_20261114.py",
+      "destination": "docs/history/2026-11-14/scripts/extend_ecophysnet_safe_agb_20261114.py",
+      "last_modified": "2026-11-14T14:55:26+08:00",
+      "sha256": "7f00099ef6bffea20e2df1e00bc1fb3097d3cf2c12039bd44beb0f506aa7c544",
+      "size": 7512,
+      "git_blob_sha1": "999fff34bee0f6cf6d4de966f6dc2aaf6b858bb8"
+    },
+    {
+      "source": "workspace/work/verify_ecophysnet_extended_agb_20261114.py",
+      "destination": "docs/history/2026-11-14/scripts/verify_ecophysnet_extended_agb_20261114.py",
+      "last_modified": "2026-11-14T15:02:39+08:00",
+      "sha256": "c7b1305a71b0d43b645f21a8dc3a761f2176b0c19bf2d51e6820f61f55c5a28a",
+      "size": 3846,
+      "git_blob_sha1": "d69140ae96f51f77b78601aa91132b1a16d39148"
+    },
+    {
+      "source": "workspace/work/last_model_train_20261115.py",
+      "destination": "docs/history/2026-11-15/scripts/last_model_train_20261115.py",
+      "last_modified": "2026-11-15T03:39:58+08:00",
+      "sha256": "de3b4b0952a214cdd9151636b8c7855aa1ab0530e4df6ad90a9bc6b05a3b0cdf",
+      "size": 11965,
+      "git_blob_sha1": "02b33377fb57799522374513707c98ec7da7637c"
+    },
+    {
+      "source": "workspace/work/last_model_replay_20261115.py",
+      "destination": "docs/history/2026-11-15/scripts/last_model_replay_20261115.py",
+      "last_modified": "2026-11-15T03:49:04+08:00",
+      "sha256": "6bd351616088a4dd40cb5e54fc34552c58e63b64de02f27a003c2d7f78c51fc0",
+      "size": 2540,
+      "git_blob_sha1": "b0d31524d3c28191e90c8b066634b53871aa0459"
+    },
+    {
+      "source": "workspace/work/github_release_anchor15_replay.py",
+      "destination": "docs/history/2026-11-15/scripts/github_release_anchor15_replay.py",
+      "last_modified": "2026-11-15T11:38:48+08:00",
+      "sha256": "f78e9e13eb4ffe8f26ab67efd96851388f1e92f692cac08f4a3e5fd8271fe3c6",
+      "size": 1990,
+      "git_blob_sha1": "602b4770ea31651f108b3438b949115c30535c64"
+    }
+  ]
+}
