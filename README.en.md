@@ -42,4 +42,13 @@ We used public leaderboard feedback to select blends and calibrate forecasts. Ea
 | [Twenty milestones](docs/history/2026-11-15/reports/2026-11-15_GitHub公榜里程碑发布记录.md) · [Releases](https://github.com/Oblivionis028/CarbonGlobe2026/releases) | Archived submissions, public scores, sources, and timestamps |
 | [Earlier training workflow](docs/baseline_workflow.md) · [Experiment archive](docs/history/README.md) · [Changelog](CHANGELOG.md) | Historical baselines, training commands, and experiment notes |
 
-Sources include the [Kaggle competition](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge), the [CarbonGlobe dataset and baselines](https://github.com/zhwang0/carbon-globe), [Lucas Bruzzone’s leaderboard blend](https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060), and [Agnuxo1’s age reference](https://github.com/Agnuxo1/carbonglobe-emulator-2026).
+## References
+
+1. Z. Wang et al. *CarbonGlobe: A Global-Scale, Multi-Decade Dataset and Benchmark for Carbon Forecasting in Forest Ecosystems*. NeurIPS 2025, Datasets and Benchmarks Track. [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0b82662b6c32e887bb252a74d8cb2d5e-Abstract-Datasets_and_Benchmarks_Track.html) · [Dataset](https://huggingface.co/datasets/ai-spatial/CarbonGlobe) · [Baseline code](https://github.com/zhwang0/carbon-globe)
+2. L. Ma et al. *Global evaluation of the Ecosystem Demography model (ED v3.0)*. Geoscientific Model Development, 15(5), 1971–1994, 2022. [Paper](https://gmd.copernicus.org/articles/15/1971/2022/)
+3. G. Ke et al. *LightGBM: A Highly Efficient Gradient Boosting Decision Tree*. NeurIPS 2017. [Paper](https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html)
+4. K. Cho et al. *Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation*. EMNLP 2014, 1724–1734. [GRU paper](https://aclanthology.org/D14-1179/)
+5. A. Vaswani et al. *Attention Is All You Need*. NeurIPS 2017. [Transformer paper](https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html)
+6. IEEE Big Data Cup 2026. *AI Emulation Challenge*. [Kaggle competition](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge)
+7. Lucas Bruzzone. *CarbonGlobe: from 0.142 to 0.060*. [Kaggle notebook on leaderboard blending](https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060)
+8. Francisco Angulo de Lafuente (Agnuxo1). *Technical report — IEEE BigData Cup 2026, AI Emulation Challenge (CarbonGlobe)*. 2026. [Age-reference report](https://github.com/Agnuxo1/carbonglobe-emulator-2026/blob/master/TECHNICAL_REPORT.md) · [Code](https://github.com/Agnuxo1/carbonglobe-emulator-2026)

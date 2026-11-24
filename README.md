@@ -42,4 +42,13 @@
 | [20 个里程碑](docs/history/2026-11-15/reports/2026-11-15_GitHub公榜里程碑发布记录.md) · [Releases](https://github.com/Oblivionis028/CarbonGlobe2026/releases) | 历次封存提交、公开分数及提交和发布时刻 |
 | [前期训练流程](docs/baseline_workflow.md) · [实验档案](docs/history/README.md) · [变更记录](CHANGELOG.md) | 历史基线、训练命令和实验记录 |
 
-数据与方法来源见 [Kaggle 竞赛](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge)、[CarbonGlobe 数据集和基线](https://github.com/zhwang0/carbon-globe)、[Lucas Bruzzone 的公榜融合](https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060)及 [Agnuxo1 的林龄参考实现](https://github.com/Agnuxo1/carbonglobe-emulator-2026)。
+## 参考文献
+
+1. Z. Wang et al. *CarbonGlobe: A Global-Scale, Multi-Decade Dataset and Benchmark for Carbon Forecasting in Forest Ecosystems*. NeurIPS 2025, Datasets and Benchmarks Track. [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0b82662b6c32e887bb252a74d8cb2d5e-Abstract-Datasets_and_Benchmarks_Track.html) · [数据集](https://huggingface.co/datasets/ai-spatial/CarbonGlobe) · [基线代码](https://github.com/zhwang0/carbon-globe)
+2. L. Ma et al. *Global evaluation of the Ecosystem Demography model (ED v3.0)*. Geoscientific Model Development, 15(5), 1971–1994, 2022. [论文](https://gmd.copernicus.org/articles/15/1971/2022/)
+3. G. Ke et al. *LightGBM: A Highly Efficient Gradient Boosting Decision Tree*. NeurIPS 2017. [论文](https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html)
+4. K. Cho et al. *Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation*. EMNLP 2014, 1724–1734. [GRU 论文](https://aclanthology.org/D14-1179/)
+5. A. Vaswani et al. *Attention Is All You Need*. NeurIPS 2017. [Transformer 论文](https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html)
+6. IEEE Big Data Cup 2026. *AI Emulation Challenge*. [Kaggle 竞赛页面](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge)
+7. Lucas Bruzzone. *CarbonGlobe: from 0.142 to 0.060*. [Kaggle 公榜融合笔记](https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060)
+8. Francisco Angulo de Lafuente (Agnuxo1). *Technical report — IEEE BigData Cup 2026, AI Emulation Challenge (CarbonGlobe)*. 2026. [林龄参考技术报告](https://github.com/Agnuxo1/carbonglobe-emulator-2026/blob/master/TECHNICAL_REPORT.md) · [代码](https://github.com/Agnuxo1/carbonglobe-emulator-2026)
