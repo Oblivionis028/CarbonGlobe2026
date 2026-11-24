@@ -2,12 +2,19 @@
 
 [简体中文](README.md) · English
 
-Feng Zizhe (冯子哲) and I entered the IEEE Big Data Cup 2026 CarbonGlobe AI Emulation Challenge as **Aether**. I study biotechnology at Hainan Normal University. Zizhe is with 湖北科创学院（隆中） at Hubei University of Arts and Science.
+This repository documents **Aether**'s entry in the CarbonGlobe AI Emulation Challenge at IEEE Big Data Cup 2026. It includes the competition solution, experimental results, and materials for reproducing the final blend.
 
-We used the initial forest states and future environmental sequences to predict year-40 canopy height and aboveground biomass (AGB) under SSP1-2.6 and SSP5-8.5. Our training targets came from CarbonGlobe's Ecosystem Demography simulations.
+We used initial forest states and future environmental sequences to predict year-40 canopy height and aboveground biomass (AGB) under SSP1-2.6 and SSP5-8.5. Training targets came from CarbonGlobe's Ecosystem Demography simulations.
 
-- **Top eight in the final evaluation.** The organizers confirmed our place after rerunning each team's submitted model weights on a held-out test set.
-- **0.055 normalized MSE on the Kaggle public leaderboard.** Our first LightGBM baseline scored 0.275. The final blend was submission `58366747`. [Final release](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [Submission record](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
+- **Top eight in the final evaluation.** The organizers confirmed Aether as a finalist after rerunning the submitted models on a held-out test set.
+- **0.055 normalized MSE on the Kaggle public leaderboard.** The first LightGBM baseline scored 0.275. The final blend was submission `58366747`. [Final release](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [Submission record](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
+
+## Team Aether
+
+| Member | Affiliation |
+| --- | --- |
+| [Oblivionis028](https://github.com/Oblivionis028) | Hainan Normal University, Biotechnology |
+| Feng Zizhe (冯子哲) | Hubei University of Arts and Science, 湖北科创学院（隆中） |
 
 ## Final solution
 
