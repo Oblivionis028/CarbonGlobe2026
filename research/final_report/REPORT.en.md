@@ -18,7 +18,7 @@ P8 calibrates archived model outputs using public leaderboard feedback. The seco
 
 ![Archived prediction pipeline and ProfileGRU network architecture](figures/01s_network_architecture.png)
 
-**Model architecture.** The upper panel traces the archived predictions through the ensemble and calibration steps. The dashed path in the lower panel adds the initial-state values to the predicted changes. Layer dimensions were checked against the saved weights. [SVG](figures/01s_network_architecture.svg)
+**Model architecture.** (a) ProfileGRU unfolded over annual steps. The dashed edge adds scaled initial height and biomass to the predicted changes. (b) Calibrated ensemble forecasts and the same-site age reference enter the final 85:15 blend. Layer dimensions were checked against the saved weights. [SVG](figures/01s_network_architecture.svg)
 
 ## What changed across scenarios
 

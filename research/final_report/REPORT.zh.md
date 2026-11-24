@@ -18,7 +18,7 @@ P8 用公榜反馈校准封存模型的预测。另一条分支取同地点不�
 
 ![0.055 版本的预测链路与 ProfileGRU 结构](figures/01s_network_architecture.png)
 
-**网络结构图**　上图为封存预测到最终提交的计算路径。下图中虚线标出初态到预测终点的连接，层宽已与封存权重核对。[SVG](figures/01s_network_architecture.svg)
+**网络结构图**　(a) ProfileGRU 按年展开，虚线将缩放后的初始树高和地上生物量加到网络预测的变化量上。(b) 封存预测经校准后，与同地点林龄参考按 85:15 融合。层宽已与封存权重核对。[SVG](figures/01s_network_architecture.svg)
 
 ## 这次融合对两种情景的影响
 

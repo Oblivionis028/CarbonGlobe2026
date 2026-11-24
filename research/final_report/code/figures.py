@@ -9,7 +9,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, LogNorm
 from matplotlib.lines import Line2D
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
+from matplotlib.patches import Circle, FancyArrowPatch, Polygon, Rectangle
 from matplotlib.path import Path as PlotPath
 from matplotlib.text import Text
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
@@ -126,134 +126,185 @@ def score_and_blend(database, out):
     export(fig, out, "01_score_and_blend")
 
 
-def architecture_surface(ax, bounds, fill, edge, *, radius=1.2, zorder=3):
+def architecture_operator(ax, bounds, title, detail, *, fill, edge):
     x, y, width, height = bounds
-    ax.add_patch(FancyBboxPatch(
-        (x, y), width, height, boxstyle=f"round,pad=0,rounding_size={radius}",
-        facecolor=fill, edgecolor=edge, linewidth=.8, zorder=zorder,
-    ))
-
-
-def architecture_card(ax, bounds, title, details, colors):
-    fill, edge, heading, body = colors
-    architecture_surface(ax, bounds, fill, edge)
-    x, y, _, height = bounds
-    ax.text(x + 1.35, y + height - 1.0, title, va="top", fontsize=13,
-            fontweight="bold", color=heading, zorder=4)
-    ax.text(x + 1.35, y + height - 3.65, details, va="top", fontsize=10.5,
-            color=body, linespacing=1.12, zorder=4)
+    ax.add_patch(Rectangle((x, y), width, height, facecolor=fill, edgecolor=edge,
+                           linewidth=.65, zorder=3))
+    ax.text(x + width / 2, y + height * .66, title, ha="center", va="center",
+            fontsize=8.0, fontweight="bold", zorder=4)
+    ax.text(x + width / 2, y + height * .29, detail, ha="center", va="center",
+            fontsize=6.8, color=MUTED, linespacing=1.05, zorder=4)
 
 
 def architecture_arrow(ax, *points, color, dashed=False):
     ax.add_patch(FancyArrowPatch(
-        path=PlotPath(points), color=color, arrowstyle="-|>", linewidth=1.25,
-        mutation_scale=10, linestyle=(0, (4, 3)) if dashed else "-",
+        path=PlotPath(points), color=color, arrowstyle="-|>", linewidth=.84,
+        mutation_scale=7, linestyle=(0, (3, 2)) if dashed else "-",
         capstyle="round", joinstyle="round", zorder=2,
     ))
 
 
-def model_architecture(metadata, out):
-    fig = plt.figure(figsize=(12, 8))
-    ax = fig.add_axes([0, 0, 1, 1])
-    ax.set(xlim=(0, 120), ylim=(0, 80))
-    ax.set_axis_off()
+def architecture_sum(ax, x, y):
+    ax.add_patch(Circle((x, y), 1.72, facecolor="white", edgecolor=TEAL,
+                        linewidth=.75, zorder=3))
+    ax.text(x, y, "+", color=TEAL, ha="center", va="center", fontsize=8.3, zorder=4)
 
-    night = "#142c3a"
-    forecast_cards = ("#244657", "#426679", "#f7fafc", "#d5e6ed")
-    reference_cards = ("#493b37", "#725c4e", "#fff6ed", "#f4dbc4")
-    drivers = ("#eef4f8", "#c9d9e3", INK, MUTED)
-    states = ("#fbf2e8", "#e0cbb7", "#5b3f2b", "#725441")
-    recurrent = ("#e6f3ee", "#a7cdbf", "#1a5347", "#3d6259")
-    reference_line = "#f3bf95"
-    forecast_line = "#a9d5ef"
-    state_line = "#9a6345"
 
-    architecture_surface(ax, (2, 48.5, 116, 29.5), night, "none", radius=2.3, zorder=0)
-    ax.text(6, 74.7, "Final submission", va="center", fontsize=20, fontweight="bold",
-            color="#f7fafc")
+def profile_gru_architecture(ax, gru):
+    monthly = gru["monthly_gru_width"]
+    hidden = gru["annual_gru_width"]
+    years = gru["years"]
+    local = gru["local_state_values"]
+    profile = gru["age_profile_values"]
+    context = local + profile
+    time_codes = gru["annual_time_codes"]
+    zeros = gru["annual_zero_slots"]
+    annual = monthly + context + time_codes + zeros
 
+    ax.text(4, 86.1, "(a)  ProfileGRU branch", va="center", fontsize=11, fontweight="bold")
+    ax.text(156, 86.1, "One site, scenario and starting age", va="center", ha="right",
+            fontsize=7.2, color=MUTED)
+    ax.hlines(81.8, 4, 156, color=GRID, linewidth=.7)
+
+    ax.text(5, 78.0, r"Monthly drivers $\mathbf{X}_t$", va="center", fontsize=7.8, fontweight="bold")
+    ax.add_patch(Rectangle((5.3, 66.7), 13.3, 7.3, facecolor="#e6eff7", edgecolor=BLUE,
+                           linewidth=.65))
+    ax.vlines(np.linspace(5.3, 18.6, 8)[1:-1], 66.7, 74.0, color="#a9bfd1", linewidth=.36)
+    ax.hlines(np.linspace(66.7, 74.0, 5)[1:-1], 5.3, 18.6, color="#a9bfd1", linewidth=.36)
+    ax.text(11.95, 63.8, f"{gru['months_per_year']} × {gru['forcing_features_per_month']}",
+            ha="center", va="center", fontsize=7.4, color=BLUE)
+    architecture_arrow(ax, (18.8, 70.4), (22.8, 70.4), color=BLUE)
+    architecture_operator(ax, (23, 65.9, 20, 9), "Monthly GRU", f"{monthly} hidden units",
+                          fill="#edf4f9", edge=BLUE)
+    architecture_arrow(ax, (43.2, 70.4), (55.8, 70.4), (55.8, 62.35), color=BLUE)
+    ax.text(54.2, 75.2, r"Last-month state $\mathbf{z}_t$", ha="center", va="center",
+            fontsize=7.1, color=BLUE)
+
+    ax.text(5, 60.2, r"Initial context $\mathbf{c}$", va="center", fontsize=7.8, fontweight="bold")
+    local_width = 16 * local / context
+    ax.add_patch(Rectangle((5.3, 51.65), local_width, 4.3, facecolor="#eac8ae",
+                           edgecolor=SAND, linewidth=.65))
+    ax.add_patch(Rectangle((5.3 + local_width, 51.65), 16 - local_width, 4.3,
+                           facecolor="#f8ece2", edgecolor=SAND, linewidth=.65))
+    ax.text(5.3, 49.3, f"{local} local values\n{profile} age-profile values", va="top",
+            fontsize=6.8, color=MUTED, linespacing=1.08)
+
+    architecture_arrow(ax, (21.5, 53.8), (41, 53.8), (41, 57.7), (44.6, 57.7), color=SAND)
+    ax.add_patch(Circle((26.9, 53.8), .34, facecolor=SAND, edgecolor="none", zorder=3))
+    architecture_arrow(ax, (26.9, 53.8), (26.9, 44.5), (30.8, 44.5), color=SAND)
+    architecture_operator(ax, (31, 39.05, 24.4, 10.9), "Initial projection",
+                          f"Add normalized log-age\n{context + gru['initial_age_code']} → {hidden} · "
+                          f"{gru['initial_projection_activation']}", fill="#fbf2e9", edge=SAND)
+
+    ax.add_patch(Rectangle((44.8, 53.3), 22.1, 8.85, facecolor="#f3eff7",
+                           edgecolor=PLUM, linewidth=.65, zorder=3))
+    ax.text(55.85, 58.6, rf"$\mathbf{{u}}_t=[\mathbf{{z}}_t,\mathbf{{c}},\tau_t,\mathbf{{0}}_{zeros}]$",
+            ha="center", va="center", fontsize=7.9, zorder=4)
+    ax.text(55.85, 55.38, f"{annual} features", ha="center", va="center", fontsize=6.8,
+            color=MUTED, zorder=4)
+    ax.text(55.85, 51.0, rf"$\tau_t$: {time_codes} time codes", ha="center", va="center",
+            fontsize=6.7, color=MUTED)
+
+    ax.text(92, 73.25, r"$\mathbf{h}_t=\mathrm{GRUCell}(\mathbf{u}_t,\mathbf{h}_{t-1})$",
+            ha="center", va="center", fontsize=9.6)
+    ax.text(92, 68.3, f"{hidden} hidden units · shared weights · $T={years}$ steps",
+            ha="center", va="center", fontsize=7.2, color=MUTED)
+    ax.text(137, 73.25, r"$\hat{\mathbf{y}}_T=\mathbf{s}_0+\Delta_T$",
+            ha="center", va="center", fontsize=9.6, color=TEAL)
+    ax.text(137, 68.3, "Scaled height and AGB", ha="center", va="center",
+            fontsize=7.2, color=MUTED)
+    steps = [(68, "Year 1", r"$\mathbf{u}_1$"), (86, "Year $t$", r"$\mathbf{u}_t$"),
+             (104, f"Year {years}", r"$\mathbf{u}_T$")]
+    ax.hlines(57.7, 66.9, 110, color=PLUM, linewidth=.84, zorder=2)
+    ax.text(81.5, 60.35, r"Per-year inputs $\mathbf{u}_{1:T}$", ha="center", va="center",
+            fontsize=7.1, color=PLUM)
+    for left, step, feature in steps:
+        center = left + 6
+        ax.add_patch(Rectangle((left, 40.35), 12, 8.3, facecolor="#eee8f4", edgecolor=PLUM,
+                               linewidth=.65, zorder=3))
+        ax.text(center, 44.5, "GRUCell", ha="center", va="center", fontsize=8.05,
+                fontweight="bold", zorder=4)
+        architecture_arrow(ax, (center, 57.7), (center, 48.85), color=PLUM)
+        ax.text(center + 1.4, 52.8, feature, ha="left", va="center", fontsize=7.5, color=PLUM)
+        ax.text(center, 37.9, step, ha="center", va="center", fontsize=7.1, color=MUTED)
+
+    architecture_arrow(ax, (55.6, 44.5), (67.8, 44.5), color=PLUM)
+    ax.text(61.6, 47.15, r"$\mathbf{h}_0$", ha="center", va="center", fontsize=7.6, color=PLUM)
+    for start, end in ((80, 86), (98, 104)):
+        architecture_arrow(ax, (start + .17, 44.5), (end - .17, 44.5), color=PLUM)
+        ax.text((start + end) / 2, 47.15, r"$\cdots$", ha="center", va="center", fontsize=7.7, color=PLUM)
+
+    architecture_operator(ax, (119.7, 40.05, 16.1, 8.9), "MLP head",
+                          f"{hidden} → {gru['head_hidden']} → {gru['head_output']}\n"
+                          f"{gru['head_activation']}", fill="#e7f2eb", edge=TEAL)
+    architecture_arrow(ax, (116.18, 44.5), (119.52, 44.5), color=PLUM)
+    ax.text(117.85, 47.2, r"$\mathbf{h}_T$", ha="center", va="center", fontsize=7.3, color=PLUM)
+    architecture_arrow(ax, (135.98, 44.5), (138.85, 44.5), color=TEAL)
+    ax.text(137.45, 47.45, r"$\Delta_T$", ha="center", va="center", fontsize=7.4, color=TEAL)
+    architecture_sum(ax, 140.75, 44.5)
+    architecture_arrow(ax, (142.67, 44.5), (146.55, 44.5), color=TEAL)
+    ax.add_patch(Rectangle((146.75, 42.75), 4.2, 3.5, facecolor="#b5dbca", edgecolor=TEAL,
+                           linewidth=.65, zorder=3))
+    ax.add_patch(Rectangle((150.95, 42.75), 4.2, 3.5, facecolor="#e3f0e8", edgecolor=TEAL,
+                           linewidth=.65, zorder=3))
+    ax.text(151, 49.0, r"$\hat{\mathbf{y}}_T$", ha="center", va="center",
+            fontsize=8.8, color=TEAL)
+    architecture_arrow(ax, (5.3, 31.7), (140.75, 31.7), (140.75, 42.55), color=SAND, dashed=True)
+    ax.text(5.3, 34.55, r"$\mathbf{s}_0$  Scaled initial height and AGB", va="center",
+            fontsize=7.4, color="#875137")
+
+
+def competition_architecture(ax, metadata):
     final, lb3, p1, p8 = (metadata[key] for key in ("final", "lb3", "p1", "p8"))
-    architecture_card(ax, (6, 62, 22, 8.6), "Frozen forecasts",
-                      "LightGBM · GRU\nTransformer · attention", forecast_cards)
-    architecture_card(ax, (31.3, 62, 15.2, 8.6), "LB3",
-                      f"Signed blend\n{lb3['archived_candidates_in_signed_blend']} predictions", forecast_cards)
-    architecture_card(ax, (49.6, 62, 15.2, 8.6), "P1",
-                      f"Height × {p1['height_multiplier']:.5f}", forecast_cards)
-    architecture_card(ax, (68, 62, 17, 8.6), "P8",
-                      f"{p8['per_scenario_target_amplitude_directions']} scale adjustments\n"
-                      f"{p8['target_shape_directions']} shape adjustments", forecast_cards)
-    for start, end in ((28, 31.3), (46.5, 49.6), (64.8, 68)):
-        architecture_arrow(ax, (start + .15, 66.3), (end - .15, 66.3), color=forecast_line)
+    ax.hlines(28.4, 4, 156, color=GRID, linewidth=.7)
+    ax.text(4, 24.8, "(b)  Final ensemble and age reference", va="center", fontsize=10.3,
+            fontweight="bold")
 
-    architecture_card(ax, (6, 52, 33, 8.2), "Same-site age profile",
-                      "Provided initial states", reference_cards)
-    architecture_card(ax, (42.5, 52, 42.5, 8.2), "Log-age interpolation",
-                      f"Reference at starting age + {final['year']} years", reference_cards)
-    architecture_arrow(ax, (39.15, 56.1), (42.35, 56.1), color=reference_line)
-    architecture_arrow(ax, (85.15, 66.3), (95.35, 66.3), color=forecast_line)
-    architecture_arrow(ax, (85.15, 56.1), (95.35, 56.1), color=reference_line)
-    ax.text(90.25, 68.55, f"{final['weight_p8']:.0%}", ha="center", va="center",
-            fontsize=13, fontweight="bold", color=forecast_line)
-    ax.text(90.25, 58.35, f"{final['weight_age_reference']:.0%}", ha="center", va="center",
-            fontsize=13, fontweight="bold", color=reference_line)
+    ax.text(5, 18.7, "Archived forecasts", va="center", fontsize=7.8, fontweight="bold")
+    ax.text(5, 15.4, "LightGBM · GRU · Transformer", va="center", fontsize=7.05, color=MUTED)
+    stages = [
+        (41, 19, "LB3", f"Signed blend · {lb3['archived_candidates_in_signed_blend']}"),
+        (63.8, 18.7, "P1", f"Height × {p1['height_multiplier']:.5f}"),
+        (86.2, 21, "P8 calibration", f"{p8['per_scenario_target_amplitude_directions']} scale · "
+                                       f"{p8['target_shape_directions']} shape"),
+    ]
+    for left, width, title, detail in stages:
+        architecture_operator(ax, (left, 13.9, width, 7.0), title, detail,
+                              fill="#edf4f9", edge=BLUE)
+    for start, end in ((37.1, 41), (60, 63.8), (82.5, 86.2)):
+        architecture_arrow(ax, (start + .17, 17.4), (end - .17, 17.4), color=BLUE)
 
-    architecture_surface(ax, (95.5, 52, 18.5, 18.6), "#c9efdf", "none", radius=1.5)
-    ax.text(104.75, 67.75, f"Year-{final['year']} forecast", ha="center", va="center",
-            fontsize=13, fontweight="bold", color="#164738", zorder=4)
-    ax.text(104.75, 65.0, "Height · AGB", ha="center", va="center", fontsize=10.8,
-            color="#376254", zorder=4)
-    ax.text(104.75, 59.8, f"{final['public_mse']:.3f}", ha="center", va="center",
-            fontsize=26, fontweight="bold", color="#164738", zorder=4)
-    ax.text(104.75, 55.1, "Public MSE", ha="center", va="center", fontsize=10.8,
-            color="#376254", zorder=4)
+    ax.text(5, 8.85, "Same-site initial states", va="center", fontsize=7.8, fontweight="bold")
+    ax.text(5, 5.55, "Across starting ages", va="center", fontsize=7.05, color=MUTED)
+    architecture_arrow(ax, (37.27, 7.6), (40.82, 7.6), color=SAND)
+    ax.add_patch(Rectangle((41, 4.6), 66.2, 6, facecolor="#fbf2e9", edgecolor=SAND, linewidth=.65))
+    ax.text(74.1, 7.6, f"Log-age interpolation at starting age + {final['year']}",
+            ha="center", va="center", fontsize=7.55)
 
-    architecture_surface(ax, (2, 2, 116, 43.5), "#f7fafb", "#d9e5e8", radius=2.3, zorder=0)
-    ax.text(6, 42.05, "ProfileGRU", va="center", fontsize=20, fontweight="bold")
-    ax.text(114, 42.05, "One branch in the LB3 ensemble", ha="right", va="center",
-            fontsize=11.5, color=MUTED)
+    architecture_arrow(ax, (107.38, 17.4), (122.4, 17.4), (122.4, 12.5), (126.18, 12.5), color=BLUE)
+    architecture_arrow(ax, (107.38, 7.6), (128.1, 7.6), (128.1, 10.6), color=SAND)
+    ax.text(114.75, 20, f"{final['weight_p8']:.0%}", ha="center", va="center",
+            fontsize=7.75, fontweight="bold", color=BLUE)
+    ax.text(114.75, 10.12, f"{final['weight_age_reference']:.0%}", ha="center", va="center",
+            fontsize=7.75, fontweight="bold", color="#875137")
+    architecture_sum(ax, 128.1, 12.5)
+    architecture_arrow(ax, (130.0, 12.5), (134.45, 12.5), color=TEAL)
+    ax.text(135, 14.4, f"Year-{final['year']} forecast", va="center", fontsize=8.2,
+            fontweight="bold", color=TEAL)
+    ax.text(135, 10.5, f"Public MSE {final['public_mse']:.3f}", va="center",
+            fontsize=7.1, color=MUTED)
 
-    gru = metadata["profile_gru"]
-    hidden, monthly = gru["annual_gru_width"], gru["monthly_gru_width"]
-    context = gru["local_state_values"] + gru["age_profile_values"]
-    annual = monthly + context + gru["annual_time_codes"] + gru["annual_zero_slots"]
-    architecture_card(ax, (6, 27.4, 19.2, 9.4), "Monthly drivers",
-                      f"{gru['months_per_year']} × {gru['forcing_features_per_month']} per year", drivers)
-    architecture_card(ax, (29, 27.4, 17.6, 9.4), "Monthly GRU",
-                      f"{monthly} hidden units", drivers)
-    architecture_card(ax, (54, 27.4, 22, 9.4), "Annual GRUCell",
-                      f"{annual} inputs · {hidden} hidden\n{gru['years']} annual steps", recurrent)
-    architecture_card(ax, (79.8, 27.4, 14.4, 9.4), "MLP head",
-                      f"{hidden} → {gru['head_hidden']} → {gru['head_output']}\n{gru['head_activation']}", recurrent)
-    architecture_card(ax, (98.3, 27.4, 15.7, 9.4), f"Year-{gru['years']} output",
-                      "Initial state + change\nScaled height · AGB", recurrent)
-    for start, end in ((25.2, 29), (46.6, 54), (76, 79.8), (94.2, 98.3)):
-        architecture_arrow(ax, (start + .15, 32.1), (end - .15, 32.1), color=BLUE)
-    ax.text(50.3, 34.2, "Last month", ha="center", va="center", fontsize=9.3, color=MUTED)
 
-    architecture_arrow(ax, (70.35, 36.95), (70.35, 39.35), (59.65, 39.35),
-                       (59.65, 37.0), color=TEAL)
-    ax.text(65, 40.95, "Recurrent hidden state", ha="center", va="center",
-            fontsize=10.2, color=TEAL)
+def model_architecture(metadata, out):
+    with matplotlib.rc_context({"mathtext.fontset": "stix"}):
+        fig = plt.figure(figsize=(7.4, 4.16))
+        ax = fig.add_axes([0, 0, 1, 1])
+        ax.set(xlim=(0, 160), ylim=(0, 90))
+        ax.set_axis_off()
+        profile_gru_architecture(ax, metadata["profile_gru"])
+        competition_architecture(ax, metadata)
+        export(fig, out, "01s_network_architecture")
 
-    architecture_card(ax, (6, 13, 19.2, 9), "Initial state context",
-                      f"{gru['local_state_values']} local values\n"
-                      f"{gru['age_profile_values']} age-profile values", states)
-    architecture_card(ax, (29, 17.1, 20, 7.8), "Annual context",
-                      f"{context} states + {gru['annual_time_codes']} time codes\n"
-                      f"+ {gru['annual_zero_slots']} zero slots", states)
-    architecture_card(ax, (29, 7.8, 20, 7.8), "Initial projection",
-                      f"{context} states + log age\n"
-                      f"{context + gru['initial_age_code']} → {hidden} · {gru['initial_projection_activation']}", states)
-    architecture_arrow(ax, (25.35, 19.9), (27.15, 19.9), (27.15, 21), (28.85, 21), color=state_line)
-    architecture_arrow(ax, (25.35, 15.6), (27.15, 15.6), (27.15, 11.7), (28.85, 11.7), color=state_line)
-    architecture_arrow(ax, (49.15, 21), (59.5, 21), (59.5, 27.25), color=state_line)
-    architecture_arrow(ax, (49.15, 11.7), (68.5, 11.7), (68.5, 27.25), color=state_line)
-    ax.text(70, 18, "Initial hidden state", va="center", fontsize=10.2, color="#725441")
-    architecture_arrow(ax, (15.6, 12.85), (15.6, 5.3), (106.15, 5.3), (106.15, 27.25),
-                       color=state_line, dashed=True)
-    ax.text(81, 6.85, "Scaled initial height and AGB", ha="center", va="center",
-            fontsize=10.2, color="#725441")
-    export(fig, out, "01s_network_architecture")
 
 
 def scenario_age(result, out):
