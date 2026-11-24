@@ -1,0 +1,61 @@
+{
+  "final": {
+    "year": 40,
+    "weight_p8": 0.85,
+    "weight_age_reference": 0.15,
+    "scale_divisors": [
+      10.90645,
+      3.39567
+    ],
+    "public_mse": 0.055
+  },
+  "lb3": {
+    "archived_candidates_in_signed_blend": 19,
+    "public_mse": 0.064,
+    "profile_gru_ensemble_is_an_input": true,
+    "family_examples": [
+      "LightGBM",
+      "GRU",
+      "Transformer and other attention variants"
+    ]
+  },
+  "p1": {
+    "baseline": "LB3",
+    "height_multiplier": 0.9373579093526583,
+    "public_mse": 0.062
+  },
+  "p8": {
+    "baseline": "P1",
+    "per_scenario_target_amplitude_directions": 4,
+    "target_shape_directions": 2,
+    "public_mse": 0.056
+  },
+  "profile_gru": {
+    "forcing_features_per_month": 136,
+    "months_per_year": 12,
+    "years": 40,
+    "monthly_gru_width": 128,
+    "annual_gru_width": 256,
+    "local_state_values": 7,
+    "age_profile_values": 30,
+    "initial_age_code": 1,
+    "annual_time_codes": 2,
+    "annual_zero_slots": 2,
+    "head_hidden": 128,
+    "head_output": 2,
+    "head_activation": "SiLU",
+    "initial_projection_activation": "tanh",
+    "output_base": "scaled initial height and AGB",
+    "parameters": 473218
+  },
+  "sources": {
+    "lb3": "https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-lb3-rounding-0064",
+    "p1": "https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-p1-height-0062",
+    "p8": "https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-p8-joint-0056",
+    "final": "https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055",
+    "profile_gru": "https://github.com/Oblivionis028/CarbonGlobe2026/blob/2f9ab86f0fa1c5d7007a65e9d2f6e9d071efd4b6/src/carbonglobe/profile_gru.py",
+    "profile_inputs": "https://github.com/Oblivionis028/CarbonGlobe2026/blob/2f9ab86f0fa1c5d7007a65e9d2f6e9d071efd4b6/src/carbonglobe/profile_data.py",
+    "annual_recurrence": "https://github.com/Oblivionis028/CarbonGlobe2026/blob/2f9ab86f0fa1c5d7007a65e9d2f6e9d071efd4b6/src/carbonglobe/v2_closeout.py",
+    "monthly_encoder_and_head": "https://github.com/Oblivionis028/CarbonGlobe2026/blob/2f9ab86f0fa1c5d7007a65e9d2f6e9d071efd4b6/src/carbonglobe/v2.py"
+  }
+}

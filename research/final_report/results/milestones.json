@@ -1,0 +1,147 @@
+{
+  "metric": "normalized MSE displayed by Kaggle",
+  "scope": "20 selected verified milestone submissions, not the exhaustive submission history",
+  "competition": "https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge",
+  "records": [
+    {
+      "label": "First LightGBM",
+      "score": 0.275,
+      "submitted_at_utc8": "2026-10-25T23:20:38.190+08:00",
+      "kaggle_reference": "57634507",
+      "release_tag": "milestone-v1-lightgbm-0275"
+    },
+    {
+      "label": "Recursive GRU",
+      "score": 0.186,
+      "submitted_at_utc8": "2026-10-26T19:15:25.950+08:00",
+      "kaggle_reference": "57664200",
+      "release_tag": "milestone-s2-recursive-0186"
+    },
+    {
+      "label": "Direct GRU",
+      "score": 0.171,
+      "submitted_at_utc8": "2026-10-26T19:15:44.310+08:00",
+      "kaggle_reference": "57664211",
+      "release_tag": "milestone-s3-direct-0171"
+    },
+    {
+      "label": "Equal weights",
+      "score": 0.168,
+      "submitted_at_utc8": "2026-10-27T21:52:34.977+08:00",
+      "kaggle_reference": "57703082",
+      "release_tag": "milestone-c1-equal-0168"
+    },
+    {
+      "label": "C2 ensemble",
+      "score": 0.165,
+      "submitted_at_utc8": "2026-10-27T21:52:44.807+08:00",
+      "kaggle_reference": "57703085",
+      "release_tag": "milestone-c2-anchor-0165"
+    },
+    {
+      "label": "Two-state inverse",
+      "score": 0.131,
+      "submitted_at_utc8": "2026-10-27T22:49:38.073+08:00",
+      "kaggle_reference": "57704583",
+      "release_tag": "milestone-r1-inverse-ha-0131"
+    },
+    {
+      "label": "Seven-state inverse",
+      "score": 0.128,
+      "submitted_at_utc8": "2026-10-27T22:49:48.523+08:00",
+      "kaggle_reference": "57704586",
+      "release_tag": "milestone-r2-inverse-seven-0128"
+    },
+    {
+      "label": "Profile GRU",
+      "score": 0.117,
+      "submitted_at_utc8": "2026-10-28T12:10:32.493+08:00",
+      "kaggle_reference": "57723309",
+      "release_tag": "milestone-profile-gru-0117"
+    },
+    {
+      "label": "Profile LightGBM",
+      "score": 0.106,
+      "submitted_at_utc8": "2026-10-28T12:10:42.050+08:00",
+      "kaggle_reference": "57723312",
+      "release_tag": "milestone-profile-lgb-0106"
+    },
+    {
+      "label": "Profile fusion",
+      "score": 0.088,
+      "submitted_at_utc8": "2026-10-28T12:10:54.063+08:00",
+      "kaggle_reference": "57723320",
+      "release_tag": "milestone-profile-family-0088"
+    },
+    {
+      "label": "Height branch",
+      "score": 0.085,
+      "submitted_at_utc8": "2026-10-30T13:22:56.333+08:00",
+      "kaggle_reference": "57793908",
+      "release_tag": "milestone-v33-height-0085"
+    },
+    {
+      "label": "AGB refinement",
+      "score": 0.084,
+      "submitted_at_utc8": "2026-11-01T10:01:22.720+08:00",
+      "kaggle_reference": "57857279",
+      "release_tag": "milestone-nc1-agb-0084"
+    },
+    {
+      "label": "LB1 blend",
+      "score": 0.071,
+      "submitted_at_utc8": "2026-11-01T13:02:12.297+08:00",
+      "kaggle_reference": "57860811",
+      "release_tag": "milestone-lb1-feedback-0071"
+    },
+    {
+      "label": "LB2 blend",
+      "score": 0.068,
+      "submitted_at_utc8": "2026-11-01T13:25:52.533+08:00",
+      "kaggle_reference": "57861343",
+      "release_tag": "milestone-lb2-feedback-0068"
+    },
+    {
+      "label": "LB3 blend",
+      "score": 0.064,
+      "submitted_at_utc8": "2026-11-01T20:24:41.487+08:00",
+      "kaggle_reference": "57871428",
+      "release_tag": "milestone-lb3-rounding-0064"
+    },
+    {
+      "label": "Height rescale",
+      "score": 0.062,
+      "submitted_at_utc8": "2026-11-02T21:35:27.917+08:00",
+      "kaggle_reference": "57910174",
+      "release_tag": "milestone-p1-height-0062"
+    },
+    {
+      "label": "Scenario adjustment",
+      "score": 0.061,
+      "submitted_at_utc8": "2026-11-03T11:55:11.310+08:00",
+      "kaggle_reference": "57931760",
+      "release_tag": "milestone-p4-scenario-0061"
+    },
+    {
+      "label": "AGB adjustment",
+      "score": 0.059,
+      "submitted_at_utc8": "2026-11-03T12:19:45.270+08:00",
+      "kaggle_reference": "57932388",
+      "release_tag": "milestone-p6-agb-0059"
+    },
+    {
+      "label": "P8 calibration",
+      "score": 0.056,
+      "submitted_at_utc8": "2026-11-03T12:43:40.950+08:00",
+      "kaggle_reference": "57933085",
+      "release_tag": "milestone-p8-joint-0056"
+    },
+    {
+      "label": "Final 85:15 blend",
+      "score": 0.055,
+      "submitted_at_utc8": "2026-11-15T11:19:49.490+08:00",
+      "kaggle_reference": "58366747",
+      "release_tag": "milestone-anchor15-0055"
+    }
+  ]
+}

@@ -5,3 +5,9 @@
 *.toml text eol=lf
 *.lock text eol=lf
 *.ps1 text eol=crlf
+
+# Keep historical blobs byte-for-byte for the SHA-256 provenance records.
+docs/history/** -text !eol
+
+# Matplotlib SVG exports are regenerated from scripts and summaries.
+research/final_report/figures/*.svg text eol=lf -diff
