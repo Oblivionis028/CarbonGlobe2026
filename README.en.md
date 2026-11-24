@@ -13,7 +13,7 @@ We used initial forest states and future environmental sequences to predict year
 
 | Member | Affiliation |
 | --- | --- |
-| [Luo Yuxuan (罗宇轩)](https://github.com/Oblivionis028) | Hainan Normal University, Biotechnology |
+| [Luo Yuxuan (罗宇轩)](https://github.com/Oblivionis028) | School of Life Sciences, Hainan Normal University |
 | Feng Zizhe (冯子哲) | Hubei University of Arts and Science, 湖北科创学院（隆中） |
 
 ## Final solution
