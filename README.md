@@ -2,10 +2,12 @@
 
 简体中文 · [English](README.en.md)
 
-Aether 参加 IEEE Big Data Cup 2026 的 CarbonGlobe AI Emulation Challenge。给定初始森林状态和未来环境驱动，模型预测 SSP1-2.6 与 SSP5-8.5 两个情景下第 40 年的冠层高度和地上生物量（AGB）。训练目标来自 CarbonGlobe 的生态系统动力学模拟。
+我和冯子哲组成 **Aether**，参加了 IEEE Big Data Cup 2026 的 CarbonGlobe AI Emulation Challenge。我在海南师范大学读生物技术，冯子哲来自湖北文理学院湖北科创学院（隆中）。
 
-- **最终评估前八**。主办方用各队提交的权重在留出测试集上复跑后，确认 Aether 入围。
-- **Kaggle 公榜归一化 MSE 0.055**。最终提交编号为 `58366747`，首个 LightGBM 基线为 0.275。 [最终版本](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [成绩核验](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
+赛题给出森林初态和未来环境序列。我们预测 SSP1-2.6 和 SSP5-8.5 两个情景下第 40 年的冠层高度和地上生物量（AGB），训练目标来自 CarbonGlobe 的生态系统动力学模拟。
+
+- **最终评估前八**。主办方在留出测试集上复跑各队提交的模型权重后，确认我们入围。
+- **Kaggle 公榜归一化 MSE 0.055**。我们的第一版 LightGBM 得分是 0.275，最终融合的提交编号是 `58366747`。 [最终版本](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [成绩核验](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
 
 ## 最终解法
 
