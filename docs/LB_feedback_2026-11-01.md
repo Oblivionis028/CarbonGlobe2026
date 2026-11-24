@@ -1,14 +1,14 @@
 # 从训练优先转向公榜反馈融合：LB1探索提交
 
-记录：2026-11-01T12:55:06+08:00
+记录　2026-11-01T12:55:06+08:00
 
 ## 本次调整
 
-此前过于依赖历史空间验证筛选未来候选，对已有公榜反馈的利用不足。本轮按Lucas笔记第6节，将30次真实评分与对应预测整理成台账，计算非负融合；没有新增训练。
+此前过于依赖历史空间验证筛选未来候选，对已有公榜反馈的利用不足。本阶段按Lucas笔记第6节，将30次真实评分与对应预测整理成台账，计算非负融合；没有新增训练。
 
 参考：https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060/notebook#6.-Finding-3:-the-leaderboard-is-a-measuring-device
 
-已重新通过Kaggle API取得当前Notebook，SHA为33cb20c33be655d4b6645668041ed63778859c99f2ac281ee3ac07556d8ae3bd；只阅读，没有执行外部Notebook。
+已重新通过 Kaggle API取得当前Notebook，SHA为33cb20c33be655d4b6645668041ed63778859c99f2ac281ee3ac07556d8ae3bd；只阅读，没有执行外部Notebook。
 
 ## 实际核对
 
@@ -44,4 +44,4 @@
 SHA256：5eb84a76bd2f89a63ef99c3f90c610f070a8ff5698f1ee482a2db344bb087d4d
 封存：D:\KAGGLE\CarbonGlobe2026\artifacts\releases\LB1_public_feedback30_20261101_125506
 
-当前0.084模型与Kaggle最终选择保持原状。原始数据没有修改或上传。
+当前0.084模型与 Kaggle 最终选择保持原状。原始数据没有修改或上传。

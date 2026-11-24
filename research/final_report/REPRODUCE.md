@@ -4,9 +4,9 @@
 
 ## 重绘七张图 | Regenerate the figures
 
-在本目录使用 Python 3.12 和以下命令。绘图读取随报告提供的统计汇总、模型结构记录和 Natural Earth 底图。
+我随报告附上了绘图使用的统计汇总、模型结构记录和 Natural Earth 底图。在本目录使用 Python 3.12 运行以下命令即可重绘。
 
-Run from this directory with Python 3.12. Plotting uses the included summaries, the architecture record and the Natural Earth land polygons.
+I included the statistical summaries, model architecture record, and Natural Earth land polygons used to produce the figures. Run the commands below from this directory with Python 3.12.
 
 ```shell
 python -m pip install -r requirements.txt

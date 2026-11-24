@@ -30,7 +30,7 @@ LightGBM 相对普通 MLP 的误差降低约 26.7%；树高单项误差 0.028740
 
 关闭官方低树高规则后，同一模型的第 40 年分数为 **0.050063**。这只比较预测处理规则，没有重新训练。
 
-| DeepED 轮次 | 第 40 年验证分数 | 本轮分钟 |
+| DeepED 轮次 | 第 40 年验证分数 | 本阶段分钟 |
 |---:|---:|---:|
 | 1 | 0.175032 | 5.0 |
 | 2 | 0.090424 | 4.9 |
@@ -100,4 +100,4 @@ DeepED 测试草稿的负预测数量：[0, 87214]；完整分布检查保存在
 
 官方依据：[模型结构](https://github.com/zhwang0/carbon-globe/blob/a99036367b76a2a7c738bc0e8530a5e57415c2dc/LSTM-LSTNet-DeepED/models/model.py#L207-L268)、[年度读取与训练](https://github.com/zhwang0/carbon-globe/blob/a99036367b76a2a7c738bc0e8530a5e57415c2dc/LSTM-LSTNet-DeepED/run_deeped.py)、[预测时的低树高规则](https://github.com/zhwang0/carbon-globe/blob/a99036367b76a2a7c738bc0e8530a5e57415c2dc/LSTM-LSTNet-DeepED/utils/func.py#L395-L419)。
 
-如需原封不动运行 TensorFlow 版本，还要另建合适环境；[TensorFlow 官方安装说明](https://www.tensorflow.org/install/pip#windows-native)指出新版本在原生 Windows 上不提供 CUDA GPU 支持，可使用 WSL2。当前 PyTorch 完整规模实验已经能使用你的 GPU，不需要为这一步改系统。
+如需原封不动运行 TensorFlow 版本，还要另建合适环境；[TensorFlow 官方安装说明](https://www.tensorflow.org/install/pip#windows-native)指出新版本在原生 Windows 上不提供 CUDA GPU 支持，可使用 WSL2。当前 PyTorch 完整规模实验已经能使用你的 GPU，不需要为此步骤改系统。

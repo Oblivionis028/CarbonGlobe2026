@@ -2,9 +2,9 @@
 
 [Project home](README.en.md) · [中文报告](REPORT.zh.md)
 
-[Oblivionis028](https://github.com/Oblivionis028) · 17 November 2026
+[Luo Yuxuan (罗宇轩)](https://github.com/Oblivionis028) · 17 November 2026
 
-My 15 November submission made one change to P8. I assigned 15% of the prediction weight to a same-site age reference. The displayed public MSE went from 0.056 to 0.055. When I compared the paired predictions, the two scenarios had also moved closer together. [P8 submission](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-p8-joint-0056) · [Final submission](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055)
+For the final submission on 15 November, I used P8 as the base forecast and assigned 15% of the prediction weight to a same-site age reference. The displayed public MSE decreased from 0.056 to 0.055. I paired the two scenarios by site and initial age and found that the median absolute scenario contrast decreased for both targets. [P8 submission](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-p8-joint-0056) · [Final submission](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055)
 
 ## How the forecasts were combined
 
@@ -14,7 +14,7 @@ The challenge asks for year-40 canopy height and aboveground biomass (AGB) under
 
 **Figure 1.** The 20 selected submissions are evenly spaced in submission order. MSE is shown on a logarithmic scale. Dates are in Beijing time. [SVG](figures/01_score_and_blend.svg)
 
-P8 calibrates archived model outputs using public leaderboard feedback. The second branch interpolates between known initial states of different ages at the same site. It works on a log-age axis, queries the starting age plus 40 years, and takes the nearest boundary value outside the fitted age range. The final forecast weights the branches 85:15. ProfileGRU is one of the learned models in the upstream ensemble. Its last monthly hidden state represents each year's environmental inputs. The annual cell carries information forward, and the prediction head estimates changes that are added to initial height and AGB. [Public age-reference implementation](https://github.com/Agnuxo1/carbonglobe-emulator-2026/blob/master/TECHNICAL_REPORT.md) · [Architecture and source records](results/model_architecture.json)
+I calibrated the archived model outputs using public leaderboard feedback to obtain P8. For the age-reference branch, I interpolated between known initial states at different ages within each site. I evaluated the interpolation at the starting age plus 40 years on a log-age axis and used the nearest boundary value outside the interpolation range. The final forecast weights the branches 85:15. ProfileGRU is one of the models in the upstream ensemble. It takes the last monthly hidden state as each year's environmental representation. The annual recurrent cell advances the state, and the prediction head estimates changes that are added to initial height and AGB. [Public age-reference implementation](https://github.com/Agnuxo1/carbonglobe-emulator-2026/blob/master/TECHNICAL_REPORT.md) · [Architecture and source records](results/model_architecture.json)
 
 ![Archived prediction pipeline and ProfileGRU network architecture](figures/01s_network_architecture.png)
 
@@ -39,7 +39,7 @@ The age patterns differ between targets. In the final blend, the median absolute
 
 **Figure 3.** The horizontal axis is the P8 contrast. The vertical axis is the age-reference contrast multiplied by 0.15, its contribution to the final contrast. Near the horizontal zero line, the final contrast is approximately 85% of the original P8 contrast. [SVG](figures/03_scenario_contribution_density.svg) · [Binning methods](REPRODUCE.md)
 
-Whether narrowing the contrast improves accuracy depends on the simulator targets. Let $e_{126}$ and $e_{585}$ denote the prediction errors at the same site and initial age. With equal weight for the two scenarios, the paired MSE decomposes as follows.
+Evaluating the accuracy of the revised scenario contrasts requires paired simulator endpoints. Let $e_{126}$ and $e_{585}$ denote the prediction errors at the same site and initial age. With equal weights for both scenarios, the paired MSE decomposes into two terms.
 
 $$
 \frac{e_{126}^2+e_{585}^2}{2}=
@@ -51,7 +51,7 @@ The first term is the squared error in the mean level across scenarios. The seco
 
 ## The same growth trend at different starting ages
 
-In the historical Ecosystem Demography (ED) simulations, I tried carrying forward the previous decade's rate of change. I doubled the change from years 10 to 20 to forecast the next 20 years. For the one-year initial-age group, this reduced AGB MSE by 34.6% compared with holding the year-20 state constant. For the 500-year group it increased MSE by 134.1%. Pooled across ages, linear extrapolation increased AGB MSE by 71.5%.
+I used linear extrapolation as a comparison in the historical Ecosystem Demography (ED) simulations. To forecast the next 20 years, I doubled the change from years 10 to 20 and added it to the forecast's starting state. Relative to holding the year-20 state constant, extrapolation reduced AGB MSE by 34.6% at an initial age of one year and increased it by 134.1% at 500 years. Pooled across ages, AGB MSE increased by 71.5%.
 
 ![Linearly extrapolated and ED-simulated changes by initial age](figures/04_historical_growth_ribbons.png)
 

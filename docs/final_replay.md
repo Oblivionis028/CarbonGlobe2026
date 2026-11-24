@@ -2,9 +2,9 @@
 
 [项目首页](../README.md) · [Project home](../README.en.md) · [图表复算 / Reproduce the figures](../research/final_report/REPRODUCE.md)
 
-这一步从已封存的 P8 预测和两个情景的官方测试初态重建最终融合，只需要 Python 3.12 和 NumPy。它只读取两个 NPZ 中的 `test_y0`。
+我使用封存的 P8 预测和两个情景的官方测试初态复现了最终融合。脚本在 Python 3.12 和 NumPy 环境下运行，从两个官方 NPZ 文件中各读取 `test_y0`。
 
-This replay rebuilds the final blend from the archived P8 predictions and the original initial states for both scenarios. It uses Python 3.12 and NumPy and reads only `test_y0` from each official NPZ.
+I reproduced the final blend from the archived P8 predictions and the official test initial states for both scenarios. The script runs with Python 3.12 and NumPy and reads `test_y0` from each official NPZ.
 
 ## 输入 | Inputs
 
@@ -27,7 +27,7 @@ python docs/history/2026-11-15/scripts/github_release_anchor15_replay.py --p8 "a
 
 ## 核对 | Verify
 
-本次重跑生成了 185,130 行预测，和 [0.055 Release](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) 中的 `CarbonGlobe_Final_P8_85_Anchor15_nonnegative.csv` 逐字节一致。 The rebuilt CSV has 185,130 prediction rows and matched the archived final CSV byte for byte.
+本次重新运行生成了 185,130 行预测，和 [0.055 Release](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) 中的 `CarbonGlobe_Final_P8_85_Anchor15_nonnegative.csv` 逐字节一致。 The rebuilt CSV has 185,130 prediction rows and matched the archived final CSV byte for byte.
 
 ```text
 rows=185130 sha256=45b7907fdf9e99d10f695f4ecb548789f33ed8e572c15b6c4343ba1b1610bb19
@@ -35,4 +35,4 @@ rows=185130 sha256=45b7907fdf9e99d10f695f4ecb548789f33ed8e572c15b6c4343ba1b1610b
 
 还可以用 [情景分析脚本](../research/final_report/REPRODUCE.md#从官方数据复算--recalculate-from-the-source-files) 对照官方 `sample_submission.csv` 核对行 ID 和顺序，并复算两情景的变化。 The scenario analysis also checks the row IDs against the official sample and recomputes the scenario contrasts.
 
-完整权重复跑需单独取得含 38 个模型检查点的封存包，入口为包内的 `reproduce.py`，依赖和运行方式见包内 README。 Checkpoint replay requires the separate frozen archive with 38 checkpoints. Its `reproduce.py` and README describe that workflow.
+完整权重重新运行需单独取得含 38 个模型检查点的封存包，入口为包内的 `reproduce.py`，依赖和运行方式见包内 README。 Checkpoint replay requires the separate frozen archive with 38 checkpoints. Its `reproduce.py` and README describe that workflow.

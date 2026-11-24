@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-This repository documents **Aether**'s entry in the CarbonGlobe AI Emulation Challenge at IEEE Big Data Cup 2026. It includes the competition solution, experimental results, and materials for reproducing the final blend.
+I maintain this record of **Aether**'s entry in the CarbonGlobe AI Emulation Challenge at IEEE Big Data Cup 2026. It brings together our competition solution, experimental results, and the materials I used to reproduce the final blend.
 
 We used initial forest states and future environmental sequences to predict year-40 canopy height and aboveground biomass (AGB) under SSP1-2.6 and SSP5-8.5. Training targets came from CarbonGlobe's Ecosystem Demography simulations.
 
@@ -13,12 +13,12 @@ We used initial forest states and future environmental sequences to predict year
 
 | Member | Affiliation |
 | --- | --- |
-| [Oblivionis028](https://github.com/Oblivionis028) | Hainan Normal University, Biotechnology |
+| [Luo Yuxuan (罗宇轩)](https://github.com/Oblivionis028) | Hainan Normal University, Biotechnology |
 | Feng Zizhe (冯子哲) | Hubei University of Arts and Science, 湖北科创学院（隆中） |
 
 ## Final solution
 
-LightGBM estimates the endpoint from climate summaries and initial states. Other branches, including GRU and Transformer models, learn from environmental sequences. LB3 combines these forecasts and P8 applies joint calibration. The final prediction uses **85% P8 and 15% same-site age reference**. The reference interpolates between the original test initial states along the log-age axis and queries the initial stand age plus 40 years.
+We used LightGBM to predict the endpoint from climate summaries and initial states. GRU and Transformer branches processed environmental sequences. LB3 combined the forecasts, and P8 applied joint calibration to the blend. Our final prediction combines **85% P8 and 15% same-site age reference**. The reference uses original test initial states at different ages within a site and interpolates on a log-age axis to the initial stand age plus 40 years.
 
 ![Final prediction pipeline and one of its ProfileGRU branches](research/final_report/figures/01s_network_architecture.png)
 
@@ -30,7 +30,7 @@ LightGBM estimates the endpoint from climate summaries and initial states. Other
 | P8 joint calibration | 0.056 |
 | Final P8 and age-reference blend | **0.055** |
 
-Public leaderboard feedback informed model selection and calibration. The historical experiments give their own evaluation splits, forecast periods, and error measures.
+We used public leaderboard feedback to select blends and calibrate forecasts. Each historical experiment documents its evaluation split, forecast period, and error measure.
 
 ## Reproduce and explore
 

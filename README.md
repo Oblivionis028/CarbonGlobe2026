@@ -2,23 +2,23 @@
 
 简体中文 · [English](README.en.md)
 
-本仓库收录 **Aether** 团队参加 IEEE Big Data Cup 2026 CarbonGlobe AI Emulation Challenge 的参赛方案、实验结果和复现材料。
+我在本仓库整理了 **Aether** 团队参加 IEEE Big Data Cup 2026 CarbonGlobe AI Emulation Challenge 的参赛方案、实验记录和复现材料。
 
-我们以森林初始状态和未来环境序列为输入，预测 SSP1-2.6 和 SSP5-8.5 两种情景下第 40 年的冠层高度与地上生物量（AGB）。训练目标来自 CarbonGlobe 的生态系统动力学模拟。
+我们以森林初始状态和未来环境序列为输入，预测 SSP1-2.6 和 SSP5-8.5 两种情景下第 40 年的冠层高度与地上生物量（AGB）。模型以 CarbonGlobe 的生态系统动力学模拟结果为训练目标。
 
-- **最终评估前八**。主办方在留出测试集上复跑参赛模型后，确认 Aether 入围。
-- **Kaggle 公榜归一化 MSE 0.055**。首个 LightGBM 基线得分为 0.275，最终融合的提交编号为 `58366747`。 [最终版本](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [成绩核验](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
+- **最终评估前八**。主办方在留出测试集上重新运行参赛模型后，确认 Aether 入围。
+- **Kaggle 公榜归一化 MSE 为 0.055**。首个 LightGBM 基线得分为 0.275，最终融合方案的提交编号为 `58366747`。 [最终版本](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [成绩核验](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
 
 ## 参赛团队
 
 | 成员 | 所属单位 |
 | --- | --- |
-| [Oblivionis028](https://github.com/Oblivionis028) | 海南师范大学（生物技术专业） |
+| [罗宇轩](https://github.com/Oblivionis028) | 海南师范大学（生物技术专业） |
 | 冯子哲 | 湖北文理学院湖北科创学院（隆中） |
 
 ## 最终解法
 
-LightGBM 用气候摘要和初态预测终点，GRU 和 Transformer 等分支学习环境时间序列。LB3 融合这些预测，P8 在此基础上校准。最终方案由 **85% P8** 和 **15% 同地点林龄参考**组成。林龄参考从原始测试初态读取同地点不同林龄的状态，在对数林龄轴上插值到初始林龄加 40 年。
+我们使用 LightGBM 根据气候统计特征和初始状态预测终点，并用 GRU、Transformer 等模型处理环境时间序列。LB3 汇集各模型的预测，P8 在此基础上进行联合校准。最终方案按 **85% P8** 和 **15% 同地点林龄参考**融合。林龄参考使用官方测试数据中同一地点、不同林龄的原始初态，在对数林龄轴上插值到初始林龄加 40 年。
 
 ![最终融合流程及其中一个 ProfileGRU 分支的结构](research/final_report/figures/01s_network_architecture.png)
 
@@ -30,7 +30,7 @@ LightGBM 用气候摘要和初态预测终点，GRU 和 Transformer 等分支学
 | P8 联合校准 | 0.056 |
 | P8 与林龄参考融合 | **0.055** |
 
-公榜反馈参与了融合选择和校准。历史模拟实验采用各自报告中的划分和时段，公榜分数与历史误差应按各自的评价口径解读。
+我们使用公榜反馈选择融合方案并校准预测。各项历史模拟实验的评价划分、时段和指标均在对应报告中说明。
 
 ## 复现与资料
 

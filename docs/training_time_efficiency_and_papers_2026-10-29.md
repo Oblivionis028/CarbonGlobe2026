@@ -1,21 +1,21 @@
 # 下一轮训练：耗时、效率和论文参考
 
-记录日期：2026年10月29日。当前为方案估计，尚未启动本轮训练。公开榜工作基准仍为0.088。
+记录日期　2026年10月29日。当前为方案估计，尚未启动本阶段训练。公榜工作基准仍为0.088。
 
 ## 预计耗时
 
-在RTX 4060 Laptop单GPU可用、程序正常运行的条件下，四项全部完成预计约6—9小时；首次实现建议按10小时左右安排余量。不含方向有效后追加的两个随机起点。
+在RTX 4060 Laptop单 GPU 可用、程序正常运行的条件下，四项全部完成预计约6—9小时；首次实现建议按10小时左右安排余量。不含方向有效后追加的两个随机起点。
 
 | 工作 | 预计耗时 |
 |---|---:|
 | 实现变化起点、检查年份／林龄／初态／标签及恢复一致性 | 1—2小时 |
-| 两个40年GRU，完整历史主任务加短时段辅助任务 | 2.5—4小时 |
-| 两个前20年GRU及后20年评价 | 1—1.5小时 |
+| 两个40年 GRU，完整历史主任务加短时段辅助任务 | 2.5—4小时 |
+| 两个前20年 GRU 及后20年评价 | 1—1.5小时 |
 | 分项分析、候选生成、文件核对及封存 | 0.5—1小时 |
 
 这是根据旧程序的实测推算的范围，新程序尚无正式测速；实际开始后用最初几轮更新估计。两组训练时长都已经包含对照和改进两个模型，不能再乘二。
 
-已有日志中，40年配对GRU分别运行50、59、58轮，耗时约2.03、2.20、2.16小时；稳定轮次约132—134秒。前20年配对GRU运行60轮，耗时约0.94小时，平均每轮56.3秒。新增辅助任务及其检查会增加开销。
+已有日志中，40年配对 GRU 分别运行50、59、58轮，耗时约2.03、2.20、2.16小时；稳定轮次约132—134秒。前20年配对 GRU 运行60轮，耗时约0.94小时，平均每轮56.3秒。新增辅助任务及其检查会增加开销。
 
 数据依据：[40年首组指标](D:/KAGGLE/CarbonGlobe2026/artifacts/releases/20261028_011929_15age_profile_full_archive/gru_history40_seed20261026/metrics.json)、[40年第二组指标](D:/KAGGLE/CarbonGlobe2026/artifacts/releases/20261028_011929_15age_profile_full_archive/gru_history40_seed20261027/metrics.json)、[20年指标](D:/KAGGLE/CarbonGlobe2026/artifacts/releases/20261028_011929_15age_profile_full_archive/gru_early20_seed20261026/metrics.json)。每轮耗时来自各自history.json。
 
@@ -29,21 +29,21 @@
 
 可考虑两项有明确边界的性能改动：一是在同一次参数更新内复用同站点多个林龄的气候编码；二是完整任务和短时段任务共用已读取的气候、年度标签及可复用的编码。需要核对输出和梯度，不能跨参数更新缓存过期编码。收益以短暂测速为准，不预先承诺倍数；性能尝试应限定时间，避免反复重写底层拖延训练。
 
-显存占用更多并不必然增加吞吐。GPU任务仍按单卡串行安排，轻量分析可与训练配合。
+显存占用更多并不必然增加吞吐。GPU 任务仍按单卡串行安排，轻量分析可与训练配合。
 
 ## 已经在使用神经网络
 
-GRU、MLP、DeepED和Transformer都属于神经网络。当前0.088来自LightGBM树模型与GRU神经网络的融合。今后可以继续增加或修改神经网络，但应以相同验证标准比较收益。
+GRU、MLP、DeepED和 Transformer 都属于神经网络。当前0.088来自 LightGBM 树模型与 GRU 神经网络的融合。今后可以继续增加或修改神经网络，但应以相同验证标准比较收益。
 
 ## 优先阅读的论文与可借鉴部分
 
 | 参考 | 主要思路 | 对本项目的用途与限制 |
 |---|---|---|
-| [CarbonGlobe原论文及附录中的DeepED设计，2025](https://proceedings.neurips.cc/paper_files/paper/2025/file/0b82662b6c32e887bb252a74d8cb2d5e-Paper-Datasets_and_Benchmarks_Track.pdf) | 多时间尺度、多变量分支，减少长期误差 | 参考长期生态模拟的训练设计。本轮变化起点对照是我们的方案，不将其称为严格复现DeepED |
+| [CarbonGlobe原论文及附录中的DeepED设计，2025](https://proceedings.neurips.cc/paper_files/paper/2025/file/0b82662b6c32e887bb252a74d8cb2d5e-Paper-Datasets_and_Benchmarks_Track.pdf) | 多时间尺度、多变量分支，减少长期误差 | 参考长期生态模拟的训练设计。本阶段变化起点对照是我们的方案，不将其称为严格复现DeepED |
 | [Process-Guided Deep Learning Predictions of Lake Water Temperature，2019](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2019WR024922) | 神经网络结合过程知识和守恒约束 | 借鉴将有依据的生物学关系加入训练。湖泊能量公式不能直接用于森林碳；当前缺少完整碳库及通量定义，不直接加入完整碳守恒 |
 | [An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling，2018](https://arxiv.org/abs/1803.01271) | 用时间卷积网络TCN处理序列，支持时间维度并行计算 | 适合作为后续中小型网络对照；在本项目的速度和分数仍需实测 |
-| [Earth System World Model for What-If Simulations: A Case Study for Terrestrial Ecosystems，2026](https://arxiv.org/abs/2609.08855) | 用GRU等网络学习状态变化和部分变量改变后的关联响应 | 与CarbonGlobe直接相关，值得跟进。但原文研究生态干预，实验只覆盖部分区域／林龄；竞赛中不能提供未来真实树高变化作为输入，需要采用无干预推演并适配初态条件 |
+| [Earth System World Model for What-If Simulations: A Case Study for Terrestrial Ecosystems，2026](https://arxiv.org/abs/2609.08855) | 用 GRU 等网络学习状态变化和部分变量改变后的关联响应 | 与CarbonGlobe直接相关，值得跟进。但原文研究生态干预，实验只覆盖部分区域／林龄；竞赛中不能提供未来真实树高变化作为输入，需要采用无干预推演并适配初态条件 |
 
-另外，[PatchTST，ICLR 2023](https://arxiv.org/abs/2211.14730)将序列分段后输入Transformer，可作为后续结构参考。我们的输入是已知初态和未来气候，而非完整历史生态观测序列；现有网络也已有月／年分层，不能直接假定分段会大幅提速或照搬论文表现。
+另外，[PatchTST，ICLR 2023](https://arxiv.org/abs/2211.14730)将序列分段后输入 Transformer，可作为后续结构参考。我们的输入是已知初态和未来气候，而非完整历史生态观测序列；现有网络也已有月／年分层，不能直接假定分段会大幅提速或照搬论文表现。
 
-以上论文提供方法依据和研究方向，不代表已经在本竞赛上证明改进。建议先完成变化起点对照，再单独检验生物学引导GRU或TCN；Transformer更换结构另立对照。原始数据、封存模型与实际提交文件保持不变。
+以上论文提供方法依据和研究方向，不代表已经在本竞赛上证明改进。建议先完成变化起点对照，再单独检验生物学引导 GRU 或TCN；Transformer 更换结构另立对照。原始数据、封存模型与实际提交文件保持不变。
