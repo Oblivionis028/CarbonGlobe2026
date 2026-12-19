@@ -26,19 +26,73 @@ We used initial forest states and future environmental sequences to predict year
 
 ## Final solution
 
-We used LightGBM to predict the endpoint from climate summaries and initial states. GRU and Transformer branches processed environmental sequences. LB3 combined the forecasts, and P8 applied joint calibration to the blend. Our final prediction combines **85% P8 and 15% same-site age reference**. The reference uses original test initial states at different ages within a site and interpolates on a log-age axis to the initial stand age plus 40 years.
+How tall will the canopy of a 20-year-old forest be at age 60, and how much aboveground biomass will it hold? We combine two estimates for each target.
 
-![Final prediction pipeline and one of its ProfileGRU branches](research/final_report/figures/01s_network_architecture.png)
+- **The model forecast contributes 85%.** LightGBM uses climate summaries, while GRUs and Transformers process monthly environmental data. We combined 19 forecasts into a weighted blend (LB3), rescaled canopy height (P1), then jointly calibrated both targets (P8).
+- **The same-site age reference contributes 15%.** The test data provide initial forest states at 15 ages per site. To estimate the reference at age 60, we interpolate between the initial values at ages 50 and 70 on a log-age scale.
+
+![The LB3 blend of 19 forecasts passes through P1 height rescaling and P8 joint calibration. The final forecast combines 85% P8 and 15% same-site age reference.](docs/figures/architecture/overview.svg)
+
+[View all five figures (PDF)](docs/figures/architecture/CarbonGlobe-2026-Figures.pdf) · [Model settings and blend weights](research/final_report/results/model_architecture.json)
 
 | Stage | Kaggle public MSE ↓ |
 | --- | ---: |
 | First LightGBM baseline | 0.275 |
 | Equal blend of multi-age LightGBM and GRU | 0.088 |
 | LB3 blend | 0.064 |
+| P1 canopy height rescaling | 0.062 |
 | P8 joint calibration | 0.056 |
 | Final P8 and age-reference blend | **0.055** |
 
 We used public leaderboard feedback to select blends and calibrate forecasts. Each historical experiment documents its evaluation split, forecast period, and error measure.
+
+### Model architectures and age reference
+
+The three models below predict changes in canopy height and aboveground biomass. We add each predicted change to the corresponding scaled initial value. The models differ in how they process 40 years of environmental data.
+
+<details>
+<summary><strong>LightGBM</strong> · Separate tree ensembles for height and biomass</summary>
+
+We summarize each of the 136 environmental variables by its mean, trend and seasonality. We combine these 408 features with seven initial state variables, a log transform of starting age and 30 height and biomass values across 15 ages. Two tree ensembles use the same 446 features to predict changes in height and biomass separately.
+
+![Two LightGBM ensembles use the same 446 features to estimate changes in canopy height and aboveground biomass separately.](docs/figures/architecture/lightgbm.svg)
+
+[Feature construction](src/carbonglobe/profile_data.py) · [Model training](src/carbonglobe/profile_lgb.py)
+
+</details>
+
+<details>
+<summary><strong>ProfileGRU</strong> · Monthly inputs and yearly state updates</summary>
+
+A monthly GRU reads 12 months in sequence. Its final hidden state summarizes the environmental conditions for that year. Starting from the initial forest state, a second GRU updates its hidden state each year using the annual summary and the site's age profile.
+
+![A 128-unit monthly GRU encodes each year of environmental data. A 256-unit annual GRU updates its state over 40 years.](docs/figures/architecture/profile-gru.svg)
+
+[Model definition](src/carbonglobe/profile_gru.py) · [Annual recurrence](src/carbonglobe/v2_closeout.py)
+
+</details>
+
+<details>
+<summary><strong>ProfileTransformer</strong> · Full attention within years and causal attention across years</summary>
+
+Each month can attend to all 12 months in its year. We average the monthly representations and add information about the initial forest state, stand age and time. The annual encoder uses causal attention, so each year can attend only to itself and earlier years.
+
+![A square grid shows full attention across 12 months. A triangular grid shows causal attention across 40 years.](docs/figures/architecture/profile-transformer.svg)
+
+[Model definition](src/carbonglobe/transformer.py) · [Training configuration](configs/v3_transformer.json)
+
+</details>
+
+<details>
+<summary><strong>Same-site age reference</strong> · Estimating a value at age 60 from ages 50 and 70</summary>
+
+At site 2306 under SSP1-2.6, interpolation on the log-age axis gives 45.8% weight to age 50 and 54.2% to age 70. The resulting reference for scaled canopy height is 0.5599. Combining the P8 forecast of 0.7715 (85%) with this reference (15%) gives a final prediction of **0.7398**. We apply the same calculation to aboveground biomass.
+
+![Initial canopy heights at site 2306, the interpolated value at age 60 and the final predictions for both targets.](docs/figures/architecture/age-reference.svg)
+
+[Interpolation and blending code](docs/history/2026-11-15/scripts/github_release_anchor15_replay.py) · [Replay the final submission](docs/final_replay.md)
+
+</details>
 
 ## Reproduce and explore
 
@@ -46,7 +100,7 @@ We used public leaderboard feedback to select blends and calibrate forecasts. Ea
 | --- | --- |
 | [Replay the final blend](docs/final_replay.md) | Rebuild all 185,130 rows using the archived P8 predictions and official initial states, then compare the SHA-256 digest |
 | [English technical report](research/final_report/REPORT.en.md) · [中文报告](research/final_report/REPORT.zh.md) | Model architecture, scenario contrasts, and historical results by age and geographic block |
-| [Regenerate figures and analyses](research/final_report/REPRODUCE.md) | Redraw seven figures from bundled summaries or recompute analyses from official inputs |
+| [Reproduce the report figures](research/final_report/REPRODUCE.md) | Redraw the seven figures in the technical report from bundled summaries or recompute analyses from official inputs |
 | [Twenty milestones](docs/history/2026-11-15/reports/2026-11-15_GitHub公榜里程碑发布记录.md) · [Releases](https://github.com/Oblivionis028/CarbonGlobe2026/releases) | Archived submissions, public scores, sources, and timestamps |
 | [Earlier training workflow](docs/baseline_workflow.md) · [Experiment archive](docs/history/README.md) · [Changelog](CHANGELOG.md) | Historical baselines, training commands, and experiment notes |
 
