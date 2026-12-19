@@ -2,11 +2,19 @@
 
 [简体中文](README.md) · English
 
-I maintain this record of **Aether**'s entry in the CarbonGlobe AI Emulation Challenge at IEEE Big Data Cup 2026. It brings together our competition solution, experimental results, and the materials I used to reproduce the final blend.
+Team **Aether** won **Second Prize** in the 2026 IEEE Big Data Cup AI Emulation Challenge.
+
+<p align="center">
+  <a href="docs/awards/IEEE_Big_Data_Cup_2026_Award_Top2.pdf">
+    <img src="docs/awards/IEEE_Big_Data_Cup_2026_Award_Top2.png" width="528" alt="Second Prize certificate for Yuxuan Luo and Zizhe Feng in the 2026 IEEE Big Data Cup AI Emulation Challenge">
+  </a><br>
+  Yuxuan Luo and Zizhe Feng<br>
+  December 17, 2026 · <a href="docs/awards/IEEE_Big_Data_Cup_2026_Award_Top2.pdf">Certificate (PDF)</a>
+</p>
 
 We used initial forest states and future environmental sequences to predict year-40 canopy height and aboveground biomass (AGB) under SSP1-2.6 and SSP5-8.5. Training targets came from CarbonGlobe's Ecosystem Demography simulations.
 
-- **Top eight in the final evaluation.** The organizers confirmed Aether as a finalist after rerunning the submitted models on a held-out test set.
+- The organizers selected Aether as **one of eight finalists** after rerunning the submitted models on a held-out test set.
 - **0.055 normalized MSE on the Kaggle public leaderboard.** The first LightGBM baseline scored 0.275. The final blend was submission `58366747`. [Final release](https://github.com/Oblivionis028/CarbonGlobe2026/releases/tag/milestone-anchor15-0055) · [Submission record](docs/history/2026-11-15/reports/2026-11-15_0.055官方成绩和提交时间核验.md)
 
 ## Team Aether
